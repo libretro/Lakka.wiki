@@ -1,0 +1,100 @@
+You need linux plus developper packages (base-devel on Arch, build-essential on Debian).
+
+## Building Lakka the first time
+
+First, clone Lakka
+
+```
+$ git clone https://github.com/Niouby/Lakka.git
+```
+
+Then, launch make
+
+```
+$ cd Lakka
+$ PROJECT=RPi-Lakka ARCH=arm make release -j6 # adapt -j to your cpu
+```
+
+It takes a lot of time, you can go grab a coffee or two :)
+
+You will find the result in ./target
+
+```
+$ cd target
+$ tar xf OpenELEC-RPi-Lakka.arm-devel-*.tar
+```
+
+The script create_sdcard will create the requiered partitions on your sdcard and copy the kernel and filesystem.
+
+```
+$ cd OpenELEC-RPi-Lakka.arm-devel-*
+$ sudo ./create_sdcard /dev/sdX # Where /dev/sdX is your sdcard device
+```
+
+If everything worked fine, you will see this kind of output
+
+```
+#########################################################
+#                                                       #
+#             OpenELEC.tv USB Installer                 #
+#                                                       #
+#########################################################
+#                                                       #
+#     This will wipe any data off your chosen drive     #
+# Please read the instructions and use very carefully.. #
+#                                                       #
+#########################################################
+checking MD5 sum...
+target/KERNEL: Réussi
+target/SYSTEM: Réussi
+umount: /dev/sdb : non monté
+umount: /dev/sdb1 : non monté
+umount: /dev/sdb2 : non monté
+writing new disklabel on /dev/sdb (removing all partitions)...
+creating partitions on /dev/sdb...
+marking partition active...
+telling kernel we have a new partition table...
+creating filesystem on /dev/sdb1...
+mkfs.fat 3.0.24 (2013-11-23)
+mkfs.fat: warning - lowercase labels might not work properly with DOS or Windows
+creating filesystem on /dev/sdb2...
+mke2fs 1.42.8 (20-Jun-2013)
+Étiquette de système de fichiers=Storage
+Type de système d'exploitation : Linux
+Taille de bloc=4096 (log=2)
+Taille de fragment=4096 (log=2)
+« Stride » = 0 blocs, « Stripe width » = 0 blocs
+111104 i-noeuds, 443648 blocs
+22182 blocs (5.00%) réservés pour le super utilisateur
+Premier bloc de données=0
+Nombre maximum de blocs du système de fichiers=457179136
+14 groupes de blocs
+32768 blocs par groupe, 32768 fragments par groupe
+7936 i-noeuds par groupe
+Superblocs de secours stockés sur les blocs : 
+	32768, 98304, 163840, 229376, 294912
+
+Allocation des tables de groupe : complété                        
+Écriture des tables d'i-noeuds : complété                        
+Création du journal (8192 blocs) : complété
+Écriture des superblocs et de l'information de comptabilité du système de
+fichiers : complété
+
+mounting partition /dev/sdb1 ...
+creating bootloader configuration...
+copying files to /tmp/openelec_install...
+syncing disk...
+unmounting partition /tmp/openelec_install ...
+cleaning tempdir...
+...installation finished
+```
+
+If not, make sure your sdcard is not physicaly locked, and retry the last step.
+
+Once done, you can remount your sdcard partitons and create a folder called _roms_ in your _Storage_ partition and put some ROMs inside.
+
+```
+$ cd /run/media/kivutar/Storage
+$ sudo mkdir roms
+$ sudo cp ~/roms/* ./roms/
+```
