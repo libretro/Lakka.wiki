@@ -1,5 +1,5 @@
 Lakka is a linux distribution aimed to transform a small computer into a retro emulation console.
-It is based on the [OpenELEC](http://openelec.tv/) and [RetroArch](http://www.libretro.com/).
+It is based on [OpenELEC](http://openelec.tv/) and [RetroArch](http://www.libretro.com/).
 The project is in its early stages, but can already be used on a Raspberry Pi to play most old roms of the 8bit 16bit era.
 
 ## Project Goals
@@ -58,6 +58,8 @@ You can contribute to Lakka but as the project is still very young, please get i
 * [Contributing your joypad config]
 * [Setting up a development environment]
 * [Porting a libretro core to Lakka]
+* [Updating a package]
+* [Keeping Lakka up to date with upstream OpenELEC master]
 * [Porting Lakka to another device]
 
 ## Credits
