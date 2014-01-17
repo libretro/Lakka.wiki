@@ -15,7 +15,8 @@ $ cd Lakka
 $ PROJECT=RPi-Lakka ARCH=arm make release -j6 # adapt -j to your cpu
 ```
 
-It takes a lot of time, you can go grab a coffee or two :)
+It takes a lot of time, you can go grab a coffee or two :)  
+If the build fails, try to figure out wich package is missing, install it, and make again.
 
 You will find the result in ./target
 
