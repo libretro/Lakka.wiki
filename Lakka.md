@@ -1,0 +1,51 @@
+Lakka is a linux distribution aimed to transform a small computer into a retro emulation console.
+It is based on the OpenELEC and RetroArch.
+The project is in its early stages, but can already be used on a Raspberry Pi to play most old roms of the 8bit 16bit era.
+
+## Project Goals
+
+### Short term goals
+
+* Support Raspberry Pi
+* Boot fast
+* Nice bootsplash
+* Joypad autoconfiguration working for most common joypads
+* Support some libretro cores
+* Use OpenELEC build system
+
+### Mid term goals
+
+* Nice and responsive PS3 like menu
+* Support other ARM and Intel devices
+* Use OpenELEC update system
+* Support more libretro cores
+
+### Long term goals
+
+* Support personnal ROM repos
+* Add profiles functionnality to the menu
+* Savestates in the cloud
+* twitch.tv integration
+* Friendlist + Netplay
+
+## Why another retro emulation distribution?
+
+We know RetroPie and PiMAME. They are interesting projects and you will learn a lot through them. However, Lakka is trying to achieve a different goal.
+
+These projects support only the RPi, while Lakka wants to support many other boards like the CubieTruck or the Radxa. This is what OpenELEC architecture will bring us: optimized build for a variety of platform and fast cross compilation.
+
+RetroPie uses EmulationStation as frontend to many emulators, while Lakka decided to support RetroArch only and bring a nice menu _inside_ RetroArch. This choice have downsides because many libretro cores are slow on the Pi, but it brings the following features:
+* No joypad configuration, we use RetroArch autoconfig feature and it works for all consoles
+* You can pause your game and use savestates, take screenshots, swtich psx CD
+* Less code
+
+Other projects are based on general purpose distributions like Debian or Arch. Lakka is based on OpenELEC, with this, we get:
+* A 60mb read only filesystem you cannot break even with root access
+* A rock solid update system not based on packages, the whole filesystem and kernel are downloaded and replace the actual system
+* Fast compilation. Compiling the whole project including the linux kernel takes about 2h on a good computer
+* Cross compilation. Compile on Intel and get ARM binaries.
+* No useless extra packages
+
+## State of the project
+
+## Screenshots and videos
