@@ -46,6 +46,20 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 * Cross compilation. Compile on Intel and get ARM binaries.
 * No useless extra packages
 
-## State of the project
+## Getting started
 
-## Screenshots and videos
+* [Installing a prebuilt image]
+* [Compiling Lakka]
+
+## Contributing
+
+You can contribute to Lakka but as the project is still very young, please get in touch with us before so efforts don't get wasted. We hang on the IRC chans #retroarch and #soul9 on Freenode.
+
+* [Contributing your joypad config]
+* [Setting up a development environment]
+* [Porting a libretro core to Lakka]
+* [Porting Lakka to another device]
+
+## Credits
+
+Lakka is just a small distribution built by a bunch of friend. All the real work is done by the RetroArch and the OpenELEC teams. Without their efforts Lakka would not be possible.
