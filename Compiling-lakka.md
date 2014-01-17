@@ -12,7 +12,7 @@ Then, launch make
 
 ```
 $ cd Lakka
-$ PROJECT=RPi-Lakka ARCH=arm make release -j6 # adapt -j to your cpu
+$ PROJECT=RPi-Lakka ARCH=arm make release -j4 # adapt -j to your cpu
 ```
 
 It takes a lot of time, you can go grab a coffee or two :)  
@@ -103,3 +103,21 @@ $ sudo cp ~/roms/* ./roms/
 ```
 
 Your sdcard is ready, you can boot your RPi and enjoy Lakka :)
+
+## Upgrading your Lakka build
+
+If some time passed and you want to rebuild from newer sources
+
+```
+$ cd Lakka
+$ git pull
+$ rm -rf target build*
+$ PROJECT=RPi-Lakka ARCH=arm make release -j4
+```
+
+But if you just want to rebuild a particular package, for example a package you are trying to port to Lakka, you can just remove it like this and rebuild.
+
+```
+$ rm -rf build*/yourpackage*/ build*/.stamps/yourpackage*/
+$ PROJECT=RPi-Lakka ARCH=arm make release -j4
+```
