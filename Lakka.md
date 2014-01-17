@@ -9,7 +9,7 @@ The project is in its early stages, but can already be used on a Raspberry Pi to
 * Support Raspberry Pi
 * Boot fast
 * Nice bootsplash
-* Joypad autoconfiguration working for most common joypads
+* [Joypad autoconfiguration](https://github.com/libretro/RetroArch/wiki/RGUI#joypad-autoconfiguration) working for most common joypads - [joypad configs repo](https://github.com/Niouby/retroarch-joypad-autoconfig)
 * Support some libretro cores
 * Use OpenELEC build system
 
