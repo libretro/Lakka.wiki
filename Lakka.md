@@ -15,9 +15,9 @@ The project is in its early stages, but can already be used on a Raspberry Pi to
 
 ### Mid term goals
 
-* Nice and responsive PS3 like menu
-* Support other ARM and Intel devices
-* Use OpenELEC update system
+* Nice and responsive PS3 like menu - [prototype code](https://github.com/Kivutar/lakka-menu) - [prototype video](http://www.youtube.com/watch?v=3O953RQOZTw) - [integration code](https://github.com/Kivutar/RetroArch)
+* Support other ARM and Intel devices - [Cubietruck](http://www.cubietruck.com/) - [Radxa](http://radxa.com/)
+* Use [OpenELEC update system](http://wiki.openelec.tv/index.php/Updating_OpenELEC)
 * Support more libretro cores
 
 ### Long term goals
