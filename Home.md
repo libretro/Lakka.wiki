@@ -49,7 +49,7 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 ## Getting started
 
 * [Downloading and installing a prebuilt image]
-* [Compiling Lakka]
+* [Compiling Lakka]()
 
 ## Contributing
 
