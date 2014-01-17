@@ -24,6 +24,8 @@ $ cd target
 $ tar xf OpenELEC-RPi-Lakka.arm-devel-*.tar
 ```
 
+## Creating a Lakka SD card
+
 The script create_sdcard will create the requiered partitions on your sdcard and copy the kernel and filesystem.
 
 ```
@@ -98,3 +100,5 @@ $ cd /run/media/kivutar/Storage
 $ sudo mkdir roms
 $ sudo cp ~/roms/* ./roms/
 ```
+
+Your sdcard is ready, you can boot your RPi and enjoy Lakka :)
