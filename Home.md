@@ -48,7 +48,7 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 
 ## Getting started
 
-* [Installing a prebuilt image]
+* [Downloading and installing a prebuilt image]
 * [Compiling Lakka]
 
 ## Contributing
@@ -56,6 +56,7 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 You can contribute to Lakka but as the project is still very young, please get in touch with us before so efforts don't get wasted. We hang on the IRC chans #retroarch and #soul9 on Freenode.
 
 * [Contributing your joypad config]
+* [Contributing to the menu]
 * [Setting up a development environment]
 * [Porting a libretro core to Lakka]
 * [Updating a package]
