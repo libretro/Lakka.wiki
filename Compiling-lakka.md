@@ -1,5 +1,7 @@
 You need linux plus developper packages (base-devel on Arch, build-essential on Debian).
 
+You will also need a local http server to host Lakka packages.
+
 ## Building Lakka the first time
 
 First, clone Lakka
@@ -8,7 +10,20 @@ First, clone Lakka
 $ git clone https://github.com/Niouby/Lakka.git
 ```
 
-Then, launch make
+You can now execute all the mkpkg scripts needed by Lakka. They are located in tools/mkpkg/
+These script will git clone the sources and create a tar.xz.
+You can find the list of needed packages in PKG_DEPENDS in the [meta package](https://github.com/Niouby/Lakka/blob/lakka/packages/RPi-Lakka/meta)
+Once done, you can move the resulting archives to your local http folder.
+
+```
+$ ./Lakka/tools/mkpkg/mkpkg_retroarch
+$ ./Lakka/tools/mkpkg/mkpkg_retroarch-joypad-autoconfig
+$ ./Lakka/tools/mkpkg/mkpkg_gambatte
+$ # and so on
+$ mv *.tar.xz /ush/share/nginx/www/
+```
+
+You can now launch make
 
 ```
 $ cd Lakka
