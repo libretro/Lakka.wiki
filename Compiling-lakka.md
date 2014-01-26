@@ -42,7 +42,7 @@ $ tar xf OpenELEC-RPi-Lakka.arm-devel-*.tar
 
 ## Creating a Lakka SD card
 
-The script create_sdcard will create the requiered partitions on your sdcard and copy the kernel and filesystem.
+The script create_sdcard will create the requiered partitions on your sdcard and copy the kernel and filesystem. You will need the packages *parted*, *dosfstools* and *e2fsprogs*.
 
 ```
 $ cd OpenELEC-RPi-Lakka.arm-devel-*
