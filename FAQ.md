@@ -29,10 +29,10 @@ Joypads with no input_menu_toggle_btn lacks an important button and can not be u
 
 Login using SSH, and stop retroarch.service:
 
-  $ systemctl stop retroarch
+    $ systemctl stop retroarch
 
 Launch retroarch manualy:
 
-  $ retroarch
+    $ retroarch
 
 And you'll get logs.
