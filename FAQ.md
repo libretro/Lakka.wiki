@@ -17,3 +17,22 @@ For now OpenELEC uses Connman + a GUI tool from XBMC to generate network profile
 ### Is it possible to access the OS with SSH ?
 
 Yes, I use arp-scan or other tools to get the IP, ssh is enabled by default (but you can disable it by touching a file somewhere). Credentials are root:root.
+
+### How good (or bad) is the support for known joypads, keyboards
+
+All keyboards should work fine, if yours is not working, please tell us wich model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypad first.
+
+A list of supported joypad is here: https://github.com/Niouby/retroarch-joypad-autoconfig
+Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
+
+### How to debug RetroArch
+
+Login using SSH, and stop retroarch.service:
+
+  $ systemctl stop retroarch
+
+Launch retroarch manualy:
+
+  $ retroarch
+
+And you'll get logs.
