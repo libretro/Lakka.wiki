@@ -40,7 +40,7 @@ RetroPie uses [EmulationStation](https://github.com/Aloshi/EmulationStation) as 
 * Less code
 
 Other projects are based on general purpose distributions like Debian or Arch. Lakka is based on OpenELEC, with this, we get:
-* A 60mb read only filesystem you cannot break even with root access
+* A 85mb read only filesystem you cannot break even with root access
 * A rock solid update system not based on packages, the whole filesystem and kernel are downloaded and replace the actual system
 * Fast compilation. Compiling the whole project including the linux kernel takes about 2h on a good computer
 * Cross compilation. Compile on Intel and get ARM binaries.
@@ -48,8 +48,9 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 
 ## Getting started
 
-* [Downloading and installing a prebuilt image]
+* [Downloading and installing a prebuilt image](http://www.lakka.tv/getlakka)
 * [Compiling Lakka](wiki/Compiling Lakka)
+* [Upgrading Lakka](wiki/Upgrading Lakka)
 
 ## Contributing
 
