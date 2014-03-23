@@ -65,6 +65,12 @@ You can contribute to Lakka but as the project is still very young, please get i
 * [Keeping Lakka up to date with upstream OpenELEC master]
 * [Porting Lakka to another device]
 
+## Support
+
+* [FAQ](wiki/FAQ)
+* #lakka@irc.freenode.org
+* [Contact form](http://www.lakka.tv/contact)
+
 ## Credits
 
 Lakka is just a small distribution built by a bunch of friend. All the real work is done by the RetroArch and the OpenELEC teams. Without their efforts Lakka would not be possible.
