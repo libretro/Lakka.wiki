@@ -12,11 +12,11 @@ Jack audio output should work out of the box as long as you use an HDMI2DVI conv
 
 ### How to configure Wifi or more generally how to configure the network ?
 
-For now OpenELEC uses Connman + a GUI tool from XBMC to generate network profiles with very complicated names containing encrypted variables. I don't know yet how to configure Wifi, or even if they provide a cli tool to ease the use of such profiles, or if we'll have to replace connman with let say netctl.
+Try connmanctl https://wiki.archlinux.org/index.php/Connman
 
 ### Is it possible to access the OS with SSH ?
 
-Yes, I use arp-scan or other tools to get the IP, ssh is enabled by default (but you can disable it by touching a file somewhere). Credentials are root:root.
+Yes, I use arp-scan or other tools to get the IP. SSH is enabled by default (but you can disable it by touching a file somewhere). Credentials are root:root.
 
 ### How good (or bad) is the support for known joypads, keyboards
 
