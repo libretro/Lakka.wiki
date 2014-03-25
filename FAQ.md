@@ -36,3 +36,7 @@ Launch retroarch manualy:
     $ retroarch
 
 And you'll get logs.
+
+### How to overclock Raspberry Pi CPU?
+
+Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
