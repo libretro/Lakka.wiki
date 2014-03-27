@@ -40,3 +40,11 @@ And you'll get logs.
 ### How to overclock Raspberry Pi CPU?
 
 Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
+
+### My PS3 controller does not work
+
+You have to push the central button once, and it should start working.
+
+### My XBOX Wireless controller does not work
+
+Sorry, we don't support XBOX Wireless controllers for now, as they need a proprietary Bluetooth dongle that we don't have.
