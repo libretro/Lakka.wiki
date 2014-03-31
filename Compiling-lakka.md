@@ -7,12 +7,12 @@ You will also need a local http server to host Lakka packages.
 First, clone Lakka
 
 ```
-$ git clone https://github.com/Niouby/Lakka.git
+$ git clone https://github.com/lakkatv/Lakka.git
 ```
 
 You can now execute all the mkpkg scripts needed by Lakka. They are located in tools/mkpkg/
 These script will git clone the sources and create a tar.xz.
-You can find the list of needed packages in PKG_DEPENDS in the [meta package](https://github.com/Niouby/Lakka/blob/lakka/packages/RPi-Lakka/meta)
+You can find the list of needed packages in PKG_DEPENDS in the [meta package](https://github.com/lakkatv/Lakka/blob/lakka/packages/RPi-Lakka/meta)
 Once done, you can move the resulting archives to your local http folder.
 
 ```
@@ -27,7 +27,7 @@ You can now launch make
 
 ```
 $ cd Lakka
-$ PROJECT=RPi-Lakka ARCH=arm make release -j4 # adapt -j to your cpu
+$ PROJECT=RPi ARCH=arm make release -j4 # adapt -j to your cpu
 ```
 
 It takes a lot of time, you can go grab a coffee or two :)  
@@ -37,7 +37,7 @@ You will find the result in ./target
 
 ```
 $ cd target
-$ tar xf OpenELEC-RPi-Lakka.arm-devel-*.tar
+$ tar xf Lakka-RPi.arm-devel-*.tar
 ```
 
 ## Creating a Lakka SD card
@@ -45,7 +45,7 @@ $ tar xf OpenELEC-RPi-Lakka.arm-devel-*.tar
 The script create_sdcard will create the requiered partitions on your sdcard and copy the kernel and filesystem. You will need the packages *parted*, *dosfstools* and *e2fsprogs*.
 
 ```
-$ cd OpenELEC-RPi-Lakka.arm-devel-*
+$ cd Lakka-RPi.arm-devel-*
 $ sudo ./create_sdcard /dev/sdX # Where /dev/sdX is your sdcard device
 ```
 
@@ -127,12 +127,12 @@ If some time passed and you want to rebuild from newer sources
 $ cd Lakka
 $ git pull
 $ rm -rf target build*
-$ PROJECT=RPi-Lakka ARCH=arm make release -j4
+$ PROJECT=RPi ARCH=arm make release -j4
 ```
 
 But if you just want to rebuild a particular package, for example a package you are trying to port to Lakka, you can just remove it like this and rebuild.
 
 ```
 $ rm -rf build*/yourpackage*/ build*/.stamps/yourpackage*/
-$ PROJECT=RPi-Lakka ARCH=arm make release -j4
+$ PROJECT=RPi ARCH=arm make release -j4
 ```
