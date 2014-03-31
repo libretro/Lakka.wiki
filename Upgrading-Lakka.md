@@ -2,7 +2,7 @@ OpenELEC provides 2 ways of upgrading a system. The recommanded way, automatic u
 
 # Manual updates
 
-1. Download the latest tar corresponding to your device from [here](https://github.com/Niouby/Lakka/releases) (not the *-noobs.tar).
+1. Download the latest tar corresponding to your device from [here](https://github.com/lakkatv/Lakka/releases) (not the *-noobs.tar).
 2. Extract it.
 3. Under the target folder, you will find 4 files: KERNEL  KERNEL.md5  SYSTEM  SYSTEM.md5
 4. Place these 4 files on your SD card _Storage_ partition, either using SAMBA or by mounting it
