@@ -12,7 +12,7 @@ $ git clone https://github.com/lakkatv/Lakka.git
 
 You can now execute all the mkpkg scripts needed by Lakka. They are located in tools/mkpkg/
 These script will git clone the sources and create a tar.xz.
-You can find the list of needed packages in PKG_DEPENDS in the [meta package](https://github.com/lakkatv/Lakka/blob/lakka/packages/RPi-Lakka/meta)
+You can find the list of needed packages in PKG_DEPENDS in the [meta package](https://github.com/lakkatv/Lakka/blob/lakka/packages/lakka/RPi/package.mk)
 Once done, you can move the resulting archives to your local http folder.
 
 ```
