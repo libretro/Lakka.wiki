@@ -1,3 +1,7 @@
+---
+title:FAQ
+---
+
 ### How to upgrade Lakka without flashing the whole SD card (if possible) ?
 
 It is possible, see this: https://github.com/Niouby/Lakka/wiki/Upgrading-Lakka
