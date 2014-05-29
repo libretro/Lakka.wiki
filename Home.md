@@ -68,7 +68,7 @@ You can contribute to Lakka but as the project is still very young, please get i
 ## Support
 
 * [FAQ](wiki/FAQ)
-* #lakkatv @ irc.freenode.org
+* [IRC](irc://irc.freenode.org/#lakkatv)
 * [Contact form](http://www.lakka.tv/contact)
 
 ## Credits
