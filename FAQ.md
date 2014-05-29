@@ -1,5 +1,5 @@
 ---
-title:FAQ
+title: FAQ
 ---
 
 ### How to upgrade Lakka without flashing the whole SD card (if possible) ?
