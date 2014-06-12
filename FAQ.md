@@ -61,3 +61,9 @@ Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommente
 ### I use Raspberry Pi and an HDMI to DVI adapter, and it does not boot
 
 Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
+
+### Using Raspberry Pi on some particular TV, everything is slow
+
+In Settings -> Video Settings, disable VSync.
+
+Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
