@@ -52,3 +52,12 @@ You have to push the central button once, and it should start working.
 ### My XBOX Wireless controller does not work
 
 Sorry, we don't support XBOX Wireless controllers for now, as they need a proprietary Bluetooth dongle that we don't have.
+
+### I use Raspberry Pi and HDMI on a TV and I get no sound
+
+This can happen on some TVs. 
+Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI whatever the TV says.
+
+### I use Raspberry Pi and an HDMI to DVI adapter, and it does not boot
+
+Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
