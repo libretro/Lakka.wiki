@@ -16,7 +16,7 @@ Jack audio output should work out of the box as long as you use an HDMI2DVI conv
 
 ### How to configure Wifi or more generally how to configure the network ?
 
-Try connmanctl https://wiki.archlinux.org/index.php/Connman
+Use connmanctl https://wiki.archlinux.org/index.php/Connman
 
 ### Is it possible to access the OS with SSH ?
 
