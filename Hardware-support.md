@@ -57,12 +57,12 @@ This table shows which platforms can be emulated on each of our supported hardwa
 
 | Photo | Name                          | Comment |
 |-------|-------------------------------|---------|
-|       | Wired Microsoft X-Box 360 pad | The bluetooth version is not supported, even with the wire) |
-|       | Sony PS3 Controller | You need to press the central button once before it starts working |
-|       | DraginRise Generic USB Joystick (Freebox) | No central button |
-|       | Thrustmaster Dual Trigger 3-in-1 | No central button |
-|       | Logitech Dual Action  | No central button |
-|       | SAITEK P880 | |
+| ![photo]() | Wired Microsoft X-Box 360 pad | The bluetooth version is not supported, even with the wire) |
+| ![photo]() | Sony PS3 Controller | You need to press the central button once before it starts working |
+| ![photo]() | DraginRise Generic USB Joystick (Freebox) | No central button |
+| ![photo]() | Thrustmaster Dual Trigger 3-in-1 | No central button |
+| ![photo](http://ecx.images-amazon.com/images/I/31MBWFP42ZL._SY300_.jpg) | Logitech Dual Action | No central button |
+| ![photo](http://prohardver.hu/dl/upc/2009-10/235284_1.jpg) | SAITEK P880 | |
 | ![photo](http://media.ldlc.com/ld3/300/2002/LD0000451440.jpg) | THRUSTMASTER FireStorm Dual Analog 2  | No central button |
 
 Joypads with no central button can use a L3+R3 combo to trigger the menu.
