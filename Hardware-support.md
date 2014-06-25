@@ -1,0 +1,54 @@
+# Computers
+
+## Raspberry Pi
+
+Works well, but poor performance. Means less cores can run at full speed. Non playable cores are removed from the build. Lakka on Raspberry is very straightforward to setup, you just have to flash a SD card and boot.
+
+## Generic (PC)
+
+Works well too, performance depends on your hardware. ATI, Nvidia and Intel graphic cards should work. On PC, you will have to flash a USB drive. This drive can be used as a live environment, allowing you to try Lakka on your hardware without installing it. The drive can also be used to install Lakka on your PC, but does not support dual boot so you'd better use a dedicated machine like a NUC.
+
+## Cubieboard2 and Cubietruck (MALI)
+
+RetroArch is known to work in Cubieboard2, but it's packaging in Lakka is still a work in progress. If you just want to play, you'll have to wait. If you're a developper and want to contribute to this port, there is a lakka-cubieboard2 branch in our github.
+
+## Wandboard and Cubox-i (Vivante)
+
+Squarepusher may add support for these hardware in RetroArch soon. Still not playable for now.
+
+# Which systems are supported?
+
+This table shows which platforms can be emulated on each of our supported hardware. Please note that the hardware of a PC can vary a lot.
+
+|             |Raspberry Pi     |Generic (PC)    |
+|-------------|-----------------|----------------|
+|Atari2600    |Full speed       |Full speed      |
+|Vectrex      |tbd              |tbd             |
+|Dinothawr    |Full speed       |Full speed      |
+|Doom         |Full speed       |Full speed      |
+|NES          |Full speed       |Full speed      |
+|SuperNES     |Almost full speed|Full speed      |
+|PCEngine     |Full speed       |Full speed      |
+|PCEngine CD  |Almost full speed|Full speed      |
+|Atari Lynx   |Full speed       |Full speed      |
+|Master System|Full speed       |Full speed      |
+|Game Gear    |tbd              |tbd             |
+|Megadrive    |Full speed       |Full speed      |
+|Sega 32X     |tbd              |Not supported   |
+|Sega CD      |tbd              |tbd             |
+|Gameboy      |Full speed       |Full speed      |
+|Gameboy Color|Full speed       |Full speed      |
+|Gameboy Adv. |Not supported    |Full speed      |
+|Nintendo DS  |Not supported    |Full speed      |
+|MAME         |Slow             |Full speed      |
+|FB Alpha     |Slow             |Full speed      |
+|FFMPEG       |Can play music   |Can play video  |
+|DOS          |Not supported    |Full speed      |
+|VirtualBoy   |Not supported    |tbd             |
+|WonderSwan   |Not supported    |tbd             |
+|Atari ST     |Not supported    |tbd             |
+|NeoGeo Pocket|Not supported    |Full speed      |
+|PCFX         |Not supported    |Full speed      |
+|Playstation  |Not supported    |Full speed      |
+|Nintendo 64  |Not supported    |Full speed      |
+|Cave Story   |FUll speed       |Full speed      |
