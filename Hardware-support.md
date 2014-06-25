@@ -51,7 +51,7 @@ This table shows which platforms can be emulated on each of our supported hardwa
 |PCFX         |Not supported    |Full speed      |
 |Playstation  |Not supported    |Full speed      |
 |Nintendo 64  |Not supported    |Full speed      |
-|Cave Story   |FUll speed       |Full speed      |
+|Cave Story   |Full speed       |Full speed      |
 
 # Joypads
 
