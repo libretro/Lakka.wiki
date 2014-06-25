@@ -55,6 +55,12 @@ This table shows which platforms can be emulated on each of our supported hardwa
 
 # Joypads
 
+This is the list of joypads supported by Lakka. These joypads will be automatically configured when plugged. Other joypads may work, but you will have to do the input configuration yourself.
+
+This list may be outdated, please refer to this page for the most up-to-date information https://github.com/lakkatv/retroarch-joypad-autoconfig
+
+If your joypad is not in this list, you can use `retroarch-joyconfig -a` in an ssh session to generate a configuration file and send it to us by mail or pull request.
+
 | Photo | Name                          | Comment |
 |-------|-------------------------------|---------|
 | ![photo](http://fr.titaninteractif.com/wp-content/uploads/2009/07/xbox360controller.jpg) | Wired Microsoft X-Box 360 pad | The bluetooth version is not supported, even with the wire) |
