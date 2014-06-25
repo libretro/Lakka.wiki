@@ -63,6 +63,6 @@ This table shows which platforms can be emulated on each of our supported hardwa
 |       | Thrustmaster Dual Trigger 3-in-1 | No central button |
 |       | Logitech Dual Action  | No central button |
 |       | SAITEK P880 | |
-| ![](http://media.ldlc.com/ld3/300/2002/LD0000451440.jpg) | THRUSTMASTER FireStorm Dual Analog 2  | No central button |
+| ![photo](http://media.ldlc.com/ld3/300/2002/LD0000451440.jpg) | THRUSTMASTER FireStorm Dual Analog 2  | No central button |
 
 Joypads with no central button can use a L3+R3 combo to trigger the menu.
