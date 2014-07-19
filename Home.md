@@ -35,11 +35,13 @@ We know [RetroPie](https://github.com/petrockblog/RetroPie-Setup) and [PiMAME](h
 These projects support only the RPi, while Lakka wants to support many other boards like the CubieTruck or the Radxa. This is what OpenELEC architecture will bring us: optimized build for a variety of platform and fast cross compilation.
 
 RetroPie uses [EmulationStation](https://github.com/Aloshi/EmulationStation) as frontend to many emulators, while Lakka decided to support RetroArch only and bring a nice menu _inside_ RetroArch. This choice have downsides because many libretro cores are slow on the Pi, but it brings the following features:
+
 * No joypad configuration, we use RetroArch autoconfig feature and it works for all consoles
 * You can pause your game and use savestates, take screenshots, swtich psx CD
 * Less code
 
 Other projects are based on general purpose distributions like Debian or Arch. Lakka is based on OpenELEC, with this, we get:
+
 * A 85mb read only filesystem you cannot break even with root access
 * A rock solid update system not based on packages, the whole filesystem and kernel are downloaded and replace the actual system
 * Fast compilation. Compiling the whole project including the linux kernel takes about 2h on a good computer
