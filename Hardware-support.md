@@ -33,12 +33,12 @@ This table shows which platforms can be emulated on each of our supported hardwa
 ||Atari Lynx   |Full speed       |Full speed      |Full speed       |Full speed       |
 |![Master System](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Master%20System.png)|Master System|Full speed       |Full speed      |Full speed       |Full speed       |
 ||Game Gear    |tbd              |tbd             |tbd              |tbd              |
-||Megadrive    |Full speed       |Full speed      |Full speed       |Full speed       |
+|![Mega Drive](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Mega%20Drive.png)|Mega Drive   |Full speed       |Full speed      |Full speed       |Full speed       |
 ||Sega 32X     |tbd              |Not supported   |tbd              |Full speed       |
 ||Sega CD      |tbd              |tbd             |tbd              |tbd              |
-||Gameboy      |Full speed       |Full speed      |Full speed       |Full speed       |
-||Gameboy Color|Full speed       |Full speed      |Full speed       |Full speed       |
-||Gameboy Adv. |Not supported    |Full speed      |tbd              |Too slow         |
+|![Game Boy](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game%20Boy.png)|Game Boy     |Full speed       |Full speed      |Full speed       |Full speed       |
+||Game Boy Color|Full speed       |Full speed      |Full speed       |Full speed       |
+||Game Boy Advance|Not supported    |Full speed      |tbd              |Too slow         |
 ||Nintendo DS  |Not supported    |Full speed      |tbd              |tbd              |
 ||MAME         |Slow             |Full speed      |tbd              |tbd              |
 ||FB Alpha     |Slow             |Full speed      |Full speed       |Full speed       |
