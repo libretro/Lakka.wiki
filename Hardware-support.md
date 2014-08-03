@@ -42,16 +42,16 @@ This table shows which platforms can be emulated on each of our supported hardwa
 |![Nintendo DS](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%20DS.png)|Nintendo DS |Not supported    |Full speed      |tbd              |tbd              |
 ||MAME         |Slow             |Full speed      |tbd              |tbd              |
 ||FB Alpha     |Slow             |Full speed      |Full speed       |Full speed       |
-||FFMPEG       |Can play music   |Can play video  |tbd              |tbd              |
-||DOS          |Not supported    |Full speed      |tbd              |tbd              |
-||VirtualBoy   |Not supported    |tbd             |tbd              |tbd              |
-||WonderSwan   |Not supported    |tbd             |tbd              |tbd              |
+|![FFmpeg](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/FFmpeg.png)|FFmpeg       |Can play music   |Can play video  |tbd              |tbd              |
+|![DOS](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/DOS.png)|DOS          |Not supported    |Full speed      |tbd              |tbd              |
+|![Virtual Boy](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Virtual%20Boy.png)|Virtual Boy |Not supported    |tbd             |tbd              |tbd              |
+|![WonderSwan](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/WonderSwan.png)|WonderSwan   |Not supported    |tbd             |tbd              |tbd              |
 ||Atari ST     |Not supported    |tbd             |tbd              |tbd              |
 ||NeoGeo Pocket|Not supported    |Full speed      |tbd              |Full speed       |
-||PCFX         |Not supported    |Full speed      |tbd              |Too slow         |
-||Playstation  |Not supported    |Full speed      |tbd              |Full speed       |
-||Nintendo 64  |Not supported    |Full speed      |tbd              |tbd              |
-||Cave Story   |Full speed       |Full speed      |tbd              |Full speed       |
+|![PC-FX](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC-FX.png)|PC-FX         |Not supported    |Full speed      |tbd              |Too slow         |
+|![PlayStation](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PlayStation.png)|PlayStation  |Not supported    |Full speed      |tbd              |Full speed       |
+|![Nintendo 64](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%2064.png)|Nintendo 64  |Not supported    |Full speed      |tbd              |tbd              |
+|![Cave Story](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Cave%20Story%20game%20engine.png)|Cave Story   |Full speed       |Full speed      |tbd              |Full speed       |
 
 # Joypads
 
