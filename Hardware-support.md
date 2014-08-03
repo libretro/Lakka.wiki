@@ -22,24 +22,24 @@ This table shows which platforms can be emulated on each of our supported hardwa
 
 |             |                 |Raspberry Pi     |Generic (PC)     |Cubieboard2/truck|WandBoard Quad   |
 |-------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-|![Atari2600](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Atari%202600.png)|Atari2600    |Full speed       |Full speed      |Full speed       |Full speed       |
-|![Vectrex](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Vectrex.png)|Vectrex      |tbd              |tbd             |tbd              |tbd              |
-|![Dinothawr](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game.png)|Dinothawr    |Full speed       |Full speed      |Full speed       |Full speed       |
-||Doom         |Full speed       |Full speed      |Full speed       |Full speed       |
+|![Atari 2600](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Atari%202600.png)|Atari 2600 |Full speed       |Full speed      |Full speed       |Full speed       |
+|![Vectrex](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Vectrex.png)|Vectrex |tbd              |tbd             |tbd              |tbd              |
+|![Dinothawr](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game.png)|Dinothawr |Full speed       |Full speed      |Full speed       |Full speed       |
+||Doom |Full speed |Full speed |Full speed |Full speed |
 |![NES](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%20Entertainment%20System.png)|NES          |Full speed       |Full speed      |Full speed       |Full speed       |
 |![SuperNES](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Super%20Nintendo%20Entertainment%20System.png)|SuperNES     |Almost full speed|Full speed      |Almost full speed|Full speed       |
 |![PC Engine](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC%20Engine.png)|PCEngine     |Full speed       |Full speed      |Full speed       |Full speed       |
 |![PC Engine PCE-CD](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC%20Engine%20PCE-CD.png)|PCEngine CD  |Almost full speed|Full speed      |Full speed       |Full speed       |
-||Atari Lynx   |Full speed       |Full speed      |Full speed       |Full speed       |
+|![Atari Lynx](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Atari%20Lynx.png)|Atari Lynx   |Full speed       |Full speed      |Full speed       |Full speed       |
 |![Master System](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Master%20System.png)|Master System|Full speed       |Full speed      |Full speed       |Full speed       |
 ||Game Gear    |tbd              |tbd             |tbd              |tbd              |
 |![Mega Drive](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Mega%20Drive.png)|Mega Drive   |Full speed       |Full speed      |Full speed       |Full speed       |
-||Sega 32X     |tbd              |Not supported   |tbd              |Full speed       |
-||Sega CD      |tbd              |tbd             |tbd              |tbd              |
+|![Mega Drive](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Mega%20Drive.png)|Sega 32X     |tbd              |Not supported   |tbd              |Full speed       |
+|![Mega Drive](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Mega%20Drive.png)|Sega CD      |tbd              |tbd             |tbd              |tbd              |
 |![Game Boy](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game%20Boy.png)|Game Boy     |Full speed       |Full speed      |Full speed       |Full speed       |
-||Game Boy Color|Full speed       |Full speed      |Full speed       |Full speed       |
-||Game Boy Advance|Not supported    |Full speed      |tbd              |Too slow         |
-||Nintendo DS  |Not supported    |Full speed      |tbd              |tbd              |
+|![Game Boy Color](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game%20Boy%20Color.png)|Game Boy Color|Full speed       |Full speed      |Full speed       |Full speed       |
+|![Game Boy Advance](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game%20Boy%20Advance.png)|Game Boy Advance|Not supported    |Full speed      |tbd              |Too slow         |
+|![Nintendo DS](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%20DS.png)|Nintendo DS |Not supported    |Full speed      |tbd              |tbd              |
 ||MAME         |Slow             |Full speed      |tbd              |tbd              |
 ||FB Alpha     |Slow             |Full speed      |Full speed       |Full speed       |
 ||FFMPEG       |Can play music   |Can play video  |tbd              |tbd              |
