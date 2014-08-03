@@ -28,10 +28,10 @@ This table shows which platforms can be emulated on each of our supported hardwa
 ||Doom         |Full speed       |Full speed      |Full speed       |Full speed       |
 |![NES](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%20Entertainment%20System.png)|NES          |Full speed       |Full speed      |Full speed       |Full speed       |
 |![SuperNES](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Super%20Nintendo%20Entertainment%20System.png)|SuperNES     |Almost full speed|Full speed      |Almost full speed|Full speed       |
-||PCEngine     |Full speed       |Full speed      |Full speed       |Full speed       |
-||PCEngine CD  |Almost full speed|Full speed      |Full speed       |Full speed       |
+|![PC Engine](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC%20Engine.png)|PCEngine     |Full speed       |Full speed      |Full speed       |Full speed       |
+|![PC Engine PCE-CD](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC%20Engine%20PCE-CD.png)|PCEngine CD  |Almost full speed|Full speed      |Full speed       |Full speed       |
 ||Atari Lynx   |Full speed       |Full speed      |Full speed       |Full speed       |
-||Master System|Full speed       |Full speed      |Full speed       |Full speed       |
+|![Master System](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Master%20System.png)|Master System|Full speed       |Full speed      |Full speed       |Full speed       |
 ||Game Gear    |tbd              |tbd             |tbd              |tbd              |
 ||Megadrive    |Full speed       |Full speed      |Full speed       |Full speed       |
 ||Sega 32X     |tbd              |Not supported   |tbd              |Full speed       |
