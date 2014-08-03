@@ -43,15 +43,14 @@ This table shows which platforms can be emulated on each of our supported hardwa
 ||MAME         |Slow             |Full speed      |tbd              |tbd              |
 ||FB Alpha     |Slow             |Full speed      |Full speed       |Full speed       |
 |![FFmpeg](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/FFmpeg.png)|FFmpeg       |Can play music   |Can play video  |tbd              |tbd              |
-|![DOS](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/DOS.png)|DOS          |Not supported    |Full speed      |tbd              |tbd              |
-|![Virtual Boy](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Virtual%20Boy.png)|Virtual Boy |Not supported    |tbd             |tbd              |tbd              |
-|![WonderSwan Color](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/WonderSwan%20Color.png)|WonderSwan Color |Not supported    |tbd             |tbd              |tbd              |
-||Atari ST |Not supported    |tbd             |tbd              |tbd              |
-|![Neo Geo Pocket (Color)](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Neo%20Geo%20Pocket%20(Color).png)|Neo Geo Pocket|Not supported    |Full speed      |tbd              |Full speed       |
-|![PC-FX](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC-FX.png)|PC-FX         |Not supported    |Full speed      |tbd              |Too slow         |
-|![PlayStation](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PlayStation.png)|PlayStation  |Not supported    |Full speed      |tbd              |Full speed       |
-|![Nintendo 64](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%2064.png)|Nintendo 64  |Not supported    |Full speed      |tbd              |tbd              |
-|![Cave Story](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Cave%20Story%20game%20engine.png)|Cave Story   |Full speed       |Full speed      |tbd              |Full speed       |
+|![DOS](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/DOS.png)|DOS          |Not supported |Full speed |tbd |tbd |
+|![Virtual Boy](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Virtual%20Boy.png)|Virtual Boy |Not supported |tbd |tbd |tbd |
+|![WonderSwan Color](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/WonderSwan%20Color.png)|WonderSwan Color |Not supported |tbd |tbd |tbd |
+|![Neo Geo Pocket (Color)](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Neo%20Geo%20Pocket%20(Color).png)|Neo Geo Pocket|Not supported |Full speed |tbd |Full speed |
+|![PC-FX](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PC-FX.png)|PC-FX         |Not supported |Full speed |tbd |Too slow |
+|![PlayStation](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/PlayStation.png)|PlayStation |Not supported |Full speed |tbd |Full speed |
+|![Nintendo 64](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%2064.png)|Nintendo 64 |Not supported |Full speed |tbd |tbd              |
+|![Cave Story](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Cave%20Story%20game%20engine.png)|Cave Story |Full speed |Full speed |tbd |Full speed |
 
 # Joypads
 
