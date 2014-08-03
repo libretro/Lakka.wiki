@@ -28,30 +28,30 @@ This table shows which platforms can be emulated on each of our supported hardwa
 ||Doom         |Full speed       |Full speed      |Full speed       |Full speed       |
 |![NES](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Nintendo%20Entertainment%20System.png)|NES          |Full speed       |Full speed      |Full speed       |Full speed       |
 |![SuperNES](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Super%20Nintendo%20Entertainment%20System.png)|SuperNES     |Almost full speed|Full speed      |Almost full speed|Full speed       |
-|PCEngine     |Full speed       |Full speed      |Full speed       |Full speed       |
-|PCEngine CD  |Almost full speed|Full speed      |Full speed       |Full speed       |
-|Atari Lynx   |Full speed       |Full speed      |Full speed       |Full speed       |
-|Master System|Full speed       |Full speed      |Full speed       |Full speed       |
-|Game Gear    |tbd              |tbd             |tbd              |tbd              |
-|Megadrive    |Full speed       |Full speed      |Full speed       |Full speed       |
-|Sega 32X     |tbd              |Not supported   |tbd              |Full speed       |
-|Sega CD      |tbd              |tbd             |tbd              |tbd              |
-|Gameboy      |Full speed       |Full speed      |Full speed       |Full speed       |
-|Gameboy Color|Full speed       |Full speed      |Full speed       |Full speed       |
-|Gameboy Adv. |Not supported    |Full speed      |tbd              |Too slow         |
-|Nintendo DS  |Not supported    |Full speed      |tbd              |tbd              |
-|MAME         |Slow             |Full speed      |tbd              |tbd              |
-|FB Alpha     |Slow             |Full speed      |Full speed       |Full speed       |
-|FFMPEG       |Can play music   |Can play video  |tbd              |tbd              |
-|DOS          |Not supported    |Full speed      |tbd              |tbd              |
-|VirtualBoy   |Not supported    |tbd             |tbd              |tbd              |
-|WonderSwan   |Not supported    |tbd             |tbd              |tbd              |
-|Atari ST     |Not supported    |tbd             |tbd              |tbd              |
-|NeoGeo Pocket|Not supported    |Full speed      |tbd              |Full speed       |
-|PCFX         |Not supported    |Full speed      |tbd              |Too slow         |
-|Playstation  |Not supported    |Full speed      |tbd              |Full speed       |
-|Nintendo 64  |Not supported    |Full speed      |tbd              |tbd              |
-|Cave Story   |Full speed       |Full speed      |tbd              |Full speed       |
+||PCEngine     |Full speed       |Full speed      |Full speed       |Full speed       |
+||PCEngine CD  |Almost full speed|Full speed      |Full speed       |Full speed       |
+||Atari Lynx   |Full speed       |Full speed      |Full speed       |Full speed       |
+||Master System|Full speed       |Full speed      |Full speed       |Full speed       |
+||Game Gear    |tbd              |tbd             |tbd              |tbd              |
+||Megadrive    |Full speed       |Full speed      |Full speed       |Full speed       |
+||Sega 32X     |tbd              |Not supported   |tbd              |Full speed       |
+||Sega CD      |tbd              |tbd             |tbd              |tbd              |
+||Gameboy      |Full speed       |Full speed      |Full speed       |Full speed       |
+||Gameboy Color|Full speed       |Full speed      |Full speed       |Full speed       |
+||Gameboy Adv. |Not supported    |Full speed      |tbd              |Too slow         |
+||Nintendo DS  |Not supported    |Full speed      |tbd              |tbd              |
+||MAME         |Slow             |Full speed      |tbd              |tbd              |
+||FB Alpha     |Slow             |Full speed      |Full speed       |Full speed       |
+||FFMPEG       |Can play music   |Can play video  |tbd              |tbd              |
+||DOS          |Not supported    |Full speed      |tbd              |tbd              |
+||VirtualBoy   |Not supported    |tbd             |tbd              |tbd              |
+||WonderSwan   |Not supported    |tbd             |tbd              |tbd              |
+||Atari ST     |Not supported    |tbd             |tbd              |tbd              |
+||NeoGeo Pocket|Not supported    |Full speed      |tbd              |Full speed       |
+||PCFX         |Not supported    |Full speed      |tbd              |Too slow         |
+||Playstation  |Not supported    |Full speed      |tbd              |Full speed       |
+||Nintendo 64  |Not supported    |Full speed      |tbd              |tbd              |
+||Cave Story   |Full speed       |Full speed      |tbd              |Full speed       |
 
 # Joypads
 
