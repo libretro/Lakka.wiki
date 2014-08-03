@@ -20,10 +20,10 @@ Support for Vivante GPU has been added very recently. We are currently porting L
 
 This table shows which platforms can be emulated on each of our supported hardware. Please note that the hardware of a PC can vary a lot.
 
-|             |Raspberry Pi     |Generic (PC)    |Cubieboard2/truck|WandBoard Quad   |
-|-------------|-----------------|----------------|-----------------|-----------------|
-|Atari2600    |Full speed       |Full speed      |Full speed       |Full speed       |
-|Vectrex      |tbd              |tbd             |tbd              |tbd              |
+|             |                 |Raspberry Pi     |Generic (PC)     |Cubieboard2/truck|WandBoard Quad   |
+|-------------|-----------------|-----------------|-----------------|-----------------|-----------------|
+|[Atari2600](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Atari%202600.png)|Atari2600    |Full speed       |Full speed      |Full speed       |Full speed       |
+|[Vectrex](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Vectrex.png)|Vectrex      |tbd              |tbd             |tbd              |tbd              |
 |Dinothawr    |Full speed       |Full speed      |Full speed       |Full speed       |
 |Doom         |Full speed       |Full speed      |Full speed       |Full speed       |
 |NES          |Full speed       |Full speed      |Full speed       |Full speed       |
