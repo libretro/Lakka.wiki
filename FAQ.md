@@ -1,7 +1,3 @@
----
-title: FAQ
----
-
 ### How to upgrade Lakka without flashing the whole SD card (if possible) ?
 
 It is possible, see this: https://github.com/Niouby/Lakka/wiki/Upgrading-Lakka
@@ -13,6 +9,12 @@ There is a documentation for RGUI here: https://github.com/libretro/RetroArch/wi
 ### How to use the jack audio output on RPi ?
 
 Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you're using a real HDMI wire and TV, you can plug your headphones on the TV. However, there may be a way to use configure the RPi to force Jack audio output in the config.txt file of the System partition.
+
+### How to use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard... ?
+
+These devices have more than one alsa cards. The distribution sets the HDMI card as default. You can override this setting in retroarch config:
+
+    audio_device = "hw:0,0"
 
 ### How to configure Wifi or more generally how to configure the network ?
 
@@ -26,7 +28,7 @@ Yes, I use arp-scan or other tools to get the IP. SSH is enabled by default (but
 
 All keyboards should work fine, if yours is not working, please tell us wich model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypad first.
 
-A list of supported joypad is here: https://github.com/Niouby/retroarch-joypad-autoconfig
+A list of supported joypad is here: https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev
 Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
 
 ### How to debug RetroArch
@@ -51,7 +53,7 @@ You have to push the central button once, and it should start working.
 
 ### My XBOX Wireless controller does not work
 
-Sorry, we don't support XBOX Wireless controllers for now, as they need a proprietary Bluetooth dongle that we don't have.
+Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller.
 
 ### I use Raspberry Pi and HDMI on a TV and I get no sound
 
