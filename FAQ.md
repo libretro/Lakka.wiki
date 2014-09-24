@@ -1,3 +1,7 @@
+### How to get the nice graphical menu?
+
+Get a nightly build from here : http://sources.lakka.tv/nightly
+
 ### Is Raspberry Pi B+ supported?
 
 Yes, but you need to use a nightly build from here : http://sources.lakka.tv/nightly
@@ -73,3 +77,8 @@ Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
 In Settings -> Video Settings, disable VSync.
 
 Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
+
+### How to develop games for Lakka?
+
+You need to know C or C++ for now.
+Read the commit log here https://github.com/Kivutar/libretro-experiment
