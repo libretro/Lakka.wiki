@@ -1,26 +1,30 @@
-### How to upgrade Lakka without flashing the whole SD card (if possible) ?
+### Is Raspberry Pi B+ supported?
+
+Yes, but you need to use a nightly build from here : http://sources.lakka.tv/nightly
+
+### How to upgrade Lakka without flashing the whole SD card (if possible)?
 
 It is possible, see this: https://github.com/lakkatv/Lakka/wiki/Upgrading-Lakka
 
-### What are all the menu items for ?
+### What are all the menu items for?
 
 There is a documentation for RGUI here: https://github.com/libretro/RetroArch/wiki/RGUI
 
-### How to use the jack audio output on RPi ?
+### How to use the jack audio output on RPi?
 
 Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you're using a real HDMI wire and TV, you can plug your headphones on the TV. However, there may be a way to use configure the RPi to force Jack audio output in the config.txt file of the System partition.
 
-### How to use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard... ?
+### How to use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard...?
 
 These devices have more than one alsa cards. The distribution sets the HDMI card as default. You can override this setting in retroarch config:
 
     audio_device = "hw:0,0"
 
-### How to configure Wifi or more generally how to configure the network ?
+### How to configure Wifi or more generally how to configure the network?
 
 Use connmanctl https://wiki.archlinux.org/index.php/Connman
 
-### Is it possible to access the OS with SSH ?
+### Is it possible to access the OS with SSH?
 
 Yes, I use arp-scan or other tools to get the IP. SSH is enabled by default (but you can disable it by touching a file somewhere). Credentials are root:root.
 
