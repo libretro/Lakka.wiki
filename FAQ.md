@@ -2,9 +2,9 @@
 
 Yes, but you need to use a nightly build from here : http://sources.lakka.tv/nightly
 
-### How to upgrade Lakka without flashing the whole SD card (if possible)?
+### How to upgrade Lakka without flashing the whole SD card?
 
-It is possible, see this: https://github.com/lakkatv/Lakka/wiki/Upgrading-Lakka
+See this: https://github.com/lakkatv/Lakka/wiki/Upgrading-Lakka
 
 ### What are all the menu items for?
 
