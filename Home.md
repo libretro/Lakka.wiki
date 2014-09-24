@@ -56,7 +56,7 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 
 ## Contributing
 
-You can contribute to Lakka but as the project is still very young, please get in touch with us before so efforts don't get wasted. We hang on the IRC chans #retroarch and #soul9 on Freenode.
+You can contribute to Lakka but as the project is still very young, please get in touch with us before so efforts don't get wasted. We hang on the IRC chans #retroarch and #lakkatv on Freenode.
 
 * [Fix an issue](https://github.com/lakkatv/Lakka/issues)
 * [Contributing your joypad config]
