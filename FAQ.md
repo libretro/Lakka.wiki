@@ -1,4 +1,4 @@
-### How to get the nice graphical menu?
+### How do I get the nice graphical menu?
 
 Get a nightly build from here : http://sources.lakka.tv/nightly
 
@@ -6,7 +6,7 @@ Get a nightly build from here : http://sources.lakka.tv/nightly
 
 Yes, but you need to use a nightly build from here : http://sources.lakka.tv/nightly
 
-### How to upgrade Lakka without flashing the whole SD card?
+### How do I upgrade Lakka without flashing the whole SD card?
 
 See this: https://github.com/lakkatv/Lakka/wiki/Upgrading-Lakka
 
@@ -14,11 +14,11 @@ See this: https://github.com/lakkatv/Lakka/wiki/Upgrading-Lakka
 
 There is a documentation for RGUI here: https://github.com/libretro/RetroArch/wiki/RGUI
 
-### How to use the jack audio output on RPi?
+### How do I use the jack audio output on RPi?
 
 Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you're using a real HDMI wire and TV, you can plug your headphones on the TV. However, there may be a way to use configure the RPi to force Jack audio output in the config.txt file of the System partition.
 
-### How to use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard...?
+### How do I use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard...?
 
 These devices have more than one alsa cards. The distribution sets the HDMI card as default. You can override this setting in retroarch config:
 
@@ -39,7 +39,7 @@ All keyboards should work fine, if yours is not working, please tell us wich mod
 A list of supported joypad is here: https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev
 Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
 
-### How to debug RetroArch
+### How do I debug RetroArch
 
 Login using SSH, and stop retroarch.service:
 
@@ -51,7 +51,7 @@ Launch retroarch manualy:
 
 And you'll get logs.
 
-### How to overclock Raspberry Pi CPU?
+### How do I overclock Raspberry Pi CPU?
 
 Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
 
@@ -63,22 +63,22 @@ You have to push the central button once, and it should start working.
 
 Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller.
 
-### I use Raspberry Pi and HDMI on a TV and I get no sound
+### I use Raspberry Pi and HDMI on a TV and I do not get sound
 
 This can happen on some TVs. 
 Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI whatever the TV says.
 
-### I use Raspberry Pi and an HDMI to DVI adapter, and it does not boot
+### I use Raspberry Pi and a HDMI to DVI adapter, and it does not boot
 
 Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
 
-### Using Raspberry Pi on some particular TV, everything is slow
+### When Using Raspberry Pi on some particular TV, everything is slow
 
 In Settings -> Video Settings, disable VSync.
 
 Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
-### How to develop games for Lakka?
+### How do I develop games for Lakka?
 
 You need to know C or C++ for now.
 Read the commit log here https://github.com/Kivutar/libretro-experiment
