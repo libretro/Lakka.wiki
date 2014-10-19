@@ -24,7 +24,7 @@ These devices have more than one alsa cards. The distribution sets the HDMI card
 
     audio_device = "hw:0,0"
 
-### How to configure Wifi or more generally how to configure the network?
+### How do I configure Wifi or more generally how to configure the network?
 
 Use connmanctl https://wiki.archlinux.org/index.php/Connman
 
