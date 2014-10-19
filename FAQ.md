@@ -32,14 +32,14 @@ Use connmanctl https://wiki.archlinux.org/index.php/Connman
 
 Yes, I use arp-scan or other tools to get the IP. SSH is enabled by default (but you can disable it by touching a file somewhere). Credentials are root:root.
 
-### How good (or bad) is the support for known joypads, keyboards
+### How good (or bad) is the support for known joypads, keyboards?
 
 All keyboards should work fine, if yours is not working, please tell us wich model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypad first.
 
 A list of supported joypad is here: https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev
 Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
 
-### How do I debug RetroArch
+### How do I debug RetroArch?
 
 Login using SSH, and stop retroarch.service:
 
@@ -55,24 +55,24 @@ And you'll get logs.
 
 Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
 
-### My PS3 controller does not work
+### Why doesn't my PS3 controller work?
 
 You have to push the central button once, and it should start working.
 
-### My XBOX Wireless controller does not work
+### Why doesn't my XBOX Wireless controller work?
 
 Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller.
 
-### I use Raspberry Pi and HDMI on a TV and I do not get sound
+### I use Raspberry Pi and HDMI on a TV, Why do I not get sound?
 
 This can happen on some TVs. 
 Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI whatever the TV says.
 
-### I use Raspberry Pi and a HDMI to DVI adapter, and it does not boot
+### I use Raspberry Pi and a HDMI to DVI adapter, Why does it not boot?
 
 Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
 
-### When Using Raspberry Pi on some particular TV, everything is slow
+### When I Use Raspberry Pi on some particular TV, everything is slow, Why?
 
 In Settings -> Video Settings, disable VSync.
 
