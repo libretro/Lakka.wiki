@@ -22,7 +22,7 @@ This table shows which platforms can be emulated on each of our supported hardwa
 
 |             |                 |Raspberry Pi     |Generic (PC)     |Cubieboard2/truck|WandBoard Quad   |
 |-------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-|![Atari 2600](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Atari%202600.png)|Atari 2600 |Full speed       |Full speed      |Full speed       |Full speed       |
+|![Atari 2600](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/256/Atari%202600.png)|Atari 2600 |Full speed       |Full speed      |Full speed       |Full speed       |
 |![Vectrex](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Vectrex.png)|Vectrex |tbd              |tbd             |tbd              |tbd              |
 |![Dinothawr](https://raw.githubusercontent.com/libretro/retroarch-assets/master/lakka/flatui/64/Game.png)|Dinothawr |Full speed       |Full speed      |Full speed       |Full speed       |
 ||Doom |Full speed |Full speed |Full speed |Full speed |
