@@ -82,3 +82,7 @@ Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
 You need to know C or C++ for now.
 Read the commit log here https://github.com/Kivutar/libretro-experiment
+
+### I get no inputs on my Cubietruck
+
+Do not use the USB OTG to power your Cubietruck, use the barel instead.
