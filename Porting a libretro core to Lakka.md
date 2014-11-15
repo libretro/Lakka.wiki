@@ -1,5 +1,5 @@
 Most of the existing libretro cores are listed [here](https://github.com/libretro/libretro-super/tree/master/dist/info).
-The libretro cores we already ported are listed [here](https://github.com/Niouby/Lakka/tree/lakka/packages/RPi-Lakka).
+The libretro cores we already ported are listed [here](https://github.com/lakkatv/Lakka/tree/lakka/packages/lakka).
 
 You have to read this before porting cores to Lakka : https://github.com/lakkatv/Lakka/wiki/Compiling%20Lakka
 
