@@ -17,13 +17,13 @@ The procedure depends on what OS you're using on your own computer, and is descr
 
 The SAMBA service will let you access the following folders:
 
- * ROMs - to store content like ROMs, films, music
- * Savefiles - RetroArch will save here the state of the games
- * Savestates - RetroArch will save here the quicksave states
- * Screenshots - RetroArch will save here the screenshots
- * Shaders - Unused yet, to store shaders
- * System - to store BIOSes
- * Update - put your update files here, to update the system
+ * **ROMs** - to store content like ROMs, films, music
+ * **Savefiles** - RetroArch will save here the state of the games
+ * **Savestates** - RetroArch will save here the quicksave states
+ * **Screenshots** - RetroArch will save here the screenshots
+ * **Shaders** - Unused yet, to store shaders
+ * **System** - to store BIOSes
+ * **Update** - put your update files here, to update the system
 
 ## By mounting Lakka filesystem on your computer
 
