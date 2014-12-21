@@ -60,6 +60,8 @@ TODO
 
 ## Serial
 
+On the development boards, using an USB to TTL cable can give you access to the serial console.
+
 TODO
 
 # Configuring Lakka
