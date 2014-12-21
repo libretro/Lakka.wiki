@@ -5,7 +5,7 @@
  * **The system:** The Lakka Operating System
  * **Your Lakka box:** Your hardware running the system
 
-# Accessing Lakka
+# Accessing Lakka command line interface
 
 Accessing Lakka is usefull if you want to debug the system, or if you need to edit the configuration file manually. It is for advanced users only. For begginners, using the graphical interface should be enough.
 
@@ -81,6 +81,8 @@ Then start retroarch using the service:
 Or launch it manually (usefull to get a log):
 
     retroarch
+
+Finally, you can also configure Lakka by mounting your SD card or USB key on your PC, and editing the configuration file with a text editor.
 
 ## Menu driver
 
