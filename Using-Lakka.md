@@ -14,7 +14,7 @@ You will need an SSH client to connect to your box. You will also need to know t
 
 #### On Linux
 
-If you're on Linux, you can install the arp-scan utility, and run this command in a terminal:
+If you're on Linux, you can install the *arp-scan* utility, and run this command in a terminal:
 
     sudo arp-scan -l
 
@@ -49,7 +49,11 @@ SSH will then ask for your password, the default password is *root*.
 
 ## Direct access
 
+TODO
+
 ## Serial
+
+TODO
 
 # Configuring Lakka
 
