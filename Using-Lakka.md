@@ -29,6 +29,10 @@ The SAMBA service will let you access the following folders:
 
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition.
 
+## By using SCP or SSHFS
+
+TODO
+
 # Accessing Lakka command line interface
 
 Accessing Lakka command line interface is usefull if you want to debug the system, or if you need to edit the configuration file manually. It is for advanced users only. For begginners, using the graphical interface should be enough.
