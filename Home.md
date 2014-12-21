@@ -53,6 +53,7 @@ Other projects are based on general purpose distributions like Debian or Arch. L
 * [Downloading and installing a prebuilt image](http://www.lakka.tv/get)
 * [Compiling Lakka](wiki/Compiling Lakka)
 * [Upgrading Lakka](wiki/Upgrading Lakka)
+* [Using Lakka](wiki/Using Lakka)
 
 ## Contributing
 
