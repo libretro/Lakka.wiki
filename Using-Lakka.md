@@ -1,5 +1,7 @@
 # Accessing Lakka
 
+Accessing Lakka is usefull if you want to debug the system, or if you need to edit the configuration file manually. It is for advanced users only. For begginners, using the graphical interface should be enough.
+
 ## SSH
 
 The easiest way to configure Lakka is to connect it via SSH. SSH is a service running on your Lakka box, it lets you run commands on your box, such as editing configuration files.
@@ -50,6 +52,24 @@ SSH will then ask for your password, the default password is *root*.
 ## Serial
 
 # Configuring Lakka
+
+You can configure Lakka using the graphical interface. Please note that some settings (lke menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Quit RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
+
+Or you can also edit the configuration file by hand, while connected using SSH. To edit the configuration file, you need to stop the service first:
+
+    systemctl stop retroarch
+
+Then edit the config file:
+
+    nano .config/retroarch/retroarch.cfg
+
+Then start retroarch using the service:
+
+    systemctl start retroarch
+
+Or launch it manually (usefull to get a log):
+
+    retroarch
 
 ## Input settings
 
