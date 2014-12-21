@@ -115,3 +115,14 @@ To list those cards, you have to connect via SSH and type one of these commands:
 
 ### Setting audio_device
 
+The config key for the audio device is *audio_device*. You can set it manually, or use the graphical interface and a USB keyboard to set it. For example:
+
+    audio_device = "hw:0,0"
+
+### Wifi
+
+TODO
+
+### Netplay
+
+TODO
