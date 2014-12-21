@@ -1,3 +1,5 @@
+Welcome to Lakka user guide. This document is aimed at beginner users and intermediate users. You will learn here how to use your system, access its files, debug it, upgrade it, and more.
+
 # Glossary
 
  * **RetroArch:** It is the main software included in Lakka, RetroArch is a frontend able to run *libretro cores*. It handles video, inputs, configuration, and more.
@@ -27,7 +29,7 @@ The SAMBA service will let you access the following folders:
 
 ## By mounting Lakka filesystem on your computer
 
-If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files `.config/retroarch/`.
+If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
 ## By using SCP or SSHFS
 
