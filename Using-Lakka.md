@@ -44,6 +44,8 @@ If you're on Windows, you can install this http://www.netscantools.com/nstpro_ar
 
 #### On Mac OS X
 
+Maybe using <http://rudix.org/packages/arp-scan.html>
+
 TODO
 
 ### Connecting your box using an SSH client
