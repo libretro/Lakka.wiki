@@ -21,9 +21,9 @@ You will get this kind of output
     Interface: wlan0, datalink type: EN10MB (Ethernet)
     Starting arp-scan 1.9 with 256 hosts (http://www.nta-monitor.com/tools/arp-scan/)
     192.168.0.14	f4:ca:e5:67:fe:7e	FREEBOX SA
-    192.168.0.1	cc:3a:61:37:e2:95	SAMSUNG ELECTRO MECHANICS CO., LTD.
-    192.168.0.1	cc:3a:61:37:e2:95	SAMSUNG ELECTRO MECHANICS CO., LTD. (DUP: 2)
-    192.168.0.5	d0:92:9e:a7:6b:24	(Unknown)
+    192.168.0.1		cc:3a:61:37:e2:95	SAMSUNG ELECTRO MECHANICS CO., LTD.
+    192.168.0.1		cc:3a:61:37:e2:95	SAMSUNG ELECTRO MECHANICS CO., LTD. (DUP: 2)
+    192.168.0.5		d0:92:9e:a7:6b:24	(Unknown)
     192.168.0.254	f4:ca:e5:49:f6:b5	FREEBOX SA
     
     5 packets received by filter, 0 packets dropped by kernel
