@@ -85,3 +85,33 @@ If your joypad is not recognized by Lakka, you have two choice. One is to use th
 
 ## Video settings
 
+### Resolution
+
+TODO
+
+### Vsync
+
+TODO
+
+### Threaded video driver
+
+## Audio settings
+
+Configuring audio becomes tricky on devices with more than one audio cards. Some boards like  Cubieboard2, Banana Pi, Cuboxi, or Hummingboard have two or three audio cards. For example, on Cubieboard2, the first card *hw:0,0* will output through jack, while the second card *hw:0,1* will output through HDMI.
+
+Generic PCs can have even more.
+
+Lakka can use only one of these cards at a time. So if you get no sound, it means you need to switch to another card.
+
+### Listing your audio cards
+
+To list those cards, you have to connect via SSH and type one of these commands:
+
+    aplay -l
+
+    aplay -L
+
+    cat /proc/asound/cards
+
+### Setting audio_device
+
