@@ -5,9 +5,23 @@
  * **The system:** The Lakka Operating System
  * **Your Lakka box:** Your hardware running the system
 
+# Accessing Lakka filesystem
+
+Accessing Lakka filesystem is usefull to send content like ROMs or BIOSes to your Lakka box, or download contents like screeshots or savefiles from your box.
+
+## Using SAMBA
+
+SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files. Your box needs to be connected to your network using an ethernet cable.
+
+The procedure depends on what OS you're using on your own computer, and is described on the installation guide here: <http://www.lakka.tv/get/>
+
+## By mounting Lakka filesystem on your computer
+
+If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition.
+
 # Accessing Lakka command line interface
 
-Accessing Lakka is usefull if you want to debug the system, or if you need to edit the configuration file manually. It is for advanced users only. For begginners, using the graphical interface should be enough.
+Accessing Lakka command line interface is usefull if you want to debug the system, or if you need to edit the configuration file manually. It is for advanced users only. For begginners, using the graphical interface should be enough.
 
 ## SSH
 
