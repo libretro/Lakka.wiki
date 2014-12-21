@@ -119,10 +119,10 @@ The config key for the audio device is *audio_device*. You can set it manually, 
 
     audio_device = "hw:0,0"
 
-### Wifi
+## Wifi
 
 TODO
 
-### Netplay
+## Netplay
 
 TODO
