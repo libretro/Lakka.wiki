@@ -67,7 +67,7 @@ Use putty to connect your Lakka box, enter the IP of your box in the hostname fi
 
 ## Direct access
 
-Accessing Lakka command line interface by direct access is only possible in very recent nightly builds (starting from 2014-12-22). You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable tty service and disable retroarch service. Will will also need to plug an USB keyboard to switch to tty3 and type commands.
+Accessing Lakka command line interface by direct access is only possible in very recent nightly builds (starting from 2014-12-22). You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable tty service and disable retroarch service. You will also need to plug an USB keyboard to switch to tty3 and type commands.
 
 ### Editing the cmdline
 
@@ -99,7 +99,7 @@ TODO
 
 # Configuring Lakka
 
-You can configure Lakka using the graphical interface. Please note that some settings (lke menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Quit RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
+You can configure Lakka using the graphical interface. Please note that some settings (such as menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Quit RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
 
 Or you can also edit the configuration file by hand, while connected using SSH. To edit the configuration file, you need to stop the service first:
 
