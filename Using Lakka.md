@@ -67,7 +67,29 @@ Use putty to connect your Lakka box, enter the IP of your box in the hostname fi
 
 ## Direct access
 
+Accessing Lakka command line interface by direct access is only possible in very recent nightly builds (starting from 2014-12-22). You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable tty service and disable retroarch service. Will will also need to plug an USB keyboard to switch to tty3 and type commands.
+
+### Editing the cmdline
+
+You have to ensure that these options are present in the cmdline:
+
+    tty retroarch=0
+
+#### On Raspberry Pi
+
+Edit cmdline.txt in the first partition of your SD card.
+
+#### On PC
+
+Hit tab while on the boot screen, this will let you edit the cmdline.
+
+#### On Cuboxi
+
 TODO
+
+### Switching to tty3
+
+Once the system is booting, you will not see RetroArch launching. It's normal, since we disabled retroarch service. You then need to switch to tty3 by hitting CTRL + ALT + F3. You will get a command prompt and be able to type commands.
 
 ## Serial
 
