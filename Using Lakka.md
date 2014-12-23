@@ -29,11 +29,13 @@ The SAMBA service will let you access the following folders:
  * **System** - to store BIOSes
  * **Update** - put your update files here, to update the system
 
-## By mounting Lakka filesystem on your computer
+## Mounting Lakka filesystem on your computer
 
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
-## By using SCP or SSHFS
+## Using SCP or SSHFS
+
+First, you need to [find the IP of your Lakka box](wiki/Finding the IP of your Lakka box)
 
 TODO
 
