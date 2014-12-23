@@ -1,3 +1,5 @@
+Our graphical interface is not yet able to display the current IP of your box, so you will have to use a networking utility to find the IP address of your box in your network. Knowing this address is required to connect your box using SSH, SCP or SSHFS.
+
 # On Linux
 
 If you're on Linux, you can install the *arp-scan* utility, and run this command in a terminal:
