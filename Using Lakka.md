@@ -51,13 +51,19 @@ To access your Lakka box through SSH, you need to connect your box to your route
 
 You will need an SSH client to connect to your box. You will also need to [know the IP address of your Lakka box](Finding the IP of your Lakka box).
 
-### Connecting your box using an SSH client
+### On Linux or Mac OS X
 
 If you're using Linux or Mac OS X, there is already an SSH client on your system. Just open a terminal, and type this command:
 
     ssh root@ip-of-your-box
 
 SSH will then ask for your password, the default password is *root*.
+
+### On Windows
+
+On Windows, you will need an SSH client like [Putty](http://www.putty.org/)
+
+Use putty to connect your Lakka box, enter the IP of your box in the hostname field, set SSH connection type. The username is *root* and the password is *root* too.
 
 ## Direct access
 
