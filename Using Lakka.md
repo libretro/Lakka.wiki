@@ -11,7 +11,7 @@ Welcome to Lakka user guide. This document is aimed at beginner users and interm
  * **Bootloader:** the software responsible of booting the kernel
  * **kernel:** the core component of the system
  * **The init system:** the software and scripts responsible of initializing the system, and launching RetroArch
- * **comdline:** a list of options passed by the bootloader to the kernel and the init system
+ * **cmdline:** a list of options passed by the bootloader to the kernel and the init system
 
 # Accessing Lakka filesystem
 
