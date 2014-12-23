@@ -77,11 +77,11 @@ You have to ensure that these options are present in the cmdline:
 
 #### On Raspberry Pi
 
-Edit cmdline.txt in the first partition of your SD card.
+Edit cmdline.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file. Once done, start your Lakka box with an USB keyboard.
 
 #### On PC
 
-Hit tab while on the boot screen, this will let you edit the cmdline.
+Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, this will let you edit the cmdline.
 
 #### On Cuboxi
 
