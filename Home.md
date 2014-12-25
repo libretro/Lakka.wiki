@@ -23,6 +23,8 @@ You can contribute to Lakka but as the project is still very young, please get i
 
 # Support
 
+Before reporting a bug by mail, please make sure to have read the FAQ and to have checked the [bug tracker](https://github.com/lakkatv/Lakka/issues).
+
 * [FAQ](wiki/FAQ)
 * [IRC](irc://irc.freenode.org/#lakkatv)
 * [Contact form](http://www.lakka.tv/contact)
