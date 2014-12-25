@@ -39,7 +39,7 @@ If you're on Linux, you can mount the second partition of your SD card/USB pendr
 
 ## Using SCP or SSHFS
 
-First, you need to [find the IP of your Lakka box](Finding the IP of your Lakka box)
+First, you need to [find the IP of your Lakka box](wiki/Finding the IP of your Lakka box)
 
 TODO
 
