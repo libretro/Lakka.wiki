@@ -6,24 +6,38 @@ Works well, but poor performance. Means less cores can run at full speed. Non pl
 
 ### Generic (PC)
 
-Works well too, performance depends on your hardware. ATI, Nvidia and Intel graphic cards should work. On PC, you will have to flash a USB drive. This drive can be used as a live environment, allowing you to try Lakka on your hardware without installing it. The drive can also be used to install Lakka on your PC, but does not support dual boot so you'd better use a dedicated machine like a NUC.
+Works well too, performance depends on your hardware. ATI, Nvidia and Intel 
+graphic cards should work. On PC, you will have to flash a USB drive. This drive
+can be used as a live environment, allowing you to try Lakka on your hardware 
+without installing it. The drive can also be used to install Lakka on your PC, 
+but does not support dual boot so you'd better use a dedicated machine like a 
+NUC.
 
 ### Cubieboard2, Cubietruck and Banana Pi (A20)(MALI)
 
-RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad quality of MALI GLES userspace drivers provided by these platforms make it a bad choice for gaming. The kernel is also stuck at 3.4, version not supported by systemd. Lakka is being ported to these boards anyway. There is still a bug preventing to use the XMB like menu. But games are playable.
+RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad 
+quality of MALI GLES userspace drivers provided by these platforms make it a bad
+choice for gaming. The kernel is also stuck at 3.4, version not supported by 
+systemd. Lakka is being ported to these boards anyway. There is still a bug 
+preventing to use the XMB like menu. But games are playable.
 
 ### WandBoard, Hummingboard and Cubox-i (i.MX6)(Vivante)
 
-Support for Vivante GPU has been added very recently. We are currently porting Lakka to WandBoard Quad, and the result is promising. It can play PS1 games at full speed, but it's not yet the case for GBA games.
+Support for Vivante GPU has been added very recently. We have ported Lakka to 
+WandBoard Quad, but this port is abandonned for now. However, the Hummingboard 
+and the Cubox-i are well supported. It can play PS1, Arcade and GBA games at 
+full speed.
 
 ## Which systems are supported?
 
-This table shows which platforms can be emulated on each of our supported hardware. Please note that the hardware of a PC can vary a lot.
+This table shows which platforms can be emulated on each of our supported hardware.  
+Please note that the hardware of a PC can vary a lot, and performance accordingly.
 
 |                 |Raspberry Pi     |Generic (PC)     |A20              |i.MX6 i2ex       |
 |-----------------|-----------------|-----------------|-----------------|-----------------|
 |Atari 2600       |Full speed       |Full speed       |Full speed       |Full speed       |
-|Vectrex          |tbd              |tbd              |tbd              |tbd              |
+|Atari 7800       |Too slow         |Full speed       |tbd              |tbd              |
+|Vectrex          |Full speed       |Full speed       |Full speed       |Full speed       |
 |Dinothawr        |Full speed       |Full speed       |Full speed       |Full speed       |
 |Doom             |Full speed       |Full speed       |Full speed       |Full speed       |
 |NES              |Full speed       |Full speed       |Full speed       |Full speed       |
@@ -38,9 +52,9 @@ This table shows which platforms can be emulated on each of our supported hardwa
 |Sega CD          |tbd              |tbd              |tbd              |tbd              |
 |Game Boy         |Full speed       |Full speed       |Full speed       |Full speed       |
 |Game Boy Color   |Full speed       |Full speed       |Full speed       |Full speed       |
-|Game Boy Advance |Not supported    |Full speed       |tbd              |Too slow         |
+|Game Boy Advance |Almost full speed|Full speed       |tbd              |Full speed       |
 |Nintendo DS      |Not supported    |Full speed       |tbd              |tbd              |
-|MAME             |Slow             |Full speed       |tbd              |tbd              |
+|MAME             |Too slow         |Full speed       |tbd              |tbd              |
 |FB Alpha         |Slow             |Full speed       |Full speed       |Full speed       |
 |FFmpeg           |Can play music   |Can play video   |tbd              |tbd              |
 |DOS              |Not supported    |Full speed       |tbd              |tbd              |
@@ -48,20 +62,26 @@ This table shows which platforms can be emulated on each of our supported hardwa
 |WonderSwan Color |Not supported    |tbd              |tbd              |tbd              |
 |Neo Geo Pocket   |Not supported    |Full speed       |tbd              |Full speed       |
 |PC-FX            |Not supported    |Full speed       |tbd              |Too slow         |
-|PlayStation      |Not supported    |Full speed       |tbd              |Full speed       |
-|Nintendo 64      |Not supported    |Full speed       |tbd              |tbd              |
-|Cave Story       |Full speed       |Full speed       |tbd              |Full speed       |
+|PlayStation      |Not supported    |Full speed       |Full speed       |Full speed       |
+|Nintendo 64      |Not supported    |Full speed       |Slow             |Slow             |
+|Cave Story       |Full speed       |Full speed       |Full speed       |Full speed       |
 |PSP              |tdb              |Full speed       |tbd              |Slow             |
 
 ## Joypads
 
-This is the list of joypads supported by Lakka. These joypads will be automatically configured when plugged. Other joypads may work, but you will have to do the input configuration yourself.
+This is the list of joypads supported by Lakka. These joypads will be 
+automatically configured when plugged. Other joypads may work, but you will have
+to do the input configuration yourself.
 
-This list may be outdated, please refer to this page for the most up-to-date information https://github.com/lakkatv/retroarch-joypad-autoconfig
+This list may be outdated, please refer to this page for the most up-to-date
+information
+<https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
 
-If your joypad is not in this list, you can use `retroarch-joyconfig -a` in an ssh session to generate a configuration file and send it to us by mail or pull request.
+If your joypad is not in this list, you can use `retroarch-joyconfig -a` in an
+ssh session to generate a configuration file and send it to us by mail or pull
+request.
 
-| Photo | Name                          | Comment |
+|       | Name                          | Comment |
 |-------|-------------------------------|---------|
 | ![photo](http://fr.titaninteractif.com/wp-content/uploads/2009/07/xbox360controller.jpg) | Wired Microsoft X-Box 360 pad | The bluetooth version is not supported, even with the wire) |
 | ![photo](http://i.walmartimages.com/i/p/00/71/17/19/80/0071171980500_300X300.jpg) | Sony PS3 Controller | You need to press the central button once before it starts working |
