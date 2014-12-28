@@ -83,7 +83,7 @@ request.
 
 |       | Name                          | Comment |
 |-------|-------------------------------|---------|
-| ![photo](http://fr.titaninteractif.com/wp-content/uploads/2009/07/xbox360controller.jpg) | Wired Microsoft X-Box 360 pad | The bluetooth version is not supported, even with the wire) |
+| ![photo](http://fr.titaninteractif.com/wp-content/uploads/2009/07/xbox360controller.jpg) | Wired Microsoft X-Box 360 pad | The wireless version require a proprietary dongle) |
 | ![photo](http://i.walmartimages.com/i/p/00/71/17/19/80/0071171980500_300X300.jpg) | Sony PS3 Controller | You need to press the central button once before it starts working |
 | ![photo](http://blogosquare.com/wp-content/uploads/2012/03/gamepad.png) | DraginRise Generic USB Joystick (Freebox) | No central button |
 | ![photo](http://ecx.images-amazon.com/images/I/41UHdJhFJLL._SY300_.jpg) | Thrustmaster Dual Trigger 3-in-1 | No central button |
