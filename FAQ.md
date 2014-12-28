@@ -1,18 +1,18 @@
 ### How do I get the nice graphical menu?
 
-Get a nightly build from here : http://sources.lakka.tv/nightly
+Get a nightly build from here : <http://sources.lakka.tv/nightly>
 
 ### Is Raspberry Pi B+ supported?
 
-Yes, but you need to use a nightly build from here : http://sources.lakka.tv/nightly
+Yes, but you need to use a nightly build from here : <http://sources.lakka.tv/nightly>
 
 ### How do I upgrade Lakka without flashing the whole SD card?
 
-See this: https://github.com/lakkatv/Lakka/wiki/Upgrading-Lakka
+Read this: [Upgrading Lakka](Upgrading-Lakka)
 
 ### What are all the menu items for?
 
-There is a documentation for RGUI here: https://github.com/libretro/RetroArch/wiki/RGUI
+There is a documentation for RGUI here: <https://github.com/libretro/RetroArch/wiki/RGUI>
 
 ### How do I use the jack audio output on RPi?
 
@@ -26,7 +26,7 @@ These devices have more than one alsa cards. The distribution sets the HDMI card
 
 ### How do I configure Wifi or more generally how to configure the network?
 
-Use connmanctl https://wiki.archlinux.org/index.php/Connman
+Use connmanctl <https://wiki.archlinux.org/index.php/Connman>
 
 ### Is it possible to access the OS with SSH?
 
@@ -81,7 +81,7 @@ Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 ### How do I develop games for Lakka?
 
 You need to know C or C++ for now.
-Read the commit log here https://github.com/Kivutar/libretro-experiment
+Read the commit log here <https://github.com/Kivutar/libretro-experiment>
 
 ### I get no inputs on my Cubietruck
 

@@ -4,9 +4,9 @@ It is based on [OpenELEC](http://openelec.tv/) and [RetroArch](http://www.libret
 # Getting started
 
 * [Downloading and installing a prebuilt image](http://www.lakka.tv/get)
-* [Compiling Lakka](Compiling Lakka)
-* [Upgrading Lakka](Upgrading Lakka)
-* [Using Lakka](Using Lakka)
+* [Compiling Lakka](Compiling-Lakka)
+* [Upgrading Lakka](Upgrading-Lakka)
+* [Using Lakka](Using-Lakka)
 
 # Contributing
 
@@ -16,7 +16,7 @@ You can contribute to Lakka but as the project is still very young, please get i
 * [Contributing your joypad config]
 * [Contributing to the menu]
 * [Setting up a development environment]
-* [Porting a libretro core to Lakka](Porting a libretro core to Lakka)
+* [Porting a libretro core to Lakka](Porting-a-libretro-core-to-Lakka)
 * [Updating a package]
 * [Keeping Lakka up to date with upstream OpenELEC master]
 * [Porting Lakka to another device]
