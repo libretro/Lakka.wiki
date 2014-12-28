@@ -1,0 +1,79 @@
+You can configure Lakka using the graphical interface. Please note that some settings (such as menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Quit RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
+
+Or you can also edit the configuration file by hand, while connected using SSH. To edit the configuration file, you need to stop the service first:
+
+    systemctl stop retroarch
+
+Then edit the config file:
+
+    nano .config/retroarch/retroarch.cfg
+
+Then start retroarch using the service:
+
+    systemctl start retroarch
+
+Or launch it manually (usefull to get a log):
+
+    retroarch
+
+Finally, you can also configure Lakka by mounting your SD card or USB key on your PC, and editing the configuration file with a text editor.
+
+## Menu driver
+
+RetroArch has more than one graphical interface. These are refered as *menu drivers*. You can switch to alternate menu drivers. The historical one is called *rgui* and is the most full featured when it comes to edit the configuration options.
+
+## Input settings
+
+When you plug a joypad into your Lakka box, RetroArch will try to match its product_id/vendor_id pair to one of the config files stored in `/etc/retroarch-joypad-autoconfig`.
+
+Those config files are maintained in this git repository: <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
+
+If your joypad is not recognized by Lakka, you have two choice. One is to use the *rgui* interface to configure your joypad into the input section. The other choice is to generate a configuration file for your joypad, and contribute it to the repository. This last choice is the best in long term, because your joypad will then be supported for all platforms and available to all other Lakka users.
+
+## Video settings
+
+### Resolution
+
+TODO
+
+### Vsync
+
+Vertical synchronization means that RetroArch will try to sync with your TV/monitor refresh rate. This option is usefull to reduce/suppress tearing. It is enabled by default on all Lakka images.
+
+However, some TVs send a wrong refresh rate to Lakka, and this can result in slow video. In these special case, you will want to set *video_vsync* to false.
+
+### Threaded video driver
+
+Using threaded video can result in a big performance improvement on systems with more than one processor core. For this reason, it is enabled by default on all Lakka images.
+
+## Audio settings
+
+Configuring audio becomes tricky on devices with more than one audio cards. Some boards like  Cubieboard2, Banana Pi, Cuboxi, or Hummingboard have two or three audio cards. For example, on Cubieboard2, the first card *hw:0,0* will output through jack, while the second card *hw:0,1* will output through HDMI.
+
+Generic PCs can have even more.
+
+Lakka can use only one of these cards at a time. So if you get no sound, it means you need to switch to another card.
+
+### Listing your audio cards
+
+To list those cards, you have to connect via SSH and type one of these commands:
+
+    aplay -l
+
+    aplay -L
+
+    cat /proc/asound/cards
+
+### Setting audio_device
+
+The config key for the audio device is *audio_device*. You can set it manually, or use the graphical interface and a USB keyboard to set it. For example:
+
+    audio_device = "hw:0,0"
+
+## Wifi
+
+TODO
+
+## Netplay
+
+TODO

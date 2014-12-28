@@ -1,22 +1,22 @@
-# Computers
+## Computers
 
-## Raspberry Pi (VideoCore)
+### Raspberry Pi (VideoCore)
 
 Works well, but poor performance. Means less cores can run at full speed. Non playable cores are removed from the build. Lakka on Raspberry is very straightforward to setup, you just have to flash a SD card and boot.
 
-## Generic (PC)
+### Generic (PC)
 
 Works well too, performance depends on your hardware. ATI, Nvidia and Intel graphic cards should work. On PC, you will have to flash a USB drive. This drive can be used as a live environment, allowing you to try Lakka on your hardware without installing it. The drive can also be used to install Lakka on your PC, but does not support dual boot so you'd better use a dedicated machine like a NUC.
 
-## Cubieboard2, Cubietruck and Banana Pi (A20)(MALI)
+### Cubieboard2, Cubietruck and Banana Pi (A20)(MALI)
 
 RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad quality of MALI GLES userspace drivers provided by these platforms make it a bad choice for gaming. The kernel is also stuck at 3.4, version not supported by systemd. Lakka is being ported to these boards anyway. There is still a bug preventing to use the XMB like menu. But games are playable.
 
-## WandBoard, Hummingboard and Cubox-i (i.MX6)(Vivante)
+### WandBoard, Hummingboard and Cubox-i (i.MX6)(Vivante)
 
 Support for Vivante GPU has been added very recently. We are currently porting Lakka to WandBoard Quad, and the result is promising. It can play PS1 games at full speed, but it's not yet the case for GBA games.
 
-# Which systems are supported?
+## Which systems are supported?
 
 This table shows which platforms can be emulated on each of our supported hardware. Please note that the hardware of a PC can vary a lot.
 
@@ -53,7 +53,7 @@ This table shows which platforms can be emulated on each of our supported hardwa
 |Cave Story       |Full speed       |Full speed       |tbd              |Full speed       |
 |PSP              |tdb              |Full speed       |tbd              |Slow             |
 
-# Joypads
+## Joypads
 
 This is the list of joypads supported by Lakka. These joypads will be automatically configured when plugged. Other joypads may work, but you will have to do the input configuration yourself.
 

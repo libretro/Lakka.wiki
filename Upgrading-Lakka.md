@@ -1,6 +1,6 @@
 OpenELEC provides 2 ways of upgrading a system. The recommanded way, automatic updates, is tightly integrated to XBMC. We plan to develop such automatic updates and integrate them with RetroArch. It will take a lot of time, so until it is done, you should proceed to manual updates.
 
-# Manual updates
+## Manual updates
 
 1. Download the latest tar corresponding to your device from [here](https://github.com/lakkatv/Lakka/releases) (not the *-noobs.tar).
 2. Extract it.

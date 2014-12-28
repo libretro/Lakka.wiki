@@ -1,4 +1,4 @@
-We know [RetroPie](https://github.com/petrockblog/RetroPie-Setup) and [PiMAME](https://github.com/ssilverm/PiMAME). They are interesting projects and you will learn a lot through them. However, Lakka is trying to achieve a different goal.
+We know [RetroPie](https://github.com/petrockblog/RetroPie-Setup) and [PiMAME](https://github.com/ssilverm/PiMAME). They are interesting projects and you will learn a lot through them.  However, Lakka is trying to achieve a different goal.
 
 These projects support only the RPi, while Lakka wants to support many other boards like the CubieTruck or the Radxa. This is what OpenELEC architecture will bring us: optimized build for a variety of platform and fast cross compilation.
 

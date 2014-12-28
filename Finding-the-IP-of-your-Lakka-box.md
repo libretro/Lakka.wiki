@@ -1,6 +1,6 @@
 Our graphical interface is not yet able to display the current IP of your box, so you will have to use a networking utility to find the IP address of your box in your network. Knowing this address is required to connect your box using SSH, SCP or SSHFS.
 
-# On Linux
+## On Linux
 
 If you're on Linux, you can install the *arp-scan* utility, and run this command in a terminal:
 
@@ -19,13 +19,13 @@ You will get this kind of output
     5 packets received by filter, 0 packets dropped by kernel
     Ending arp-scan 1.9: 256 hosts scanned in 2.673 seconds (95.77 hosts/sec). 5 responded
 
-# On Windows
+## On Windows
 
 If you're on Windows, you can install this http://www.netscantools.com/nstpro_arp_scan.html
 
 TODO
 
-# On Mac OS X
+## On Mac OS X
 
 Maybe using <http://rudix.org/packages/arp-scan.html>
 

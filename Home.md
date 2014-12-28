@@ -1,27 +1,36 @@
-Lakka is a linux distribution aimed to transform a small computer into a retro emulation console.
-It is based on [OpenELEC](http://openelec.tv/) and [RetroArch](http://www.libretro.com/).
+Welcome to Lakka documentation!
 
-# Getting started
+Lakka is a linux distribution aimed to transform a small computer into a retro 
+emulation console.  
+It is based on [OpenELEC](http://openelec.tv/)
+and [RetroArch](http://www.libretro.com/).
 
+## Getting started
+
+* [Why Lakka](Why-Lakka)
+* [Hardware support](Hardware-support)
 * [Downloading and installing a prebuilt image](http://www.lakka.tv/get)
-* [Compiling Lakka](Compiling-Lakka)
+* [Glossary](Glossary)
 * [Upgrading Lakka](Upgrading-Lakka)
-* [Using Lakka](Using-Lakka)
+* [Accessing Lakka filesystem](Accessing-Lakka-filesystem)
+* [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
+* [Configuring Lakka](Configuring-Lakka)
 
-# Contributing
+## Contributing
 
-You can contribute to Lakka but as the project is still very young, please get in touch with us before so efforts don't get wasted. We hang on the IRC chans #retroarch and #lakkatv on Freenode.
+You can contribute to Lakka but as the project is still very young, please get 
+in touch with us before so efforts don't get wasted. We hang on the IRC chans 
+**#retroarch** and **#lakkatv** on Freenode.
 
-* [Fix an issue](https://github.com/lakkatv/Lakka/issues)
+* [Fixing an issue](https://github.com/lakkatv/Lakka/issues)
 * [Contributing your joypad config]
-* [Contributing to the menu]
-* [Setting up a development environment]
-* [Porting a libretro core to Lakka](Porting-a-libretro-core-to-Lakka)
-* [Updating a package]
+* [Compiling Lakka](Compiling-Lakka)
+* [Packaging a libretro core for Lakka](Packaging-a-libretro-core-for-Lakka)
+* [Updating an existing package]
 * [Keeping Lakka up to date with upstream OpenELEC master]
-* [Porting Lakka to another device]
+* [Porting Lakka to a new device]
 
-# Support
+## Support
 
 Before reporting a bug by mail, please make sure to have read the FAQ and to have checked the [bug tracker](https://github.com/lakkatv/Lakka/issues).
 
@@ -29,6 +38,6 @@ Before reporting a bug by mail, please make sure to have read the FAQ and to hav
 * [IRC](irc://irc.freenode.org/#lakkatv)
 * [Contact form](http://www.lakka.tv/contact)
 
-# Credits
+## Credits
 
 Lakka is just a small distribution built by a bunch of friend. All the real work is done by the RetroArch and the OpenELEC teams. Without their efforts Lakka would not be possible.
