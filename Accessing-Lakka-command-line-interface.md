@@ -38,9 +38,11 @@ Edit cmdline.txt in the first partition of your SD card. This first partition is
 
 #### On PC
 
-Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, this will let you edit the cmdline.
+Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, this will let you edit the cmdline. Then start your Lakka box with an USB keyboard.
 
-#### On Cuboxi
+#### On imx6 or Allwinner
+
+Edit uEnv.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file. Once done, start your Lakka box with an USB keyboard.
 
 TODO
 
