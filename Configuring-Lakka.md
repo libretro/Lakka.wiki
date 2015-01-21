@@ -72,21 +72,59 @@ Lakka can use only one of these cards at a time. So if you get no sound, it mean
 
 To list those cards, you have to connect via SSH and type one of these commands:
 
-    aplay -l
-
     aplay -L
 
-    cat /proc/asound/cards
+You will get this kind of output:
+
+    null
+        Discard all samples (playback) or generate zero samples (capture)
+    pulse
+        PulseAudio Sound Server
+    default
+        Default ALSA Output (currently PulseAudio Sound Server)
+    sysdefault:CARD=PCH
+        HDA Intel PCH, CS4206 Analog
+        Default Audio Device
+    front:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        Front speakers
+    surround21:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        2.1 Surround output to Front and Subwoofer speakers
+    surround40:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        4.0 Surround output to Front and Rear speakers
+    surround41:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        4.1 Surround output to Front, Rear and Subwoofer speakers
+    surround50:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        5.0 Surround output to Front, Center and Rear speakers
+    surround51:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        5.1 Surround output to Front, Center, Rear and Subwoofer speakers
+    surround71:CARD=PCH,DEV=0
+        HDA Intel PCH, CS4206 Analog
+        7.1 Surround output to Front, Center, Side, Rear and Woofer speakers
+    hdmi:CARD=PCH,DEV=0
+        HDA Intel PCH, HDMI 0
+        HDMI Audio Output
+    hdmi:CARD=PCH,DEV=1
+        HDA Intel PCH, HDMI 1
+        HDMI Audio Output
+    hdmi:CARD=PCH,DEV=2
+        HDA Intel PCH, HDMI 2
+        HDMI Audio Output
 
 ### Setting audio_device
 
 The config key for the audio device is *audio_device*. You can set it manually, or use the graphical interface and a USB keyboard to set it. For example:
 
-    audio_device = "hw:0,0"
+    audio_device = "hdmi:CARD=PCH,DEV=0"
 
 ## Wifi
 
-TODO
+See the connmanctl tutorial here <https://wiki.archlinux.org/index.php/Connman>
 
 ## Netplay
 
