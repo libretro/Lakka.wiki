@@ -4,29 +4,33 @@
 
 Works well, but poor performance. Means less cores can run at full speed. Non playable cores are removed from the build. Lakka on Raspberry is very straightforward to setup, you just have to flash a SD card and boot.
 
-### Generic (PC)
+### Generic PC (Intel/Nvidia/Radeon)
 
 Works well too, performance depends on your hardware. ATI, Nvidia and Intel 
-graphic cards should work. On PC, you will have to flash a USB drive. This drive
+graphic cards should work. If you have to choose, choose Intel HD graphics for now. 
+On PC, you will have to flash a USB drive. This drive
 can be used as a live environment, allowing you to try Lakka on your hardware 
 without installing it. The drive can also be used to install Lakka on your PC, 
 but does not support dual boot so you'd better use a dedicated machine like a 
 NUC.
 
-### Cubieboard2, Cubietruck and Banana Pi (A20)(MALI)
+### Allwinner 20 : Cubieboard2, Cubietruck and Banana Pi (Mali-400)
 
 RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad 
-quality of MALI GLES userspace drivers provided by these platforms make it a bad
+quality of MALI GLES userspace drivers provided by sunxi make it a bad
 choice for gaming. The kernel is also stuck at 3.4, version not supported by 
-systemd. Lakka is being ported to these boards anyway. There is still a bug 
-preventing to use the XMB like menu. But games are playable.
+systemd. Lakka is being ported to these boards anyway and games are playable.
 
-### WandBoard, Hummingboard and Cubox-i (i.MX6)(Vivante)
+### i.MX6: WandBoard, Hummingboard and Cubox-i (Vivante)
 
 Support for Vivante GPU has been added very recently. We have ported Lakka to 
 WandBoard Quad, but this port is abandonned for now. However, the Hummingboard 
 and the Cubox-i are well supported. It can play PS1, Arcade and GBA games at 
 full speed.
+
+### Amlogic: ODROID-C1 (Mali-450)
+
+Comming soon.
 
 ## Which systems are supported?
 
@@ -52,7 +56,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Sega CD          |tbd              |tbd              |tbd              |tbd              |
 |Game Boy         |Full speed       |Full speed       |Full speed       |Full speed       |
 |Game Boy Color   |Full speed       |Full speed       |Full speed       |Full speed       |
-|Game Boy Advance |Almost full speed|Full speed       |tbd              |Full speed       |
+|Game Boy Advance |Almost full speed|Full speed       |Full speed       |Full speed       |
 |Nintendo DS      |Not supported    |Full speed       |tbd              |tbd              |
 |MAME             |Too slow         |Full speed       |tbd              |tbd              |
 |FB Alpha         |Slow             |Full speed       |Full speed       |Full speed       |
@@ -66,6 +70,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Nintendo 64      |Not supported    |Full speed       |Slow             |Slow             |
 |Cave Story       |Full speed       |Full speed       |Full speed       |Full speed       |
 |PSP              |tdb              |Full speed       |tbd              |Slow             |
+|3DO              |Too slow         |Full speed       |Too slow         |Too slow         |
 
 ## Joypads
 
