@@ -1,10 +1,15 @@
-For the Raspberry Pi, there are two alternative installation methods that allows multiboot.
+For the Raspberry Pi, there are two alternative installation methods that allows multiboot. Some users want to dual boot Lakka and OpenELEC. NOOBS is the prefered method.
 
 ## NOOBS
 
 <http://www.raspberrypi.org/help/noobs-setup/>
 
-TODO
+ 1. Format your SD card as FAT32
+ 2. Download NOOBS lite from here <http://www.raspberrypi.org/downloads/>
+ 3. Extract NOOBS lite to your SD card
+ 4. Get the latest __Lakka-RPi.*-noobs.tar__ from here <http://sources.lakka.tv/nightly/RPi.arm/>
+ 5. Extract __Lakka-RPi.*-noobs.tar__ to the __os__ folder in your SD card
+ 6. Boot your RPi with your SD card, Lakka should appear in the OS list
 
 ## Berryboot
 
