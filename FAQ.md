@@ -86,3 +86,7 @@ Read the commit log here <https://github.com/Kivutar/libretro-experiment>
 ### I get no inputs on my Cubietruck
 
 Do not use the USB OTG to power your Cubietruck, use the barel instead.
+
+### FBA or another core sound is laggy on my BananaPi/Cubieboard2/Cubietruck
+
+Remove `EDID:` from your uEnv.txt and set your exact resolution, to force 60FPS. You can alternatively disable vsync.
