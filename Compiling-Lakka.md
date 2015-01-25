@@ -11,7 +11,7 @@ packaging.
 
 First, clone Lakka:
 
-    $ git clone https://github.com/lakkatv/Lakka.git
+    $ git clone https://github.com/libretro/Lakka.git
 
 Lakka is organized by projects, the *Generic* project targets PCs, while other
 projects like *RPi* targets very specific hardware like the Raspberry Pi.  
