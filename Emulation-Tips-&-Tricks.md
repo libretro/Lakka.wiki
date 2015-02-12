@@ -20,6 +20,8 @@ You have to find and search each ROM and BIOS on internet. Lakka does not includ
 
 Next you can find a table order by SYSTEM to know what bios file is needed by Lakka to run the roms that you want to emulate. Maybe you will find the bios but with different name, you just have to rename it to the name that appear on the next table and finally copy it to the System directory of Lakka.
 
+# BIOS TABLE
+
 | System        | Model                  | Bios needed by Lakka | Additional info                    |
 | ------------- |:-----------------------|:--------------------:|------------------------------------|
 | 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
@@ -56,7 +58,6 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Nintendo      | SNES / Super Famicom   | st018.program.rom    | (ST-0018 PROGRAM)                  |
 | Nintendo      | SNES / Super Famicom   | sgb.boot.rom         | (SGB BOOT)                         |
 | Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
-| Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
 | Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
 | PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
 | PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
@@ -75,3 +76,24 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Sega          | Sega Saturn            | saturn_bios.bin      | (Saturn BIOS)                      |
 
 Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the bios.
+
+In order to organize your roms, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
+
+# ROM EXTENSION TABLE
+
+| System        | Model                  | Filename Extension                             | Additional info |
+| ------------- |:-----------------------|:----------------------------------------------:|-----------------|
+| 3DO           | 3DO (4DO)              | .iso .cue                                      |                 |
+| Atari         | Atari ST/STE/TT/Falcon | .st .msa .zip                                  |                 |
+| Atari         | Atari 7800 (ProSystem) | .a78 .bin                                      |                 |
+| Atari         | Lynx (Handy)           | .lnx                                           |                 |
+| MSX           | MSX (fMSX)             | .rom .mx1 .mx2                                 |                 |
+| Magnavox      | Odyssey2               | .bin                                           |                 |
+| NEC           | PC-FX                  | .cue .ccd .toc                                 |                 |
+| NEC           | PC Engine/PCE-CD       | .pce .cue .ccd                                 |                 |
+| Nintendo      | SNES / Super Famicom   | .sfc .smc .bml                                 |                 |
+| Nintendo      | NES / Famicom (FCEUmm) | .fds .nes .unif                                |                 |
+| Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |                 |
+| PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |                 |
+| Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |                 |
+| Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
