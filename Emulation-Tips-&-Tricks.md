@@ -16,7 +16,7 @@ After you successfully access to the Lakka filesystem (Samba) you can see the ne
 
 For now lets focus only on ROMs and System. As you can see in the brief description, ROMs is where you have to copy all your roms files, example: .nes, .gba, .z64, .zip (mame), etc. SYSTEM is where you have to copy the bios files of the emulator, example: For the PSX emulator, the filename of the bios can be scph5500.bin. For the NES emulator the filename is disksys.rom.
 
-You have to find and search each ROM and BIOS on internet. Lakka does not include any BIOS or Commercial ROMS.
+You have to find and search each ROM and BIOS on internet. Lakka does not include any BIOS or Commercial ROMs.
 
 Next you can find a table order by SYSTEM to know what bios file is needed by Lakka to run the roms that you want to emulate. Maybe you will find the bios but with different name, you just have to rename it to the name that appear on the next table and finally copy it to the System directory of Lakka.
 
