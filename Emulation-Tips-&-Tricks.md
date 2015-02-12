@@ -26,15 +26,16 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Atari         | Atari ST/STE/TT/Falcon | tos.img              |                                    |
 | Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
 | Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
-| NEC           | PC-FX                  | pcfx.bios            |                                    |
+| Atari         | Lynx (Handy)           | lynxboot.img         | (Lynx Boot Image)                  |
+| Atari         | ST/STE/TT/Falcon       | tos.img              | (TOS image file)                   |
 | MSX           | MSX (fMSX)             | MSX.ROM              | (MSX BIOS)                         |
 | MSX           | MSX (fMSX)             | MSX2.ROM             | (MSX2 BIOS)                        |
 | MSX           | MSX (fMSX)             | MSX2EXT.ROM          | (MSX2 ExtROM)                      |
 | MSX           | MSX (fMSX)             | MSX2P.ROM            | (MSX2+ BIOS)                       |
 | MSX           | MSX (fMSX)             | MSX2PEXT.ROM         | (MSX2+ ExtROM)                     |
-| PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
-| PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
-| PSX           | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
+| Magnavox      | Odyssey2               | o2rom.bin            | (Odyssey 2 BIOS)                   |
+| NEC           | PC-FX                  | pcfx.bios            |                                    |
+| NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
 | Nintendo      | SNES / Super Famicom   | dsp1.data.rom        | (DSP1 DATA)                        |
 | Nintendo      | SNES / Super Famicom   | dsp1.program.rom     | (DSP1 PROGRAM)                     |
 | Nintendo      | SNES / Super Famicom   | dsp1b.data.rom       | (DSP1B DATA)                       |
@@ -56,11 +57,18 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Nintendo      | SNES / Super Famicom   | sgb.boot.rom         | (SGB BOOT)                         |
 | Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
 | Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
-
-
-
-
-
-
-
-
+| Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
+| PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
+| PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
+| PSX           | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
+| Sega          | MS/GG/MD/CD +GX        | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
+| Sega          | MS/GG/MD/CD +GX        | bios_CD_U.bin        | (SegaCD US BIOS)                   |
+| Sega          | MS/GG/MD/CD +GX        | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
+| Sega          | MS/GG/MD/CD +GX        | bios_E.sms           | (MasterSystem EU BIOS)             |
+| Sega          | MS/GG/MD/CD +GX        | bios_U.sms           | (MasterSystem US BIOS)             |
+| Sega          | MS/GG/MD/CD +GX        | bios_J.sms           | (MasterSystem JP BIOS)             |
+| Sega          | MS/GG/MD/CD +GX        | bios.gg              | (GameGear BIOS)                    |
+| Sega          | MS/GG/MD/CD +GX        | sk.bin               | (Sonic & Knuckles (2 MiB) ROM)     |
+| Sega          | MS/GG/MD/CD +GX        | sk2chip.bin          | (Sonic & ... UPMEM (256 KiB) ROM)  |
+| Sega          | MS/GG/MD/CD +GX        | areplay.bin          | (Action Replay (Pro) ROM)          |
+| Sega          | MS/GG/MD/CD +GX        | ggenie.bin           | (Game Genie ROM)                   |
