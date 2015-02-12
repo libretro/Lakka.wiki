@@ -4,7 +4,7 @@ The emulators included on Lakka requires two things, one is the BIOS from the sy
 
 To know how to access the Lakka filesystem via Windows or via Linux, check this link: [http://www.lakka.tv/doc/Accessing-Lakka-filesystem/](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/)
 
-After you succefully access to the Samba filesystem you can see the next folder distribution:
+After you successfully access to the Lakka filesystem (Samba) you can see the next directory content:
 
     ROMs - to store content like ROMs, films, music
     Savefiles - RetroArch will save here the state of the games
@@ -14,7 +14,7 @@ After you succefully access to the Samba filesystem you can see the next folder 
     System - to store BIOSes
     Update - put your update files here, to update the system
 
-For now let focus only on ROMs and System. As you can see in the brief description, ROMs is where you have to copy all your roms files, example: .nes, .gba, .z64, .zip (mame), etc. SYSTEM is where you have to copy the bios files of the emulator, example: For the PSX emulator, the file name of the bios can be scph5500.bin. For the NES emulator the file name is disksys.rom.
+For now lets focus only on ROMs and System. As you can see in the brief description, ROMs is where you have to copy all your roms files, example: .nes, .gba, .z64, .zip (mame), etc. SYSTEM is where you have to copy the bios files of the emulator, example: For the PSX emulator, the filename of the bios can be scph5500.bin. For the NES emulator the filename is disksys.rom.
 
 You have to find and search each ROM and BIOS on internet. Lakka does not include any BIOS or Commercial ROMS.
 
@@ -72,3 +72,6 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Sega          | MS/GG/MD/CD +GX        | sk2chip.bin          | (Sonic & ... UPMEM (256 KiB) ROM)  |
 | Sega          | MS/GG/MD/CD +GX        | areplay.bin          | (Action Replay (Pro) ROM)          |
 | Sega          | MS/GG/MD/CD +GX        | ggenie.bin           | (Game Genie ROM)                   |
+| Sega          | Sega Saturn            | saturn_bios.bin      | (Saturn BIOS)                      |
+
+Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the bios.
