@@ -22,8 +22,45 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 
 | System        | Model                  | Bios needed by Lakka | Additional info                    |
 | ------------- |:-----------------------|:--------------------:|------------------------------------|
+| 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
 | Atari         | Atari ST/STE/TT/Falcon | tos.img              |                                    |
 | Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
 | Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
-| MSX           | MSX (fMSX)             | MSX.ROM              |                                    |
+| MSX           | MSX (fMSX)             | MSX.ROM              | (MSX BIOS)                         |
+| MSX           | MSX (fMSX)             | MSX2.ROM             | (MSX2 BIOS)                        |
+| MSX           | MSX (fMSX)             | MSX2EXT.ROM          | (MSX2 ExtROM)                      |
+| MSX           | MSX (fMSX)             | MSX2P.ROM            | (MSX2+ BIOS)                       |
+| MSX           | MSX (fMSX)             | MSX2PEXT.ROM         | (MSX2+ ExtROM)                     |
+| PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
+| PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
+| PSX           | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
+| Nintendo      | SNES / Super Famicom   | dsp1.data.rom        | (DSP1 DATA)                        |
+| Nintendo      | SNES / Super Famicom   | dsp1.program.rom     | (DSP1 PROGRAM)                     |
+| Nintendo      | SNES / Super Famicom   | dsp1b.data.rom       | (DSP1B DATA)                       |
+| Nintendo      | SNES / Super Famicom   | dsp1b.program.rom    | (DSP1B PROGRAM)                    |
+| Nintendo      | SNES / Super Famicom   | dsp2.data.rom        | (DSP2 DATA)                        |
+| Nintendo      | SNES / Super Famicom   | dsp2.data.rom        | (DSP2 DATA)                        |
+| Nintendo      | SNES / Super Famicom   | dsp2.program.rom     | (DSP2 PROGRAM)                     |
+| Nintendo      | SNES / Super Famicom   | dsp3.data.rom        | (DSP3 DATA)                        |
+| Nintendo      | SNES / Super Famicom   | dsp3.program.rom     | (DSP3 PROGRAM)                     |
+| Nintendo      | SNES / Super Famicom   | dsp4.data.rom        | (DSP4 DATA)                        |
+| Nintendo      | SNES / Super Famicom   | dsp4.program.rom     | (DSP4 PROGRAM)                     |
+| Nintendo      | SNES / Super Famicom   | cx4.data.rom         | (Cx4 DATA)                         |
+| Nintendo      | SNES / Super Famicom   | st010.data.rom       | (ST-0010 DATA)                     |
+| Nintendo      | SNES / Super Famicom   | st010.program.rom    | (ST-0010 PROGRAM)                  |
+| Nintendo      | SNES / Super Famicom   | st011.data.rom       | (ST-0011 DATA)                     |
+| Nintendo      | SNES / Super Famicom   | st011.program.rom    | (ST-0011 PROGRAM)                  |
+| Nintendo      | SNES / Super Famicom   | st018.data.rom       | (ST-0018 DATA)                     |
+| Nintendo      | SNES / Super Famicom   | st018.program.rom    | (ST-0018 PROGRAM)                  |
+| Nintendo      | SNES / Super Famicom   | sgb.boot.rom         | (SGB BOOT)                         |
+| Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
+| Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
+
+
+
+
+
+
+
+
