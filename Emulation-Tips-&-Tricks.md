@@ -74,6 +74,7 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Sega          | MS/GG/MD/CD +GX        | areplay.bin          | (Action Replay (Pro) ROM)          |
 | Sega          | MS/GG/MD/CD +GX        | ggenie.bin           | (Game Genie ROM)                   |
 | Sega          | Sega Saturn            | saturn_bios.bin      | (Saturn BIOS)                      |
+|SNK            | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
 
 Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the bios.
 
