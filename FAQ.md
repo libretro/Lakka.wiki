@@ -1,11 +1,3 @@
-### How do I get the nice graphical menu?
-
-Get a nightly build from here : <http://sources.lakka.tv/nightly>
-
-### Is Raspberry Pi B+ supported?
-
-Yes, but you need to use a nightly build from here : <http://sources.lakka.tv/nightly>
-
 ### How do I upgrade Lakka without flashing the whole SD card?
 
 Read this: [Upgrading Lakka](Upgrading-Lakka)
@@ -16,7 +8,7 @@ There is a documentation for RGUI here: <https://github.com/libretro/RetroArch/w
 
 ### How do I use the jack audio output on RPi?
 
-Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you're using a real HDMI wire and TV, you can plug your headphones on the TV. However, there may be a way to use configure the RPi to force Jack audio output in the config.txt file of the System partition.
+Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you're using a real HDMI wire and TV, you can plug your headphones on the TV. However, there may be a way to use configure the RPi to force Jack audio output in the config.txt file on the System partition.
 
 ### How do I use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard...?
 
@@ -24,7 +16,7 @@ These devices have more than one alsa cards. The distribution sets the HDMI card
 
     audio_device = "hw:0,0"
 
-### How do I configure Wifi or more generally how to configure the network?
+### How do I configure Wifi or more generally a network?
 
 Use connmanctl <https://wiki.archlinux.org/index.php/Connman>
 
@@ -34,7 +26,7 @@ Yes, I use arp-scan or other tools to get the IP. SSH is enabled by default (but
 
 ### How good (or bad) is the support for known joypads, keyboards?
 
-All keyboards should work fine, if yours is not working, please tell us wich model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypad first.
+All keyboards should work fine, if yours is not working, please tell us which model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypads first.
 
 A list of supported joypad is here: https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev
 Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
@@ -57,18 +49,18 @@ Plug your SD card into your computer, in the System partition (FAT32) you'll fin
 
 ### Why doesn't my PS3 controller work?
 
-You have to push the central button once, and it should start working.
+You have to push the central button once and it should start working.
 
 ### Why doesn't my XBOX Wireless controller work?
 
 Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller.
 
-### I use Raspberry Pi and HDMI on a TV, Why do I not get sound?
+### I use Raspberry Pi on a TV connected by HDMI, why do I not get sound?
 
 This can happen on some TVs. 
-Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI whatever the TV says.
+Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI no matter what the TV says.
 
-### I use Raspberry Pi and a HDMI to DVI adapter, Why does it not boot?
+### I use Raspberry Pi with a HDMI to DVI adapter, why does it not boot?
 
 Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
 
@@ -87,6 +79,6 @@ Read the commit log here <https://github.com/Kivutar/libretro-experiment>
 
 Do not use the USB OTG to power your Cubietruck, use the barel instead.
 
-### FBA or another core sound is laggy on my BananaPi/Cubieboard2/Cubietruck
+### FBA or another core's sound is laggy on my BananaPi/Cubieboard2/Cubietruck
 
 Remove `EDID:` from your uEnv.txt and set your exact resolution, to force 60FPS. You can alternatively disable vsync.
