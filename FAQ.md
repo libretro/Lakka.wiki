@@ -100,8 +100,7 @@ Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
 ### How do I develop games for Lakka?
 
-You need to know C or C++ for now.
-Read the commit log here <https://github.com/Kivutar/libretro-experiment>
+Take a look at there <https://github.com/kivutar/libretro-lutro> and there <https://github.com/Niouby/lutro-game-of-life> and there <https://github.com/Kivutar/lutro-platformer>.
 
 ### I get no inputs on my Cubietruck
 
