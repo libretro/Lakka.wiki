@@ -1,3 +1,27 @@
+### How to navigate with a keyboard?
+
+Use the directional arrows, and X and W keys.
+
+### Do you support Raspberry Pi 2
+
+Yes, see our nightly builds <http://sources.lakka.tv/nightly/RPi2.arm/>
+
+### My controller is not working
+
+Read the documentation about it, then if you still don't get how to configure your controller, join our IRC chan or our forum. Someone will help you.
+
+### I use wired PS3 controller, but pressing buttons does nothing
+
+You have to push the central button once and it should start working.
+
+### Do you support wireless PS3 controller?
+
+Yes, you will need a bluetooth dongle, and some linux command line knowledge. If you want to go wireless without hassle choose XBOX360 pad + microsoft dongle.
+
+### Do you support XBOX 360 wireless controllers?
+
+Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some chinese clones, but not yet all of them.
+
 ### How do I upgrade Lakka without flashing the whole SD card?
 
 Read this: [Upgrading Lakka](Upgrading-Lakka)
@@ -46,14 +70,6 @@ And you'll get logs.
 ### How do I overclock Raspberry Pi CPU?
 
 Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
-
-### Why doesn't my PS3 controller work?
-
-You have to push the central button once and it should start working.
-
-### Why doesn't my XBOX Wireless controller work?
-
-Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller.
 
 ### I use Raspberry Pi on a TV connected by HDMI, why do I not get sound?
 
