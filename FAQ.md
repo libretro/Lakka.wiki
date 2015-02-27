@@ -22,6 +22,18 @@ Yes, you will need a bluetooth dongle, and some linux command line knowledge. If
 
 Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some chinese clones, but not yet all of them.
 
+### My games are listed under every core
+
+Don't use zipped roms for now, except for arcade.
+
+### None of my GBA/NES/PS1 games works
+
+You need to put the BIOS in the system directory. Bios names are listed [here](Emulation-Tips-&-Tricks).
+
+### I have the 3 PS1 bios, but my PS1 games are still not launching (on PC)
+
+You need to use bin+cue, check that the content of the cue file matches the bin name.
+
 ### How do I upgrade Lakka without flashing the whole SD card?
 
 Read this: [Upgrading Lakka](Upgrading-Lakka)
