@@ -2,7 +2,7 @@
 
 Use the directional arrows, and X and W keys.
 
-### Do you support Raspberry Pi 2
+### Do you support Raspberry Pi 2?
 
 Yes, see our nightly builds <http://sources.lakka.tv/nightly/RPi2.arm/>
 
