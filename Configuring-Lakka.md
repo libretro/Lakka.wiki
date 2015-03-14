@@ -122,10 +122,9 @@ The config key for the audio device is *audio_device*. You can set it manually, 
 
     audio_device = "hdmi:CARD=PCH,DEV=0"
 
-### HDMI to vga adaptor
+### RPi HDMI to VGA adaptor
 
-If you are using a HDMI to vga adaptor and you want to use the jack output for the sound you have to write in "config.txt" on the first partition : 
-
+If you are using a HDMI to vga adaptor on a Raspberry Pi 1 or 2 and you want to use the jack output for the sound you have to write in "config.txt" on the first partition : 
 
     hdmi_ignore_edid_audio=1
 
