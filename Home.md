@@ -35,6 +35,7 @@ in touch with us before so efforts don't get wasted. We hang on the IRC chans
 Before reporting a bug by mail, please make sure to have read the FAQ and to have checked the [bug tracker](https://github.com/lakkatv/Lakka/issues).
 
 * [FAQ](FAQ)
+* [Forums](http://libretro.com/forums/forumdisplay.php?f=26)
 * [IRC](irc://irc.freenode.org/#lakkatv)
 * [Contact form](http://www.lakka.tv/contact)
 
