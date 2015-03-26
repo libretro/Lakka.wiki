@@ -1,6 +1,6 @@
 ## Generate the joypad config file
 
-Log in Lakka using SSH or TTY.
+Log in Lakka using SSH or TTY as explained [here](Accessing-Lakka-command-line-interface).
 
 Create a folder to store your joypad config files:
 
