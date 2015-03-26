@@ -33,7 +33,7 @@ And add your vid and pid converted to decimal:
 
 Once your file is OK, change the retroarch setting **joypad_autoconfig_dir** to `/storage/joyconfigs`. (You may have to stop the retroarch service to get your change not overriden).
 
-Start RetroArch again, and you should see a yellow message with the name of your joypad. It means it is detected properly. If you can move around the menu and play games, then your config file is correct and you may contribute it to Lakka.
+Start RetroArch again, and you should see a yellow message with the name of your joypad. It means it is detected properly. If you can move around the menu and play games, then your config file is correct and you may contribute with it to Lakka.
 
 ## Send us the file
 
