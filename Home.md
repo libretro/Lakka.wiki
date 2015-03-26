@@ -23,7 +23,7 @@ in touch with us before so efforts don't get wasted. We hang on the IRC chans
 **#retroarch** and **#lakkatv** on Freenode.
 
 * [Fixing an issue](https://github.com/lakkatv/Lakka/issues)
-* [Contributing your joypad config]
+* [Contributing your joypad config](Contributing-your-joypad-config)
 * [Compiling Lakka](Compiling-Lakka)
 * [Packaging a libretro core for Lakka](Packaging-a-libretro-core-for-Lakka)
 * [Updating an existing package]
