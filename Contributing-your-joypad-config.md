@@ -39,6 +39,6 @@ Start RetroArch again, and you should see a yellow message with the name of your
 
 There are many ways to send us that file.
 
- * By mail
- * Using our github issue tracker
+ * By mail at <contact@lakka.tv>
+ * Using our [github issue tracker](https://github.com/libretro/Lakka/issues)
  * Pull Request on <https://github.com/libretro/retroarch-joypad-autoconfig>, the file goes in the udev folder.
