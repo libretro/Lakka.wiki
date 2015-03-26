@@ -1,3 +1,5 @@
+## Generate the joypad config file
+
 Log in Lakka using SSH or TTY.
 
 Create a folder to store your joypad config files:
@@ -10,10 +12,33 @@ Plug only one joypad at a time. Create a config file for your joypad using this 
 
 You may be confused by the naming of the buttons, `B (Down)` means the down button on the right side of the pad, like the yellow B button on a SNES pad.
 
+## Add the vid:pid
+
 Then, use the `lsusb` command to get the **vid:pid** of your pad. You will get this kind of output:
 
     Bus 003 Device 003: ID 045e:028e Microsoft Corp. Xbox360 Controller
 
 The vid:pid here are `045e:028e`. You need to convert them from hexadecimal to decimal using a tool like [this](http://www.binaryhexconverter.com/hex-to-decimal-converter).
 
-Once your file is created, change the retroarch setting **joypad_autoconfig_dir** to `/storage/joyconfigs`. (You may have to stop the retroarch service to get your change not overriden).
+Open your config file:
+
+    nano joyconfigs/randomname.cfg
+
+And add your vid and pid converted to decimal:
+
+    input_vendor_id = 1118
+    input_product_id = 654
+
+## Check your config file
+
+Once your file is OK, change the retroarch setting **joypad_autoconfig_dir** to `/storage/joyconfigs`. (You may have to stop the retroarch service to get your change not overriden).
+
+Start RetroArch again, and you should see a yellow message with the name of your joypad. It means it is detected properly. If you can move around the menu and play games, then your config file is correct and you should contribute it to Lakka.
+
+## Send us the file
+
+There are many ways to send us that file.
+
+ * By mail
+ * Using our github issue tracker
+ * Pull Request on <https://github.com/libretro/retroarch-joypad-autoconfig>, the file goes in the udev folder.
