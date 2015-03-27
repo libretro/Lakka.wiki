@@ -143,10 +143,7 @@ Using command line:
 and 
 
     #!/bin/sh
-    (sleep 20; \
-    ntpdate pool.ntp.org; \
-    export TZ="Europe/Helsinki" \
-    )&
+    export TZ="Europe/Helsinki"
 
 ## Netplay
 
