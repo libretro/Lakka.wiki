@@ -134,6 +134,20 @@ So the board'll not use the hdmi sound output.
 
 See the connmanctl tutorial here <https://wiki.archlinux.org/index.php/Connman>
 
+## Timezone
+
+Using command line:
+
+    nano .config/autostart.sh
+
+and 
+
+    #!/bin/sh
+    (sleep 20; \
+    ntpdate pool.ntp.org; \
+    export TZ="Europe/Helsinki" \
+    )&
+
 ## Netplay
 
 TODO
