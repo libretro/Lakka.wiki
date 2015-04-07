@@ -1,8 +1,6 @@
-So, we finally installed Lakka and is up and running... but wait... ¿how the emulators works?
+Some libretro cores require a BIOS to work.
 
-The emulators included on Lakka requires two things, one is the BIOS from the system what we want emulate. The other one is the ROM which contain the program or game itself.
-
-To know how to access the Lakka filesystem via Windows or via Linux, check this link: [http://www.lakka.tv/doc/Accessing-Lakka-filesystem/](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/)
+To know how to access the Lakka filesystem via Windows or via Linux, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
 After you successfully access to the Lakka filesystem (Samba) you can see the next directory content:
 
@@ -25,38 +23,12 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | System        | Model                  | Bios needed by Lakka | Additional info                    |
 | ------------- |:-----------------------|:--------------------:|------------------------------------|
 | 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
-| Atari         | Atari ST/STE/TT/Falcon | tos.img              |                                    |
 | Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
 | Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
 | Atari         | Lynx (Handy)           | lynxboot.img         | (Lynx Boot Image)                  |
-| Atari         | ST/STE/TT/Falcon       | tos.img              | (TOS image file)                   |
-| MSX           | MSX (fMSX)             | MSX.ROM              | (MSX BIOS)                         |
-| MSX           | MSX (fMSX)             | MSX2.ROM             | (MSX2 BIOS)                        |
-| MSX           | MSX (fMSX)             | MSX2EXT.ROM          | (MSX2 ExtROM)                      |
-| MSX           | MSX (fMSX)             | MSX2P.ROM            | (MSX2+ BIOS)                       |
-| MSX           | MSX (fMSX)             | MSX2PEXT.ROM         | (MSX2+ ExtROM)                     |
 | Magnavox      | Odyssey2               | o2rom.bin            | (Odyssey 2 BIOS)                   |
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
 | NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
-| Nintendo      | SNES / Super Famicom   | dsp1.data.rom        | (DSP1 DATA)                        |
-| Nintendo      | SNES / Super Famicom   | dsp1.program.rom     | (DSP1 PROGRAM)                     |
-| Nintendo      | SNES / Super Famicom   | dsp1b.data.rom       | (DSP1B DATA)                       |
-| Nintendo      | SNES / Super Famicom   | dsp1b.program.rom    | (DSP1B PROGRAM)                    |
-| Nintendo      | SNES / Super Famicom   | dsp2.data.rom        | (DSP2 DATA)                        |
-| Nintendo      | SNES / Super Famicom   | dsp2.data.rom        | (DSP2 DATA)                        |
-| Nintendo      | SNES / Super Famicom   | dsp2.program.rom     | (DSP2 PROGRAM)                     |
-| Nintendo      | SNES / Super Famicom   | dsp3.data.rom        | (DSP3 DATA)                        |
-| Nintendo      | SNES / Super Famicom   | dsp3.program.rom     | (DSP3 PROGRAM)                     |
-| Nintendo      | SNES / Super Famicom   | dsp4.data.rom        | (DSP4 DATA)                        |
-| Nintendo      | SNES / Super Famicom   | dsp4.program.rom     | (DSP4 PROGRAM)                     |
-| Nintendo      | SNES / Super Famicom   | cx4.data.rom         | (Cx4 DATA)                         |
-| Nintendo      | SNES / Super Famicom   | st010.data.rom       | (ST-0010 DATA)                     |
-| Nintendo      | SNES / Super Famicom   | st010.program.rom    | (ST-0010 PROGRAM)                  |
-| Nintendo      | SNES / Super Famicom   | st011.data.rom       | (ST-0011 DATA)                     |
-| Nintendo      | SNES / Super Famicom   | st011.program.rom    | (ST-0011 PROGRAM)                  |
-| Nintendo      | SNES / Super Famicom   | st018.data.rom       | (ST-0018 DATA)                     |
-| Nintendo      | SNES / Super Famicom   | st018.program.rom    | (ST-0018 PROGRAM)                  |
-| Nintendo      | SNES / Super Famicom   | sgb.boot.rom         | (SGB BOOT)                         |
 | Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
 | Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
 | PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
@@ -65,20 +37,16 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Sega          | MS/GG/MD/CD +GX        | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
 | Sega          | MS/GG/MD/CD +GX        | bios_CD_U.bin        | (SegaCD US BIOS)                   |
 | Sega          | MS/GG/MD/CD +GX        | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
-| Sega          | MS/GG/MD/CD +GX        | bios_E.sms           | (MasterSystem EU BIOS)             |
-| Sega          | MS/GG/MD/CD +GX        | bios_U.sms           | (MasterSystem US BIOS)             |
-| Sega          | MS/GG/MD/CD +GX        | bios_J.sms           | (MasterSystem JP BIOS)             |
 | Sega          | MS/GG/MD/CD +GX        | bios.gg              | (GameGear BIOS)                    |
 | Sega          | MS/GG/MD/CD +GX        | sk.bin               | (Sonic & Knuckles (2 MiB) ROM)     |
 | Sega          | MS/GG/MD/CD +GX        | sk2chip.bin          | (Sonic & ... UPMEM (256 KiB) ROM)  |
 | Sega          | MS/GG/MD/CD +GX        | areplay.bin          | (Action Replay (Pro) ROM)          |
 | Sega          | MS/GG/MD/CD +GX        | ggenie.bin           | (Game Genie ROM)                   |
-| Sega          | Sega Saturn            | saturn_bios.bin      | (Saturn BIOS)                      |
-|SNK            | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
+| SNK           | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
 
-Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the bios.
+Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
-In order to organize your roms, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
+In order to organize your ROMs, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
 
 # ROM EXTENSION TABLE
 
