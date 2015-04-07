@@ -26,7 +26,7 @@ Don't use zipped roms for now, except for arcade. A better solution for this iss
 
 ### None of my GBA/NES/PS1 games works
 
-You need to put the BIOS in the system directory. Bios names are listed [here](Emulation-Tips-&-Tricks).
+You need to put the BIOS in the system directory. Bios names are listed [here](ROMs-and-BIOSes).
 
 ### I have the 3 PS1 bios, but my PS1 games are still not launching (on PC)
 
