@@ -18,7 +18,7 @@ You have to find and search each ROM and BIOS on internet. Lakka does not includ
 
 Next you can find a table order by SYSTEM to know what bios file is needed by Lakka to run the roms that you want to emulate. Maybe you will find the bios but with different name, you just have to rename it to the name that appear on the next table and finally copy it to the System directory of Lakka.
 
-# BIOS TABLE
+# BIOS table
 
 | System        | Model                  | Bios needed by Lakka | Additional info                    |
 | ------------- |:-----------------------|:--------------------:|------------------------------------|
@@ -29,26 +29,21 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Magnavox      | Odyssey2               | o2rom.bin            | (Odyssey 2 BIOS)                   |
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
 | NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
-| Nintendo      | NES / Famicom (FCEUmm) | disksys.rom          | (Famicom Disk System BIOS)         |
+| Nintendo      | NES (Nestopia)         | disksys.rom          | (Famicom Disk System BIOS)         |
 | Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
 | PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
 | PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
 | PSX           | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
-| Sega          | MS/GG/MD/CD +GX        | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
-| Sega          | MS/GG/MD/CD +GX        | bios_CD_U.bin        | (SegaCD US BIOS)                   |
-| Sega          | MS/GG/MD/CD +GX        | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
-| Sega          | MS/GG/MD/CD +GX        | bios.gg              | (GameGear BIOS)                    |
-| Sega          | MS/GG/MD/CD +GX        | sk.bin               | (Sonic & Knuckles (2 MiB) ROM)     |
-| Sega          | MS/GG/MD/CD +GX        | sk2chip.bin          | (Sonic & ... UPMEM (256 KiB) ROM)  |
-| Sega          | MS/GG/MD/CD +GX        | areplay.bin          | (Action Replay (Pro) ROM)          |
-| Sega          | MS/GG/MD/CD +GX        | ggenie.bin           | (Game Genie ROM)                   |
+| Sega          | MegaCD                 | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
+| Sega          | SegaCD                 | bios_CD_U.bin        | (SegaCD US BIOS)                   |
+| Sega          | MageCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
 | SNK           | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
 
 Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
 In order to organize your ROMs, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
 
-# ROM EXTENSION TABLE
+# ROM extentions table
 
 | System        | Model                  | Filename Extension                             | Additional info |
 | ------------- |:-----------------------|:----------------------------------------------:|-----------------|
