@@ -41,6 +41,9 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 
 Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
+PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
+This file can be found there <https://github.com/lakkatv/libretro-ppsspp/tree/master/assets>
+
 In order to organize your ROMs, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
 
 # ROM extentions table
