@@ -112,3 +112,7 @@ Remove `EDID:` from your uEnv.txt and set your exact resolution, to force 60FPS.
 ### Do you support dualbooting?
 
 Some boards like the RPi provide some tools to dualboot Lakka with other distro. We try to support NOOBS and Berryboot, but it's not the priority right now. Lakka is meant to be installed on a dedicated machine.
+
+### Trying to setup Lakka for PC, my hard drive is not listed by the installer
+
+Your hard drive must have a MBR partition table, and at least one partition (it will be erased).
