@@ -2,13 +2,9 @@
 
 Use the directional arrows, and X and W keys.
 
-### Do you support Raspberry Pi 2?
-
-Yes, see our nightly builds <http://sources.lakka.tv/nightly/RPi2.arm/>
-
 ### My controller is not working
 
-Read the documentation about it, then if you still don't get how to configure your controller, join our IRC chan or our forum. Someone will help you.
+Read the documentation about inputs, then if you still don't get how to configure your controller, join our IRC chan or our forum. Someone will help you.
 
 ### I use wired PS3 controller, but pressing buttons does nothing
 
@@ -16,7 +12,9 @@ You have to push the central button once and it should start working.
 
 ### Do you support wireless PS3 controller?
 
-Yes, you will need a bluetooth dongle, and some linux command line knowledge. If you want to go wireless without hassle choose XBOX360 pad + microsoft dongle.
+Yes, you will need a bluetooth dongle, and some linux command line knowledge. You need to start the bluetoothd service and use bluetoothctl to pair your joypad.
+
+If you want to go wireless without hassle choose XBOX360 pad + microsoft dongle.
 
 ### Do you support XBOX 360 wireless controllers?
 
@@ -24,7 +22,7 @@ Wireless XBOX 360 controllers are supported, but they require a proprietary dong
 
 ### My games are listed under every core
 
-Don't use zipped roms for now, except for arcade.
+Don't use zipped roms for now, except for arcade. A better solution for this issue will be implemented in a future version.
 
 ### None of my GBA/NES/PS1 games works
 
@@ -40,7 +38,8 @@ Read this: [Upgrading Lakka](Upgrading-Lakka)
 
 ### What are all the menu items for?
 
-There is a documentation for RGUI here: <https://github.com/libretro/RetroArch/wiki/RGUI>
+There is a documentation for RGUI here: <https://github.com/libretro/RetroArch/wiki/RGUI>  
+You can also press *select* over an item to get a description of what it does.
 
 ### How do I use the jack audio output on RPi?
 
@@ -109,3 +108,7 @@ Do not use the USB OTG to power your Cubietruck, use the barel instead.
 ### FBA or another core's sound is laggy on my BananaPi/Cubieboard2/Cubietruck
 
 Remove `EDID:` from your uEnv.txt and set your exact resolution, to force 60FPS. You can alternatively disable vsync.
+
+### Do you support dualbooting?
+
+Some boards like the RPi provide some tools to dualboot Lakka with other distro. We try to support NOOBS and Berryboot, but it's not the priority right now. Lakka is meant to be installed on a dedicated machine.
