@@ -30,19 +30,7 @@ Those config files are maintained in this git repository: <https://github.com/li
 
 When you plug your joypad, you will see a yellow message on your TV if it is supported.
 
-If your joypad is not recognized by Lakka, you have two choice. One is to use the *rgui* interface to configure your joypad into the input section. The other choice is to generate a configuration file for your joypad, and contribute it to the repository. This last choice is the best in long term, because your joypad will then be supported for all platforms and available to all other Lakka users.
-
-To generate a config file for your joypad, first make sure it is recognised by the kernel:
-
-    lsusb
-
-Then use this command to generate the config file, and follow the instruction:
-
-    retroarch-joyconfig -a randomname.cfg
-
-You can add the vid/pid as base 10 intergers (convert the base 16 integers provided by lsusb)
-If your joypad has a central button, you can bind it to *input_menu_toggle_btn*
-See this file as example: <https://github.com/libretro/retroarch-joypad-autoconfig/blob/master/udev/Microsoft_X-Box_360_pad.cfg>
+If your joypad is not recognized by Lakka, you have two choice. One is to use the *rgui* interface to configure your joypad into the input section. The other choice is to [generate a configuration file for your joypad](Contributing-your-joypad-config), and contribute it to the repository. This last choice is the best in long term, because your joypad will then be supported for all platforms and available to all other Lakka users.
 
 ## Video settings
 
