@@ -4,10 +4,14 @@
 
 Works well, but poor performance. Means less cores can run at full speed. Non playable cores are removed from the build. Lakka on Raspberry is very straightforward to setup, you just have to flash a SD card and boot.
 
+### Raspberry Pi 2 (VideoCore)
+
+Works well, can run PlayStation games and SNES games at full speed most of the time. Some CPS3 arcade games are slow. A good choice for beginners who want a cheap hardware and a lot of documentation.
+
 ### Generic PC (Intel/Nvidia/Radeon)
 
-Works well too, performance depends on your hardware. ATI, Nvidia and Intel 
-graphic cards should work. If you have to choose, choose Intel HD graphics for now. 
+Works well too, performance depends on your hardware. Nvidia and Intel 
+graphic cards should work. If you have to choose, choose Intel HD graphics for now. **We have a big bug with ATI cards, please avoid it for now.**
 On PC, you will have to flash a USB drive. This drive
 can be used as a live environment, allowing you to try Lakka on your hardware 
 without installing it. The drive can also be used to install Lakka on your PC, 
@@ -23,18 +27,15 @@ systemd. Lakka is being ported to these boards anyway and games are playable.
 
 ### i.MX6: WandBoard, Hummingboard and Cubox-i (Vivante)
 
-Support for Vivante GPU has been added very recently. We have ported Lakka to 
-WandBoard Quad, but this port is abandonned for now. However, the Hummingboard 
-and the Cubox-i are well supported. It can play PS1, Arcade and GBA games at 
-full speed.
+Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka runs very well on them. Runs full speed PSX games, and some PSP games are playable. No vsync bugs. However, only two USB ports.
 
-### Amlogic: ODROID-C1 (Mali-450)
+### Amlogic: Odroid-C1 (Mali-450)
 
-Comming soon.
+A very powerfull board for its price. It can even run some PSP games. However, the monitor resolution is not detected automatically, and there are some vsync issues that cause tearing on some cores.
 
 ## Which systems are supported?
 
-This table shows which platforms can be emulated on each of our supported hardware.  
+This table shows which systems can be emulated on each of our supported hardware.  
 Please note that the hardware of a PC can vary a lot, and performance accordingly.
 
 |                 |Raspberry Pi     |Generic (PC)     |A20              |i.MX6 i2ex       |
@@ -74,26 +75,18 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 
 ## Joypads
 
-This is the list of joypads supported by Lakka. These joypads will be 
-automatically configured when plugged. Other joypads may work, but you will have
-to do the input configuration yourself.
+All USB joypads can be configured with some efforts.
 
-This list may be outdated, please refer to this page for the most up-to-date
-information
+The most common USB joypads are pre configured, and you will just need to plug them and they will work automatically.
+
+Here is the list of auto configured joypads so far:
+
 <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
 
-If your joypad is not in this list, you can use `retroarch-joyconfig -a` in an
-ssh session to generate a configuration file and send it to us by mail or pull
-request.
-
-|       | Name                          | Comment |
-|-------|-------------------------------|---------|
-| ![photo](http://fr.titaninteractif.com/wp-content/uploads/2009/07/xbox360controller.jpg) | Wired Microsoft X-Box 360 pad | The wireless version require a proprietary dongle |
-| ![photo](http://i.walmartimages.com/i/p/00/71/17/19/80/0071171980500_300X300.jpg) | Sony PS3 Controller | You need to press the central button once before it starts working |
-| ![photo](http://blogosquare.com/wp-content/uploads/2012/03/gamepad.png) | DraginRise Generic USB Joystick (Freebox) | No central button |
-| ![photo](http://ecx.images-amazon.com/images/I/41UHdJhFJLL._SY300_.jpg) | Thrustmaster Dual Trigger 3-in-1 | No central button |
-| ![photo](http://ecx.images-amazon.com/images/I/31MBWFP42ZL._SY300_.jpg) | Logitech Dual Action | No central button |
-| ![photo](http://prohardver.hu/dl/upc/2009-10/235284_1.jpg) | SAITEK P880 | |
-| ![photo](http://media.ldlc.com/ld3/300/2002/LD0000451440.jpg) | THRUSTMASTER FireStorm Dual Analog 2  | No central button |
-
 Joypads with no central button can use a L3+R3 combo to trigger the menu.
+
+The best joypads to use with Lakka are, in descending order:
+
+- XBox 360 wired controller
+- XBox 360 wireless controller + its microsoft adapter
+- Wired Dualshock 3 controller
