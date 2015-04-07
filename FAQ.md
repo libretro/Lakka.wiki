@@ -12,7 +12,7 @@ You have to push the central button once and it should start working.
 
 ### Do you support wireless PS3 controller?
 
-Yes, you will need a bluetooth dongle, and some linux command line knowledge. You need to start the bluetoothd service and use bluetoothctl to pair your joypad.
+Yes, you will need a bluetooth dongle, and some linux command line knowledge: [Wireless-Dualshock](Wireless-Dualshock)
 
 If you want to go wireless without hassle choose XBOX360 pad + microsoft dongle.
 
