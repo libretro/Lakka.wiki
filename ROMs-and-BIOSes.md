@@ -16,9 +16,11 @@ For now lets focus only on ROMs and System. As you can see in the brief descript
 
 You have to find and search each ROM and BIOS on internet. Lakka does not include any BIOS or Commercial ROMs.
 
-Next you can find a table order by SYSTEM to know what bios file is needed by Lakka to run the roms that you want to emulate. Maybe you will find the bios but with different name, you just have to rename it to the name that appear on the next table and finally copy it to the System directory of Lakka.
+Next you can find a table order by SYSTEM to know what BIOS file is needed by RetroArch to run the ROMs that you want to emulate.
 
 # BIOS table
+
+Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
 | System        | Model                  | Bios needed by Lakka | Additional info                    |
 | ------------- |:-----------------------|:--------------------:|------------------------------------|
@@ -39,14 +41,12 @@ Next you can find a table order by SYSTEM to know what bios file is needed by La
 | Sega          | MageCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
 | SNK           | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
 
-Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
-
 PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
 This file can be found there <https://github.com/lakkatv/libretro-ppsspp/tree/master/assets>
 
-In order to organize your ROMs, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
-
 # ROM extentions table
+
+In order to organize your ROMs, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
 
 | System        | Model                  | Filename Extension                             | Additional info |
 | ------------- |:-----------------------|:----------------------------------------------:|-----------------|
