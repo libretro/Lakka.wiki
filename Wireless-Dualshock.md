@@ -1,4 +1,4 @@
-## Pairing the controller
+## Enabling bluetooth
 
 Enable and start bluetooth service
 
@@ -29,6 +29,8 @@ it means you have to create the config file, and restart the service
 
     touch /storage/.cache/services/bluez.conf
     systemctl start bluetooth
+
+## Pairing the controller
 
 Launch bluetoothctl
 
