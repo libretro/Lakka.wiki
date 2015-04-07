@@ -11,6 +11,7 @@ and [RetroArch](http://www.libretro.com/).
 * [Hardware support](Hardware-support)
 * [Downloading and installing a prebuilt image](http://www.lakka.tv/get)
 * [Glossary](Glossary)
+* [ROMs and BIOSes](ROMs-and-BIOSes)
 * [Upgrading Lakka](Upgrading-Lakka)
 * [Accessing Lakka filesystem](Accessing-Lakka-filesystem)
 * [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
