@@ -38,40 +38,40 @@ A very powerfull board for its price. It can even run some PSP games. However, t
 This table shows which systems can be emulated on each of our supported hardware.  
 Please note that the hardware of a PC can vary a lot, and performance accordingly.
 
-|                 |Raspberry Pi     |Generic (PC)     |A20              |i.MX6 i2ex       |
-|-----------------|-----------------|-----------------|-----------------|-----------------|
-|Atari 2600       |Full speed       |Full speed       |Full speed       |Full speed       |
-|Atari 7800       |Too slow         |Full speed       |tbd              |tbd              |
-|Vectrex          |Full speed       |Full speed       |Full speed       |Full speed       |
-|Dinothawr        |Full speed       |Full speed       |Full speed       |Full speed       |
-|Doom             |Full speed       |Full speed       |Full speed       |Full speed       |
-|NES              |Full speed       |Full speed       |Full speed       |Full speed       |
-|SuperNES         |Almost full speed|Full speed       |Almost full speed|Full speed       |
-|PCEngine         |Full speed       |Full speed       |Full speed       |Full speed       |
-|PCEngine CD      |Almost full speed|Full speed       |Full speed       |Full speed       |
-|Atari Lynx       |Full speed       |Full speed       |Full speed       |Full speed       |
-|Master System    |Full speed       |Full speed       |Full speed       |Full speed       |
-|Game Gear        |tbd              |tbd              |tbd              |tbd              |
-|Mega Drive       |Full speed       |Full speed       |Full speed       |Full speed       |
-|Sega 32X         |tbd              |Not supported    |tbd              |Full speed       |
-|Sega CD          |tbd              |tbd              |tbd              |tbd              |
-|Game Boy         |Full speed       |Full speed       |Full speed       |Full speed       |
-|Game Boy Color   |Full speed       |Full speed       |Full speed       |Full speed       |
-|Game Boy Advance |Almost full speed|Full speed       |Full speed       |Full speed       |
-|Nintendo DS      |Not supported    |Full speed       |tbd              |tbd              |
-|MAME             |Too slow         |Full speed       |tbd              |tbd              |
-|FB Alpha         |Slow             |Full speed       |Full speed       |Full speed       |
-|FFmpeg           |Can play music   |Can play video   |tbd              |tbd              |
-|DOS              |Not supported    |Full speed       |tbd              |tbd              |
-|Virtual Boy      |Not supported    |tbd              |tbd              |tbd              |
-|WonderSwan Color |Not supported    |tbd              |tbd              |tbd              |
-|Neo Geo Pocket   |Not supported    |Full speed       |tbd              |Full speed       |
-|PC-FX            |Not supported    |Full speed       |tbd              |Too slow         |
-|PlayStation      |Not supported    |Full speed       |Full speed       |Full speed       |
-|Nintendo 64      |Not supported    |Full speed       |Slow             |Slow             |
-|Cave Story       |Full speed       |Full speed       |Full speed       |Full speed       |
-|PSP              |tdb              |Full speed       |tbd              |Slow             |
-|3DO              |Too slow         |Full speed       |Too slow         |Too slow         |
+|                 |RPi 1 |Generic (PC)     |A20              |i.MX6 i2ex       |
+|-----------------|------|-----------------|-----------------|-----------------|
+|Atari 2600       |A     |Full speed       |Full speed       |Full speed       |
+|Atari 7800       |F     |Full speed       |tbd              |tbd              |
+|Vectrex          |A     |Full speed       |Full speed       |Full speed       |
+|Dinothawr        |A     |Full speed       |Full speed       |Full speed       |
+|Doom             |A     |Full speed       |Full speed       |Full speed       |
+|NES              |B     |Full speed       |Full speed       |Full speed       |
+|SuperNES         |B     |Full speed       |Almost full speed|Full speed       |
+|PCEngine         |A     |Full speed       |Full speed       |Full speed       |
+|PCEngine CD      |B     |Full speed       |Full speed       |Full speed       |
+|Atari Lynx       |A     |Full speed       |Full speed       |Full speed       |
+|Master System    |A     |Full speed       |Full speed       |Full speed       |
+|Game Gear        |?     |tbd              |tbd              |tbd              |
+|Mega Drive       |A     |Full speed       |Full speed       |Full speed       |
+|Sega 32X         |?     |Not supported    |tbd              |Full speed       |
+|Sega CD          |?     |tbd              |tbd              |tbd              |
+|Game Boy         |A     |Full speed       |Full speed       |Full speed       |
+|Game Boy Color   |A     |Full speed       |Full speed       |Full speed       |
+|Game Boy Advance |B     |Full speed       |Full speed       |Full speed       |
+|Nintendo DS      |-     |Full speed       |tbd              |tbd              |
+|MAME             |-     |Full speed       |tbd              |tbd              |
+|FB Alpha         |C     |Full speed       |Full speed       |Full speed       |
+|FFmpeg           |C     |Can play video   |tbd              |tbd              |
+|DOS              |-     |Full speed       |tbd              |tbd              |
+|Virtual Boy      |-     |tbd              |tbd              |tbd              |
+|WonderSwan Color |-     |tbd              |tbd              |tbd              |
+|Neo Geo Pocket   |-     |Full speed       |tbd              |Full speed       |
+|PC-FX            |-     |Full speed       |tbd              |Too slow         |
+|PlayStation      |-     |Full speed       |Full speed       |Full speed       |
+|Nintendo 64      |-     |Full speed       |Slow             |Slow             |
+|Cave Story       |B     |Full speed       |Full speed       |Full speed       |
+|PSP              |-     |Full speed       |tbd              |Slow             |
+|3DO              |-     |Full speed       |Too slow         |Too slow         |
 
 ## Joypads
 
