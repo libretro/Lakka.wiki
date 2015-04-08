@@ -41,37 +41,45 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |                 |RPi 1 |RPi 2 |A20 |imx6 |C1 |PC |
 |-----------------|------|------|----|-----|---|---|
 |Atari 2600       |A     |A     |A   |A    |A  |A  |
-|Atari 7800       |-     |-     |-   |-    |-  |A  |
 |Vectrex          |A     |A     |A   |A    |A  |A  |
 |Dinothawr        |A     |A     |A   |A    |A  |A  |
 |Doom             |A     |A     |A   |A    |A  |A  |
-|NES              |B     |A     |A   |A    |A  |A  |
-|SuperNES         |C     |B     |B   |A    |A- |A  |
-|PCEngine         |A     |A     |A   |A    |A  |A  |
-|PCEngine CD      |B     |A     |A   |A    |A  |A  |
 |Atari Lynx       |A     |A     |A   |A    |A  |A  |
-|Master System    |A     |A     |A   |A    |A- |A  |
-|Game Gear        |?     |?     |?   |?    |?  |?  |
-|Mega Drive       |A     |A     |A   |A    |A  |A  |
-|Sega 32X         |?     |A     |?   |A    |A  |-  |
-|Sega CD          |?     |?     |?   |?    |?  |?  |
 |Game Boy         |A     |A     |A   |A    |A  |A  |
 |Game Boy Color   |A     |A     |A   |A    |A  |A  |
+|Master System    |A     |A     |A   |A    |Av |A  |
+|Mega Drive       |A     |A     |A   |A    |A  |A  |
+|PCEngine         |A     |A     |A   |A    |A  |A  |
+|PCEngine CD      |B     |A     |A   |A    |A  |A  |
+|Cave Story       |B     |A     |A   |A    |Av |A  |
+|NES              |B     |A     |A   |A    |Av |A  |
+|SuperNES         |C     |B     |B   |A    |Av |A  |
+|Game Gear        |?     |?     |?   |?    |?  |?  |
+|Sega 32X         |?     |A     |?   |A    |A  |-  |
+|Sega CD          |?     |?     |?   |?    |?  |?  |
 |Game Boy Advance |C     |B     |B   |A    |A  |A  |
-|Nintendo DS      |-     |-     |-   |-    |-  |A  |
 |FB Alpha         |C     |B     |B   |A    |A  |A  |
 |FFmpeg           |D     |?     |?   |C    |C  |B  |
-|Virtual Boy      |-     |?     |?   |?    |?  |?  |
-|WonderSwan Color |-     |?     |?   |?    |?  |?  |
+|Virtual Boy      |-     |?     |?   |?    |?  |A  |
+|WonderSwan Color |-     |?     |?   |?    |?  |A  |
 |Neo Geo Pocket   |-     |A     |A   |A    |A  |A  |
-|PC-FX            |-     |-     |-   |-    |-  |A  |
 |PlayStation      |-     |B     |A   |A    |A  |A  |
 |Nintendo 64      |-     |C     |-   |C    |-  |A  |
-|Cave Story       |B     |A     |A   |A    |A- |A  |
-|PSP              |-     |-     |-   |C    |C+ |A  |
+|PSP              |-     |-     |-   |C    |C  |A  |
 |3DO              |-     |-     |-   |-    |-  |A  |
+|Atari 7800       |-     |-     |-   |-    |-  |A  |
+|PC-FX            |-     |-     |-   |-    |-  |A  |
+|Nintendo DS      |-     |-     |-   |-    |-  |A  |
 
-Some grades on the C1 are minored because we noticed some vsync issues on the C1 for these cores.
+Some grades on the C1 noted **v** because we noticed some vsync issues on the C1 for these cores.
+
+Meaning of grades
+    
+    A = Most games are playable at full speed
+    B = Minor lag, or can need overclocking, or need a little frameskipping
+    C = Slow, but some games are playable
+    D = Very slow, but at least one game is playable
+    - = Not packaged, or will never be playable, or have a huge bug preventing playing
 
 ## Joypads
 
