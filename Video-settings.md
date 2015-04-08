@@ -1,10 +1,6 @@
 ## Overscan
 
-TODO
-
-## Resolution
-
-TODO
+Some TV have overscan. It means that the borders of your display can be cropped. To avoid it, you have to change the settings of your TV, not the settings of Lakka. Use your TV remote and try to disable overscan in the TV menu. Some TVs have display modes called "Computer Mode" or "Game Mode" that will disable overscan.
 
 ## Vsync
 
