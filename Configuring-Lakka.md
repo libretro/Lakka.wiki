@@ -1,6 +1,12 @@
+There are many ways to edit Lakka configuration
+
+## Using the graphical interface
+
 You can configure Lakka using the graphical interface. Please note that some settings (such as menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Quit RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
 
-Or you can also edit the configuration file by hand, while connected using SSH. To edit the configuration file, you need to stop the service first:
+## Using the command line interface
+
+You can also edit the configuration file by hand using the [command line interface](Accessing-Lakka-command-line-interface). To edit the configuration file, you need to stop the service first:
 
     systemctl stop retroarch
 
@@ -16,4 +22,6 @@ Or launch it manually (usefull to get a log):
 
     retroarch
 
-Finally, you can also configure Lakka by mounting your SD card or USB key on your PC, and editing the configuration file with a text editor.
+## Using the filesystem
+
+If you are on Linux, you can also configure Lakka by mounting your SD card or USB key on your PC, and editing the configuration file with a text editor. See [this](Accessing-Lakka-filesystem).
