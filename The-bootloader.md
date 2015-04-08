@@ -32,10 +32,26 @@ Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, thi
 
 ### On imx6
 
-Edit uEnv.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file. Once done, start your Lakka box with an USB keyboard.
+Edit uEnv.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file.
 
 The content of uEnv.txt looks like this:
 
     zImage=/KERNEL
     bootfile=/KERNEL
     mmcargs=setenv bootargs 'boot=/dev/mmcblk0p1 disk=/dev/mmcblk0p2 quiet video=mxcfb0:dev=hdmi,1920x1080M@60,if=RGB24,bpp=32 dmfc=3 consoleblank=0 loglevel=2 vt.global_cursor_default=0 ssh'
+
+### On Allwinner 20
+
+The default uEnv.cb2 for Cubieboard2:
+
+    script=cubieboard2.bin
+    kernel=KERNEL
+    extraargs='console=ttyS0,115200 console=tty0 boot=/dev/mmcblk0p1 disk=/dev/mmcblk0p2 rootwait quiet ssh loglevel=2 hdmi.audio=EDID:0 disp.screen0_output_mode=EDID:1280x1024p60 consoleblank=0'
+boot_mmc=fatload mmc 0 0x43000000 ${script}; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
+
+The default uEnv.ct for Cubietruck:
+
+    script=cubietruck.bin
+    kernel=KERNEL
+    extraargs='console=ttyS0,115200 console=tty0 boot=/dev/mmcblk0p1 disk=/dev/mmcblk0p2 rootwait quiet ssh loglevel=2 hdmi.audio=EDID:0 disp.screen0_output_mode=EDID:1280x1024p60 consoleblank=0'
+boot_mmc=fatload mmc 0 0x43000000 ${script}; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
