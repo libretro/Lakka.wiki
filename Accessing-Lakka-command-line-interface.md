@@ -28,23 +28,9 @@ Accessing Lakka command line interface by direct access is only possible in very
 
 ### Editing the cmdline
 
-You have to ensure that these options are present in the cmdline:
+You have to ensure that these options are present in the [cmdline](The-bootloader):
 
     tty retroarch=0
-
-#### On Raspberry Pi
-
-Edit cmdline.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file. Once done, start your Lakka box with an USB keyboard.
-
-#### On PC
-
-Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, this will let you edit the cmdline. Then start your Lakka box with an USB keyboard.
-
-#### On imx6 or Allwinner
-
-Edit uEnv.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file. Once done, start your Lakka box with an USB keyboard.
-
-TODO
 
 ### Switching to tty3
 
