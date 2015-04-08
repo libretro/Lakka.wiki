@@ -38,37 +38,37 @@ A very powerfull board for its price. It can even run some PSP games. However, t
 This table shows which systems can be emulated on each of our supported hardware.  
 Please note that the hardware of a PC can vary a lot, and performance accordingly.
 
-|                 |RPi 1 |PC |A20 |i.MX6 i2ex       |
-|-----------------|------|---|-----------------|-----------------|
-|Atari 2600       |A     |A  |A   |Full speed       |
-|Atari 7800       |-     |A  |-   |tbd              |
-|Vectrex          |A     |A  |A   |Full speed       |
-|Dinothawr        |A     |A  |A   |Full speed       |
-|Doom             |A     |A  |A   |Full speed       |
-|NES              |B     |A  |A   |Full speed       |
-|SuperNES         |C     |A  |B   |Full speed       |
-|PCEngine         |A     |A  |A   |Full speed       |
-|PCEngine CD      |B     |A  |A   |Full speed       |
-|Atari Lynx       |A     |A  |A   |Full speed       |
-|Master System    |A     |A  |A   |Full speed       |
-|Game Gear        |?     |-  |A   |tbd              |
-|Mega Drive       |A     |A  |A   |Full speed       |
-|Sega 32X         |?     |-  |?   |Full speed       |
-|Sega CD          |?     |?  |?   |tbd              |
-|Game Boy         |A     |A  |A   |Full speed       |
-|Game Boy Color   |A     |A  |A   |Full speed       |
-|Game Boy Advance |B     |A  |A   |Full speed       |
-|Nintendo DS      |-     |A  |-   |tbd              |
-|FB Alpha         |C     |A  |A   |Full speed       |
-|FFmpeg           |D     |B  |?   |tbd              |
-|Virtual Boy      |-     |?  |?   |tbd              |
-|WonderSwan Color |-     |?  |?   |tbd              |
-|Neo Geo Pocket   |-     |A  |A   |Full speed       |
-|PC-FX            |-     |A  |?   |Too slow         |
-|PlayStation      |-     |A  |A   |Full speed       |
-|Nintendo 64      |-     |A  |-   |Slow             |
-|Cave Story       |B     |A  |A   |Full speed       |
-|PSP              |-     |A  |-   |Slow             |
+|                 |RPi 1 |PC |A20 |imx6 |
+|-----------------|------|---|----|-----|
+|Atari 2600       |A     |A  |A   |A    |
+|Atari 7800       |-     |A  |-   |-    |
+|Vectrex          |A     |A  |A   |A    |
+|Dinothawr        |A     |A  |A   |A    |
+|Doom             |A     |A  |A   |A    |
+|NES              |B     |A  |A   |A    |
+|SuperNES         |C     |A  |B   |A    |
+|PCEngine         |A     |A  |A   |A    |
+|PCEngine CD      |B     |A  |A   |A    |
+|Atari Lynx       |A     |A  |A   |A    |
+|Master System    |A     |A  |A   |A    |
+|Game Gear        |?     |-  |A   |A    |
+|Mega Drive       |A     |A  |A   |A    |
+|Sega 32X         |?     |-  |?   |A    |
+|Sega CD          |?     |?  |?   |?    |
+|Game Boy         |A     |A  |A   |A    |
+|Game Boy Color   |A     |A  |A   |A    |
+|Game Boy Advance |B     |A  |A   |A    |
+|Nintendo DS      |-     |A  |-   |-    |
+|FB Alpha         |C     |A  |A   |A    |
+|FFmpeg           |D     |B  |?   |C    |
+|Virtual Boy      |-     |?  |?   |?    |
+|WonderSwan Color |-     |?  |?   |?    |
+|Neo Geo Pocket   |-     |A  |A   |A    |
+|PC-FX            |-     |A  |-   |-    |
+|PlayStation      |-     |A  |A   |A    |
+|Nintendo 64      |-     |A  |-   |C    |
+|Cave Story       |B     |A  |A   |A    |
+|PSP              |-     |A  |-   |C    |
 |3DO              |-     |A  |-   |Too slow         |
 
 ## Joypads
