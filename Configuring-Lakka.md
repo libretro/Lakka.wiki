@@ -17,7 +17,3 @@ Or launch it manually (usefull to get a log):
     retroarch
 
 Finally, you can also configure Lakka by mounting your SD card or USB key on your PC, and editing the configuration file with a text editor.
-
-## Menu driver
-
-RetroArch has more than one graphical interface. These are refered as *menu drivers*. You can switch to alternate menu drivers. The historical one is called *rgui* and is the most full featured when it comes to edit the configuration options.
