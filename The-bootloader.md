@@ -11,7 +11,7 @@ The booloader configuration file is generally present on the first partition of 
   * **On a20** - it's named uEnv.cb2 for the Cubieboard2, and uEnv.ct for the Cubietruck
   * **On Bananapi** - it's nammed uEnv.txt
   * **On imx6** - it's nammed uEnv.txt
-  * **On Odroid-C1** - it's nammed uEnv.txt
+  * **On Odroid-C1** - it's nammed config.ini
   * **On the Generic PC** - you'd better hit tab at boot
 
 The name of the argument passed from the bootloader to the Linux kernel is called the **cmdline**.
@@ -55,3 +55,15 @@ The default uEnv.ct for Cubietruck:
     kernel=KERNEL
     extraargs='console=ttyS0,115200 console=tty0 boot=/dev/mmcblk0p1 disk=/dev/mmcblk0p2 rootwait quiet ssh loglevel=2 hdmi.audio=EDID:0 disp.screen0_output_mode=EDID:1280x1024p60 consoleblank=0'
     boot_mmc=fatload mmc 0 0x43000000 ${script}; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
+
+### On Odroid-C1
+
+The file is named config.ini on the first FAT32 partition:
+
+    ODROIDC-UBOOT-CONFIG
+    
+    setenv bootargs "console=ttyS0,115200n8 boot=/dev/mmcblk0p1 disk=/dev/mmcblk0p2 ro no_console_suspend vdaccfg=0xa000 logo=osd1,loaded,0x7900000,720p,full dmfc=3 cvbsmode=576cvbs hdmimode=1080p m_bpp=16 vout=hdmi ssh consoleblank=0"
+    fatload mmc 0:1 0x21000000 KERNEL
+    fatload mmc 0:1 0x21800000 meson8b_odroidc.dtb
+    fdt addr 21800000
+    bootm 0x21000000 - 0x21800000
