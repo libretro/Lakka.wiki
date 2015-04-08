@@ -67,11 +67,11 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |WonderSwan Color |-     |?  |tbd              |tbd              |
 |Neo Geo Pocket   |-     |A  |tbd              |Full speed       |
 |PC-FX            |-     |A  |tbd              |Too slow         |
-|PlayStation      |-     |Full speed       |Full speed       |Full speed       |
-|Nintendo 64      |-     |Full speed       |Slow             |Slow             |
-|Cave Story       |B     |Full speed       |Full speed       |Full speed       |
-|PSP              |-     |Full speed       |tbd              |Slow             |
-|3DO              |-     |Full speed       |Too slow         |Too slow         |
+|PlayStation      |-     |A  |Full speed       |Full speed       |
+|Nintendo 64      |-     |A  |Slow             |Slow             |
+|Cave Story       |B     |A  |Full speed       |Full speed       |
+|PSP              |-     |A  |tbd              |Slow             |
+|3DO              |-     |A  |Too slow         |Too slow         |
 
 ## Joypads
 
