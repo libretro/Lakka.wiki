@@ -75,11 +75,11 @@ Some grades on the C1 noted **v** because we noticed some vsync issues on the C1
 
 Please note that Nintendo 64 fails on 32 bit PC for now.
 
-Meaning of grades
+Meaning of grades:
     
     A = Most games are playable at full speed
-    B = Minor lag, or can need overclocking, or need a little frameskipping
-    C = Slow, but some games are playable
+    B = Sometimes lag, or can need overclocking, or need a little frameskipping
+    C = Slow, but some games are playable, could be improved in the future
     D = Very slow, but at least one game is playable
     - = Not packaged, or will never be playable, or have a huge bug preventing playing
 
