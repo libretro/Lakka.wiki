@@ -41,9 +41,14 @@ in touch with us before so efforts don't get wasted. We hang on the IRC chans
 
 ## Support
 
-Before reporting a bug by mail, please make sure to have read the FAQ and to have checked the [bug tracker](https://github.com/lakkatv/Lakka/issues).
+If you found a bug, please check our bug tracker before declaring a new bug.
+
+Most Lakka developpers are living in Europe, we try to stay connected on IRC but it may take time before we can reply.
+
+Sometimes, we are on hollyday :)
 
 * [FAQ](FAQ)
+* [Bug tracker](https://github.com/lakkatv/Lakka/issues)
 * [Forums](http://libretro.com/forums/forumdisplay.php?f=26)
 * [IRC](irc://irc.freenode.org/#lakkatv)
 * [Contact form](http://www.lakka.tv/contact)
