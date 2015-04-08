@@ -16,8 +16,12 @@ and [RetroArch](http://www.libretro.com/).
 * [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
 * [ROMs and BIOSes](ROMs-and-BIOSes)
 * [Configuring Lakka](Configuring-Lakka)
+  * [Input settings](Input-settings)
+    * [Wireless Dualshock](Wireless-Dualshock)
   * [Audio settings](Audio-settings)
-* [Wireless Dualshock](Wireless-Dualshock)
+  * [Video settings](Video-settings)
+  * [Network settings](Network-settings)
+  * [Timezone settings](Timezone-settings)
 
 ## Contributing
 
