@@ -51,7 +51,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |PCEngine CD      |B     |A     |A   |A    |A  |A  |
 |Atari Lynx       |A     |A     |A   |A    |A  |A  |
 |Master System    |A     |A     |A   |A    |A- |A  |
-|Game Gear        |?     |A     |A   |A    |A  |-  |
+|Game Gear        |?     |?     |?   |?    |?  |?  |
 |Mega Drive       |A     |A     |A   |A    |A  |A  |
 |Sega 32X         |?     |A     |?   |A    |A  |-  |
 |Sega CD          |?     |?     |?   |?    |?  |?  |
@@ -70,6 +70,8 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Cave Story       |B     |A     |A   |A    |A- |A  |
 |PSP              |-     |-     |-   |C    |C+ |A  |
 |3DO              |-     |-     |-   |-    |-  |A  |
+
+Some grades on the C1 are minored because we noticed some vsync issues on the C1 for these cores.
 
 ## Joypads
 
