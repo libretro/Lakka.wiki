@@ -6,7 +6,7 @@ Lakka can use only one of these cards at a time. So if you get no sound, it mean
 
 ## Listing your audio cards
 
-To list those cards, you have to connect via SSH and type one of these commands:
+To list those cards, you have use the [command line interface](Accessing-Lakka-command-line-interface) and type one of these commands:
 
     aplay -L
 
@@ -54,11 +54,13 @@ You will get this kind of output:
 
 ## Setting audio_device
 
-The config key for the audio device is *audio_device*. You can set it manually, or use the graphical interface and a USB keyboard to set it. For example:
+The config key for the audio device is **audio_device**. For example:
 
     audio_device = "hdmi:CARD=PCH,DEV=0"
 
-## RPi HDMI to VGA adaptor
+## Special cases
+
+### RPi HDMI to VGA adaptor
 
 If you are using a HDMI to vga adaptor on a Raspberry Pi 1 or 2 and you want to use the jack output for the sound you have to write in "config.txt" on the first partition : 
 
