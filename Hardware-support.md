@@ -69,7 +69,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Nintendo 64      |-     |A  |-   |C    |
 |Cave Story       |B     |A  |A   |A    |
 |PSP              |-     |A  |-   |C    |
-|3DO              |-     |A  |-   |Too slow         |
+|3DO              |-     |A  |-   |-    |
 
 ## Joypads
 
