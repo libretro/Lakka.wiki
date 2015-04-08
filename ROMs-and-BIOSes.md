@@ -1,29 +1,13 @@
-Some libretro cores require a BIOS to work.
-
-To know how to access the Lakka filesystem via Windows or via Linux, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
-
-After you successfully access to the Lakka filesystem (Samba) you can see the next directory content:
-
-    ROMs - to store content like ROMs, films, music
-    Savefiles - RetroArch will save here the state of the games
-    Savestates - RetroArch will save here the quicksave states
-    Screenshots - RetroArch will save here the screenshots
-    Shaders - Unused yet, to store shaders
-    System - to store BIOSes
-    Update - put your update files here, to update the system
-
-For now lets focus only on ROMs and System. As you can see in the brief description, ROMs is where you have to copy all your roms files, example: .nes, .gba, .z64, .zip (mame), etc. SYSTEM is where you have to copy the bios files of the emulator, example: For the PSX emulator, the filename of the bios can be scph5500.bin. For the NES emulator the filename is disksys.rom.
-
-You have to find and search each ROM and BIOS on internet. Lakka does not include any BIOS or Commercial ROMs.
-
-Next you can find a table order by SYSTEM to know what BIOS file is needed by RetroArch to run the ROMs that you want to emulate.
+Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
 # BIOS table
 
+Next you can find a table order by SYSTEM to know what BIOS file is needed by RetroArch to run the ROMs that you want to emulate.
+
 Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
-| System        | Model                  | Bios needed by Lakka | Additional info                    |
-| ------------- |:-----------------------|:--------------------:|------------------------------------|
+| System        | Model                  | BIOS                 | Additional info                    |
+| ------------- |:-----------------------|:---------------------|------------------------------------|
 | 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
 | Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
 | Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
@@ -41,12 +25,14 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | Sega          | MageCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
 | SNK           | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
 
-PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
+**Note:** PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
 This file can be found there <https://github.com/lakkatv/libretro-ppsspp/tree/master/assets>
+
+A full and up-to-date list of BIOSes can be found here: <https://github.com/libretro/libretro-super/tree/master/dist/info>. These files contains the name of BIOSes needed for each libretro core. It also contains the checksum, if you want to check that your BIOS is the right one.
 
 # ROM extentions table
 
-In order to organize your ROMs, on the next table you will find, order by SYSTEM name the file extension used for the emulators: 
+In order to organize your ROMs, on the next table you will find, ordered by SYSTEM name the file extension used for the emulators: 
 
 | System        | Model                  | Filename Extension                             | Additional info |
 | ------------- |:-----------------------|:----------------------------------------------:|-----------------|
