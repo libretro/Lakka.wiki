@@ -4,10 +4,10 @@ RetroArch has more than one graphical interface. These are refered as *menu driv
 
 The menu drivers you can find in Lakka are:
 
-  * rgui - The old grey and green menu, works well on low performance devices, able to edit every settings
-  * glui - A rewrite of rgui using GL and true fonts, able to edit every settings
-  * lakka - Our ps3-like menu, not able to edit all settings, legacy code
-  * xmb - A rewrite of lakka menu, trying to be feature complete, in active development
+  * **rgui** - The old grey and green menu, works well on low performance devices, able to edit every settings
+  * **glui** - A rewrite of rgui using GL and true fonts, able to edit every settings
+  * **lakka** - Our ps3-like menu, not able to edit all settings, legacy code
+  * **xmb** - A rewrite of lakka menu, trying to be feature complete, in active development
 
 ## Switching menu drivers
 
