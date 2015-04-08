@@ -27,3 +27,7 @@ The **DualShock3**. You will need a bluetooth dongle, or a computer with integra
 When configuring a joypad, keep in mind that RetroArch joypad abstraction is inspired by the SNES pad for the placement of buttons ABXY:
 
 ![RetroPad](http://wiki.libretro.com/images/6/68/Retropad_360pad.png)
+
+## Input remapping
+
+The recent version of RetroArch can remap inputs per core, or maybe even per game.
