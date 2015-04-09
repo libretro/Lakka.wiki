@@ -49,6 +49,12 @@ Now, type the following:
     discoverable on
     pairable on
 
+If you get an error, you may have to type
+
+    power on
+
+and try again.
+
 Hit the playstation button again and while it blinks type the following
 
     connect <device_addr>
@@ -73,3 +79,16 @@ Next time you hit the Playstation button it will connect without asking anything
 ## Configuring the controller
 
 If the autoconfiguration does not work, you can manually configure your PS3 controller. You need to use the *rgui* menu driver to do this configuration for now. You can then switch back to *lakka*.
+
+## Make changes survive a reboot
+
+If you had to type `power on` in bluetoothctl earlier, you will have to do this every time you reboot the system.
+
+A simple way to avoid this is to write a udev rule. Create a file:
+
+    nano /etc/udev/rules.d/10-local.rules
+
+Then put
+
+    # Set bluetooth power up
+    ACTION=="add", KERNEL=="hci0", RUN+="/usr/bin/hciconfig hci0 up"
