@@ -27,6 +27,5 @@ TODO
 
 ## On Mac OS X
 
-Maybe using <http://rudix.org/packages/arp-scan.html>
-
-TODO
+ifconfig | grep broadcast
+arp -a
