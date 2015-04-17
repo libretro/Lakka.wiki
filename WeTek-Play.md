@@ -40,6 +40,13 @@ Now you can put ROMs on WeTek Play: [Accessing Lakka filesystem](Accessing-Lakka
 
 will be tested
 
+## ROMs
+
+* GB/GBC: seems works fine
+* GBA: does not start, falls back to menu
+* (S)NES: seems to work fine
+* others: not tested
+
 ## Known issues
 
 * SSH server not started
