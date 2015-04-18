@@ -46,12 +46,13 @@ Works.
 * GBA: seems to work fine after installing bios
 * (S)NES: seems to work fine
 * Playstation: seems to work
+* SEGA: seems to work
 * others: not tested
 
 ## Known issues
 
 * SSH server not started
-* Pressing "k" sometimes freezes RetroArch
+* Pressing "k" sometimes freezes RetroArch while playing
 * Shutdown result in restart
 * WeTek logo in background while playing
   * you have a white stripes on both sides (logo itself overlain by game)
