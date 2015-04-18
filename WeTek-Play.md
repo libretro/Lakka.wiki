@@ -38,13 +38,14 @@ Now you can put ROMs on WeTek Play: [Accessing Lakka filesystem](Accessing-Lakka
 
 ### PS3 dualshock
 
-will be tested
+Works.
 
 ## ROMs
 
 * GB/GBC: seems works fine
-* GBA: does not start, falls back to menu
+* GBA: seems to work fine after installing bios
 * (S)NES: seems to work fine
+* Playstation: seems to work
 * others: not tested
 
 ## Known issues
