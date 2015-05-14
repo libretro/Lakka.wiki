@@ -1,10 +1,10 @@
-### Do you support CD or DVD?
+### Do you support installation though CD or DVD?
 
 Not yet.
 
 ### Do you support Virtualization?
 
-Not yet.
+Not yet. You can still setup RetroArch as a software on your current OS.
 
 ### What hardware is the best for Lakka?
 
