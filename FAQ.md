@@ -1,3 +1,15 @@
+### Do you support CD or DVD?
+
+Not yet.
+
+### Do you support Virtualization?
+
+Not yet.
+
+### What hardware is the best for Lakka?
+
+A small PC with an Intel graphic card will emulate most systems at full speed. See other supported hardware [here](Hardware-support).
+
 ### How to navigate with a keyboard?
 
 Use the directional arrows, and X and W keys.
