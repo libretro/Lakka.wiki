@@ -9,6 +9,7 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | System        | Model                  | BIOS                 | Additional info                    |
 | ------------- |:-----------------------|:---------------------|------------------------------------|
 | 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
+| Atari         | Atari 2600 (Stella)    | 'not needed'         |                                    |
 | Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
 | Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
 | Atari         | Lynx (Handy)           | lynxboot.img         | (Lynx Boot Image)                  |
@@ -39,6 +40,7 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | ------------- |:-----------------------|:----------------------------------------------:|-----------------|
 | 3DO           | 3DO (4DO)              | .iso .cue                                      |                 |
 | Atari         | Atari ST/STE/TT/Falcon | .st .msa .zip                                  |                 |
+| Atari         | Atari 2600             | .a26 .bin                                      |                 |
 | Atari         | Atari 7800 (ProSystem) | .a78 .bin                                      |                 |
 | Atari         | Lynx (Handy)           | .lnx                                           |                 |
 | MSX           | MSX (fMSX)             | .rom .mx1 .mx2                                 |                 |
