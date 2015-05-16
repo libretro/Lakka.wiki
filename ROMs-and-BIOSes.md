@@ -16,7 +16,7 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
 | NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
 | Nintendo      | NES (Nestopia)         | disksys.rom          | (Famicom Disk System BIOS)         |
-| Nintendo      | N64 (Mupen64Plus)      |                      |                                    |
+| Nintendo      | N64 (Mupen64Plus)      | 'not needed'         |                                    |
 | Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
 | PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
 | PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
