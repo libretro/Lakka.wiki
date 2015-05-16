@@ -18,3 +18,7 @@ However, the vsync is better without this setting enabled.
 ## Aspect ratio
 
 The setting **Aspect Ratio Index** will let you override the aspect ratio. Some users like the display to be stretched to fit their screen. The default value in Lakka is to let each core provide its own original aspect ratio.
+
+## Monitor index
+
+If you setup Lakka on your laptop, but want the display to be on your TV using a cable, you can use this setting.
