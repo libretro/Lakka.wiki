@@ -16,6 +16,7 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
 | NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
 | Nintendo      | NES (Nestopia)         | disksys.rom          | (Famicom Disk System BIOS)         |
+| Nintendo      | N64 (Mupen64Plus)      |                      |                                    |
 | Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
 | PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
 | PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
@@ -46,7 +47,7 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | NEC           | PC Engine/PCE-CD       | .pce .cue .ccd                                 |                 |
 | Nintendo      | SNES / Super Famicom   | .sfc .smc .bml                                 |                 |
 | Nintendo      | NES / Famicom (FCEUmm) | .fds .nes .unif                                |                 |
-| Nintendo      | N64 (Mupen64Plus)      | .n64 .v64 .z64 .bin .u1                        |                 |
+| Nintendo      | N64                    | .n64 .v64 .z64 .bin .u1                        |                 |
 | Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |                 |
 | PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |                 |
 | Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |                 |
