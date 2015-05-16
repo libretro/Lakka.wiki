@@ -46,6 +46,7 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | NEC           | PC Engine/PCE-CD       | .pce .cue .ccd                                 |                 |
 | Nintendo      | SNES / Super Famicom   | .sfc .smc .bml                                 |                 |
 | Nintendo      | NES / Famicom (FCEUmm) | .fds .nes .unif                                |                 |
+| Nintendo      | N64 (Mupen64Plus)      | .n64 .v64 .z64 .bin .u1                        |                 |
 | Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |                 |
 | PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |                 |
 | Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |                 |
