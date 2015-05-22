@@ -1,10 +1,10 @@
 ### Do you support installation though CD or DVD?
 
-Not yet.
+Not yet. For now, we provide only USB images. However, some users managed to setup Lakka on PC without USB boot support using [Plop](https://www.plop.at/en/bootmanagers.html).
 
 ### Do you support Virtualization?
 
-Not yet. You can still setup RetroArch as a software on your current OS.
+Not yet. Supporting virtualization would mean having an X server with some special video drivers, and it's not yet the case. You can still setup RetroArch as a software on your current OS.
 
 ### What hardware is the best for Lakka?
 
