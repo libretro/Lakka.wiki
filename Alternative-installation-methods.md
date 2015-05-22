@@ -2,6 +2,8 @@ For the Raspberry Pi, there are two alternative installation methods that allows
 
 ## NOOBS
 
+Works for RPi1 and RPi2.
+
 <http://www.raspberrypi.org/help/noobs-setup/>
 
  1. Format your SD card as FAT32
@@ -13,6 +15,8 @@ For the Raspberry Pi, there are two alternative installation methods that allows
 
 ## Berryboot
 
+Works for RPi1 and RPi2.
+
 <http://www.berryterminal.com/doku.php/berryboot/adding_custom_distributions>
 
  1. Flash Berryboot on your SD card.
@@ -20,3 +24,17 @@ For the Raspberry Pi, there are two alternative installation methods that allows
  3. Download the .system file from [here](http://sources.lakka.tv/nightly/RPi.arm/?C=N;O=D)
  4. Rename the file to lakka.img
  5. Use the Berryboot "Add OS" Menu
+
+## Ignition
+
+Works for SolidRun hardware, the imx6 hummingboard and cubox-i. They support Lakka officially.
+
+<http://www.solid-run.com/support/downloads/>
+
+## PlopKexec Boot Manager
+
+If you want to install Lakka on a PC that does not support USB booting, but has a CD drive.
+
+<https://www.plop.at/en/bootmanagers.html>
+
+> PlopKexec is a Linux Kernel based boot manager for autodetecting and chainloading Linux distributions from USB and CD/DVD. It works even if no Bios USB support is available. 
