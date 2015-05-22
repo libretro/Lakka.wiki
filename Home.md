@@ -10,6 +10,7 @@ and [RetroArch](http://www.libretro.com/).
 * [Why Lakka](Why-Lakka)
 * [Hardware support](Hardware-support)
 * [Downloading and installing a prebuilt image](http://www.lakka.tv/get)
+* [Alternative installation methods](Alternative-installation-methods)
 * [Glossary](Glossary)
 * [Upgrading Lakka](Upgrading-Lakka)
 * [Accessing Lakka filesystem](Accessing-Lakka-filesystem)
