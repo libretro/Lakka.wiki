@@ -2,7 +2,7 @@ Accessing Lakka filesystem is usefull to send content like ROMs or BIOSes to you
 
 ## Using SAMBA
 
-SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files, but it will let you access only some folders, not all. Your box needs to be connected to your network using an ethernet cable.
+SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files, but it will let you access only some folders, not all. Also, it can be slow. Your box needs to be connected to your network using an ethernet cable.
 
 The procedure depends on what OS you're using on your own computer, and is described on the installation guide here: <http://www.lakka.tv/get/>
 
@@ -18,10 +18,42 @@ The SAMBA service will let you access the following folders:
 
 ## Mounting Lakka filesystem on your computer
 
+This method consists of plugging your SD card or Live USB in your PC and copy the files directly. It is not convenient if you have installed Lakka on PC, since you would have to connect the hard drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time. It also works well for the Live USB.
+
+### On Linux
+
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
+
+### On Windows
+
+Windows doesn't support reading or writting ext4 partitions natively. You need to use a driver or an external program to copy the files.
+
+This page talks about 3 ways to accomplish that <http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/>.
+
+We have not tested any of these yet.
+
+### On Mac OS X
+
+Mac OS X does not either allow to mount ext4 partitions natively. So here you have two choices:
+
+* The paid [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/)
+* The free [OSXFuse](http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/)
+
+We have not tested any of these yet.
 
 ## Using SCP or SSHFS
 
+TODO
+
+## Serving your ROMs from a NAS
+
+TODO
+
+## Using an external USB drive
+
+This method is not supported on the PC version of Lakka yet but it works well on the other platforms.
+
+Your USB drive must be formatted as FAT or NTFS. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
 First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box)
 
 TODO
