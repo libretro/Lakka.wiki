@@ -43,6 +43,18 @@ We have not tested any of these yet.
 
 ## Using SCP or SSHFS
 
+First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box)
+
+### On Linux
+
+TODO
+
+### On Windows
+
+TODO
+
+### On Mac OS X
+
 TODO
 
 ## Serving your ROMs from a NAS
@@ -54,6 +66,3 @@ TODO
 This method is not supported on the PC version of Lakka yet but it works well on the other platforms.
 
 Your USB drive must be formatted as FAT or NTFS. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
-First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box)
-
-TODO
