@@ -41,19 +41,18 @@ Mac OS X does not either allow to mount ext4 partitions natively. So here you ha
 
 We have not tested any of these yet.
 
-## Using SCP or SSHFS
+## Using SCP
 
 First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box)
 
-### On Linux
+### On Linux or Mac OS X
 
-TODO
+In a terminal
+
+    scp -r roms/* root@ip-of-your-lakka:roms/
+    scp -r bios/* root@ip-of-your-lakka:system/
 
 ### On Windows
-
-TODO
-
-### On Mac OS X
 
 TODO
 
