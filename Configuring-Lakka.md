@@ -18,7 +18,7 @@ Then start retroarch using the service:
 
     systemctl start retroarch
 
-Or launch it manually (usefull to get a log):
+Or launch it manually (useful to get a log):
 
     retroarch
 
