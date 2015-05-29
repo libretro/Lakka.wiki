@@ -11,7 +11,7 @@ Works well, can run PlayStation games and SNES games at full speed most of the t
 ### Generic PC (Intel/Nvidia/Radeon)
 
 Works well too, performance depends on your hardware. Nvidia and Intel 
-graphic cards should work. If you have to choose, choose Intel HD graphics for now. **We have a big bug with ATI cards, please avoid it for now.**
+graphic cards should work. If you have to choose, choose Intel HD graphics for now.
 On PC, you will have to flash a USB drive. This drive
 can be used as a live environment, allowing you to try Lakka on your hardware 
 without installing it. The drive can also be used to install Lakka on your PC, 
