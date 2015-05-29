@@ -2,7 +2,7 @@ There are many ways to edit Lakka configuration
 
 ## Using the graphical interface
 
-You can configure Lakka using the graphical interface. Please note that some settings (such as menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Quit RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
+You can configure Lakka using the graphical interface. Please note that some settings (such as menu driver switching) needs a restart of Retroarch. To restart RetroArch, you can just use the *Restart RetroArch* entry in the menu. There is a service in Lakka that will restart RetroArch automatically.
 
 ## Using the command line interface
 

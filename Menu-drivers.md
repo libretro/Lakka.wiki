@@ -13,4 +13,4 @@ As of 08/04/2015, our latest release use an old version of RetroArch with *lakka
 
 ## Switching menu drivers
 
-Go to **Settings->Driver settings->Menu Driver**, switch to the menu driver of your choice, then **Quit RetroArch** to have this setting applied.
+Go to **Settings->Driver settings->Menu Driver**, switch to the menu driver of your choice, then **Restart RetroArch** to have this setting applied.
