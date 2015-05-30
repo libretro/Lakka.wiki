@@ -40,36 +40,40 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 
 |                 |RPi |RPi2 |a20 |imx6 |C1 |PC |
 |-----------------|----|-----|----|-----|---|---|
+|2048             |A   |A    |A   |A    |A  |A  |
+|3DO              |-   |-    |-   |-    |-  |A  |
 |Atari 2600       |A   |A    |A   |A    |A  |A  |
-|Vectrex          |A   |A    |A   |A    |A  |A  |
+|Atari 7800       |-   |-    |-   |-    |-  |A  |
+|Atari Jaguar     |?   |?    |?   |?    |?  |?  |
+|Atari Lynx       |A   |A    |A   |A    |A  |A  |
+|Cave Story       |B   |A    |A   |A    |Av |A  |
 |Dinothawr        |A   |A    |A   |A    |A  |A  |
 |Doom             |A   |A    |A   |A    |A  |A  |
-|Atari Lynx       |A   |A    |A   |A    |A  |A  |
-|Game Boy         |A   |A    |A   |A    |A  |A  |
-|Game Boy Color   |A   |A    |A   |A    |A  |A  |
-|Master System    |A   |A    |A   |A    |Av |A  |
-|Mega Drive       |A   |A    |A   |A    |A  |A  |
-|PCEngine         |A   |A    |A   |A    |A  |A  |
-|PCEngine CD      |B   |A    |A   |A    |A  |A  |
-|Cave Story       |B   |A    |A   |A    |Av |A  |
-|NES              |B   |A    |A   |A    |Av |A  |
-|SuperNES         |C   |B    |B   |A    |Av |A  |
-|Game Gear        |?   |?    |?   |?    |?  |?  |
-|Sega 32X         |?   |A    |?   |A    |A  |-  |
-|Sega CD          |?   |?    |?   |?    |?  |?  |
-|Game Boy Advance |C   |B    |B   |A    |A  |A  |
 |FB Alpha         |C   |B    |B   |A    |A  |A  |
 |FFmpeg           |D   |?    |?   |C    |C  |B  |
+|Game Boy         |A   |A    |A   |A    |A  |A  |
+|Game Boy Advance |B   |B    |B   |A    |A  |A  |
+|Game Boy Color   |A   |A    |A   |A    |A  |A  |
+|Game Gear        |?   |?    |?   |?    |?  |?  |
+|Lutro            |?   |?    |?   |?    |?  |?  |
+|Master System    |A   |A    |A   |A    |Av |A  |
+|Mega Drive       |A   |A    |A   |A    |A  |A  |
+|NES              |B   |A    |A   |A    |Av |A  |
+|Neo Geo Pocket   |-   |A    |A   |A    |A  |A  |
+|Nintendo 64      |-   |C    |-   |C    |-  |A  |
+|Nintendo DS      |-   |-    |-   |-    |-  |A  |
+|PCEngine         |A   |A    |A   |A    |A  |A  |
+|PCEngine CD      |B   |A    |A   |A    |A  |A  |
+|PC-FX            |-   |-    |-   |-    |-  |A  |
+|PlayStation      |-   |B    |A   |A    |A  |A  |
+|PSP              |-   |-    |-   |C    |C  |A  |
+|Quake            |?   |?    |?   |?    |?  |?  |
+|Sega 32X         |?   |A    |?   |A    |A  |-  |
+|Sega CD          |?   |?    |?   |?    |?  |?  |
+|SuperNES         |C   |B    |B   |A    |Av |A  |
+|Vectrex          |A   |A    |A   |A    |A  |A  |
 |Virtual Boy      |-   |?    |?   |?    |?  |A  |
 |WonderSwan Color |-   |?    |?   |?    |?  |A  |
-|Neo Geo Pocket   |-   |A    |A   |A    |A  |A  |
-|PlayStation      |-   |B    |A   |A    |A  |A  |
-|Nintendo 64      |-   |C    |-   |C    |-  |A  |
-|PSP              |-   |-    |-   |C    |C  |A  |
-|3DO              |-   |-    |-   |-    |-  |A  |
-|Atari 7800       |-   |-    |-   |-    |-  |A  |
-|PC-FX            |-   |-    |-   |-    |-  |A  |
-|Nintendo DS      |-   |-    |-   |-    |-  |A  |
 
 Some grades on the C1 noted **v** because we noticed some vsync issues on the C1 for these cores.
 
