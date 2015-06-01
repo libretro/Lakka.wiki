@@ -9,7 +9,7 @@ The menu drivers you can find in Lakka are:
   * **lakka** - Our ps3-like menu, not able to edit all settings, legacy code
   * **xmb** - A rewrite of lakka menu, trying to be feature complete, in active development
 
-As of 08/04/2015, our latest release use an old version of RetroArch with *lakka* as default and an unusable *xmb*, our nightly builds use a recent version of RetroArch with a capable *xmb* as default.
+Since June 2015, the default menu driver is **xmb**.
 
 ## Switching menu drivers
 
