@@ -4,7 +4,7 @@ When you plug a joypad into your Lakka box, RetroArch will try to match its `vid
 
 Those config files are maintained in this git repository: <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
 
-When you plug your joypad, you will see a yellow message on your TV if it is supported.
+You should then see a yellow message with the name of your joypad appear on your screen.
 
 ## For joypads not yet supported in auto configuration
 
