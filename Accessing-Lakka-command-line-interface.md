@@ -38,6 +38,9 @@ You have to ensure that these options are present in the [cmdline](The-bootloade
 
     tty retroarch=0
 
+ * `tty` will enable the console service
+ * `retroarch=0` will disable the retroarch service
+
 ### Switching to tty3
 
 Once the system is booting, you will not see RetroArch launching. It's normal, since we disabled retroarch service. You then need to switch to tty3 by hitting CTRL + ALT + F3. You will get a command prompt and be able to type commands.
