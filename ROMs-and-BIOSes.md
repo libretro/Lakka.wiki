@@ -24,7 +24,8 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | PSX           | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
 | Sega          | MegaCD                 | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
 | Sega          | SegaCD                 | bios_CD_U.bin        | (SegaCD US BIOS)                   |
-| Sega          | MageCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
+| Sega          | MegaCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
+| Sega          | Saturn                 | saturn_bios.bin      | (Saturn BIOS)                      |
 | SNK           | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
 
 **Note:** PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
@@ -43,6 +44,7 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | Atari         | Atari 2600             | .a26 .bin                                      |                 |
 | Atari         | Atari 7800 (ProSystem) | .a78 .bin                                      |                 |
 | Atari         | Lynx (Handy)           | .lnx                                           |                 |
+| Id Software   | Quake                  | .pak                                           |                 |
 | MSX           | MSX (fMSX)             | .rom .mx1 .mx2                                 |                 |
 | Magnavox      | Odyssey2               | .bin                                           |                 |
 | NEC           | PC-FX                  | .cue .ccd .toc                                 |                 |
@@ -53,4 +55,5 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |                 |
 | PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |                 |
 | Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |                 |
+| Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
 | Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
