@@ -1,5 +1,11 @@
 Accessing Lakka command line interface is useful if you want to debug the system, or if you need to edit the configuration file manually. It is for advanced users only. For begginners, using the graphical interface should be enough.
 
+There are 3 ways to access the command line interface:
+
+ * SSH
+ * Direct access with a keyboard
+ * Serial
+
 ## SSH
 
 The easiest way to configure Lakka is to connect it via SSH. SSH is a service running on your Lakka box, it lets you run commands on your box, such as editing configuration files.
@@ -38,6 +44,6 @@ Once the system is booting, you will not see RetroArch launching. It's normal, s
 
 ## Serial
 
-On the development boards, using an USB to TTL cable can give you access to the serial console.
+On the development boards, using an USB to TTL cable can give you access to the serial console. The advantage of using this interface is that you can get the logs of the bootloader and the early kernel logs. It is useful if you plan to port Lakka to a new hardware.
 
 TODO
