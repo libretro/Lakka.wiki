@@ -6,7 +6,7 @@ Next you can find a table order by SYSTEM to know what BIOS file is needed by Re
 
 Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
-| System        | Model                  | BIOS                 | Additional info                    |
+| Manufacturer  | Model                  | BIOS                 | Additional info                    |
 | ------------- |:-----------------------|:---------------------|------------------------------------|
 | 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
 | Atari         | Atari 2600 (Stella)    | 'not needed'         |                                    |
@@ -20,9 +20,9 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | Nintendo      | NES (Nestopia)         | disksys.rom          | (Famicom Disk System BIOS)         |
 | Nintendo      | N64 (Mupen64Plus)      | 'not needed'         |                                    |
 | Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
-| PSX           | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
-| PSX           | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
-| PSX           | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
+| Sony          | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
+| Sony          | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
+| Sony          | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
 | Sega          | MegaCD                 | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
 | Sega          | SegaCD                 | bios_CD_U.bin        | (SegaCD US BIOS)                   |
 | Sega          | MegaCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
