@@ -13,6 +13,7 @@ Remember, this is a Case-Sensitive system (linux), you have to rename the bios f
 | Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
 | Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
 | Atari         | Lynx (Handy)           | lynxboot.img         | (Lynx Boot Image)                  |
+| Id Software   | Doom (PrBoom)          | prboom.wad           | (PrBoom WAD) Need to be near your Doom wads                  |
 | Magnavox      | Odyssey2               | o2rom.bin            | (Odyssey 2 BIOS)                   |
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
 | NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
@@ -38,7 +39,7 @@ A full and up-to-date list of BIOSes can be found here: <https://github.com/libr
 In order to organize your ROMs, on the next table you will find, ordered by SYSTEM name the file extension used for the emulators: 
 
 | System        | Model                  | Filename Extension                             | Additional info |
-| ------------- |:-----------------------|:----------------------------------------------:|-----------------|
+| ------------- |:-----------------------|:-----------------------------------------------|-----------------|
 | 3DO           | 3DO (4DO)              | .iso .cue                                      |                 |
 | Atari         | Atari ST/STE/TT/Falcon | .st .msa .zip                                  |                 |
 | Atari         | Atari 2600             | .a26 .bin                                      |                 |
