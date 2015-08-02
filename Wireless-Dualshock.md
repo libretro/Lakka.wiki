@@ -32,30 +32,23 @@ it means you have to create the config file, and restart the service
 
 ## Pairing the controller
 
-Launch bluetoothctl
+Launch ``bluetoothctl``
 
     bluetoothctl
 
-A bluetooth prompt will appear.
-
-Press the playstation button and watch for connection and disconnection messages and copy the device address (something like 38:C0:96:56:4D:AA)
-
-Wait for the lights stop blinking.
-
-Now, type the following: 
+A bluetooth prompt will appear. Type the following: 
 
     agent on
     default-agent
+    power on
     discoverable on
     pairable on
 
-If you get an error, you may have to type
+Connect the DualShock 3 to the system using a USB cable and press the button round Playstation button. Watch for connection and disconnection messages and copy the device address (something like 38:C0:96:56:4D:AA). You will see a prompt that asks you to authorize the device:
 
-    power on
+    Authorize service ''service_uuid'' (yes/no):
 
-and try again.
-
-Hit the playstation button again and while it blinks type the following
+Authorize it by typing 'yes'. Disconnect the USB cable from the DualShock 3. Hit the Playstation button again and while it blinks type the following:
 
     connect <device_addr>
 
@@ -75,6 +68,26 @@ Now trust the device
 You're done
 
 Next time you hit the Playstation button it will connect without asking anything else. 
+
+## Common issues
+
+  * Make sure the battery on the controller is decently charged.
+
+  * If the controller had been previously paired with another device, you might need to press the [reset button](https://i.imgur.com/A7NCtlr.png) with a paper clip.
+
+  * Make sure you're using a working (and data-carrying) USB cable. You can assess that by following these steps:
+      - Plug in the cable and connect the controller
+      - Type in ``dmesg``
+      - See the following (or similar) output at the bottom of the result:
+````
+[121113.389793] input: Sony PLAYSTATION(R)3 Controller as /devices/pci0000:00/0000:00:14.0/usb3/3-2/3-2:1.0/0003:054C:0268.0048/input/input61
+[121113.390269] sony 0003:054C:0268.0048: input,hiddev0,hidraw2: USB HID v1.11 Joystick [Sony PLAYSTATION(R)3 Controller] on usb-0000:00:14.0-2/input0
+````
+  - If after following these steps you don't get the controller to connect, or the connection is unreliable (ex. only connected once). Make sure you are using a genuing controller. The market is flooded with high quality fakes. It's difficult to tell a fake apart from the original one without having them side by side. Some giveaways are:
+      - Rattling inside
+      - Relatively loud clicks when pressing the nubs
+      - Rough edges
+      - Spelling mistake on the [back label](https://i.imgur.com/ueCMGK7.jpg) (However, having a different label design isn't a telltale sign of a counterfeit pad)
 
 ## Configuring the controller
 
