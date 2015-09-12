@@ -12,7 +12,13 @@ First enable the wifi interface:
 # connmanctl enable wifi
 ```
 
-For protected access points start interactive mode. It will ask for the wifi password:
+#### Please Note
+For protected access points, you will want to start interactive mode. For the remainder of the steps, omit the `connmanctl` command prefix. This should not be necessary for non-protected networks. 
+```
+connnmanctl
+```
+
+Start the agent
 ```
 # connmanctl agent on
 ```
