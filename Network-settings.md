@@ -18,7 +18,7 @@ For protected access points, you will want to start interactive mode. For the re
 connnmanctl
 ```
 
-Start the agent
+Start the agent (required by some wifi cards)
 ```
 # connmanctl agent on
 ```
