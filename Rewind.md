@@ -2,4 +2,4 @@ RetroArch will allow you to rewind your game in real time.
 
 This video demonstrate the rewind feature:
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/HbSqtE9Ct_s" frameborder="0" allowfullscreen></iframe>
+[![Realtime rewinding](http://img.youtube.com/vi/HbSqtE9Ct_s/0.jpg)](http://www.youtube.com/watch?v=HbSqtE9Ct_s "Realtime rewinding")
