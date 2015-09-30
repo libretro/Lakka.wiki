@@ -32,3 +32,13 @@ The safest method to update your Lakka OS.
 1. Backup all your ROMs, Saves, Savestates, Screenshots, etc
 2. Reinstall Lakka from scratch
 3. Add your data back
+
+## Upgrading using lakka-upgrade
+
+If you're used to connect to your Lakka box using SSH, this method will fit your needs. It downloads the latest development tar, extract it and let you reboot.
+
+1. Connect using SSH
+2. Type lakka-upgrade, wait for the download to finish
+3. Reboot
+
+You may have to reset your retroarch.cfg. Bootloaders are not upgraded with this method.
