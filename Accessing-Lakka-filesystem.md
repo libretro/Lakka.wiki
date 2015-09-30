@@ -44,17 +44,18 @@ We have not tested any of these yet.
 ## Using SCP
 
 First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box)
+The credentials for SCP and the same as for SSH: username is **root** and password is **root**.
 
 ### On Linux or Mac OS X
 
-In a terminal
+In a terminal, copy the files over network using the scp command:
 
     scp -r roms/* root@ip-of-your-lakka:roms/
     scp -r bios/* root@ip-of-your-lakka:system/
 
 ### On Windows
 
-TODO
+Download the free software Filezilla, and connect to Lakka using the SCP protocol. Filezilla will expose the directories of Lakka, you can transfer files by dragging and dropping.
 
 ## Serving your ROMs from a NAS
 
