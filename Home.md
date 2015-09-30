@@ -29,6 +29,7 @@ and [RetroArch](http://www.libretro.com/).
   * [Rewind](Rewind)
   * [Netplay](Netplay)
   * [Recording and streaming](Recording-and-streaming)
+  * [Shaders](Shaders)
 
 ## Contributing
 
