@@ -1,3 +1,5 @@
+Warning: this page refers to features or interfaces present on the development version of Lakka.
+
 In RetroArch, shaders are hardware accelerated video filters. They can enhance the rendering of the game, or make it looks closer to the original hardware supposed to run it.
 
 ## Using a shader preset.
