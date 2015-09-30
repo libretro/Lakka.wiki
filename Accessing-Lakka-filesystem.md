@@ -43,7 +43,10 @@ We have not tested any of these yet.
 
 ## Using SCP
 
-First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box)
+This method require network, but is faster than SAMBA.
+
+First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box).
+
 The credentials for SCP and the same as for SSH: username is **root** and password is **root**.
 
 ### On Linux or Mac OS X
