@@ -19,15 +19,15 @@ and [RetroArch](http://www.libretro.com/).
 
 ## Configuring Lakka
 
-* [Configuring Lakka](Configuring-Lakka)
-  * [The bootloader](The-bootloader)
-  * [Menu drivers](Menu-drivers)
-  * [Input settings](Input-settings)
-    * [Wireless Dualshock](Wireless-Dualshock)
-  * [Audio settings](Audio-settings)
-  * [Video settings](Video-settings)
-  * [Network settings](Network-settings)
-  * [Timezone settings](Timezone-settings)
+* [About Lakka configuration](Configuring-Lakka)
+* [The bootloader](The-bootloader)
+* [Menu drivers](Menu-drivers)
+* [Input settings](Input-settings)
+  * [Wireless Dualshock](Wireless-Dualshock)
+* [Audio settings](Audio-settings)
+* [Video settings](Video-settings)
+* [Network settings](Network-settings)
+* [Timezone settings](Timezone-settings)
 
 ## Advanced usage
 
