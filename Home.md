@@ -25,6 +25,10 @@ and [RetroArch](http://www.libretro.com/).
   * [Video settings](Video-settings)
   * [Network settings](Network-settings)
   * [Timezone settings](Timezone-settings)
+* [Advanced features](Advanced-features)
+  * [Rewind](Rewind)
+  * [Netplay](Netplay)
+  * [Recording and streaming](Recording-and-streaming)
 
 ## Contributing
 
