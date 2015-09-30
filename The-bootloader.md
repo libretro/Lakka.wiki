@@ -8,10 +8,12 @@ Lakka uses the following bootloaders:
 The booloader configuration file is generally present on the first partition of Lakka. It contains some useful settings that will be passed to the kernel. The name of this file differs depending on the platform:
 
   * **On RPi1 and RPi2** - it's named cmdline.txt
+  * **On a10** - it's named uEnv.txt
   * **On a20** - it's named uEnv.cb2 for the Cubieboard2, and uEnv.ct for the Cubietruck
   * **On Bananapi** - it's nammed uEnv.txt
   * **On imx6** - it's nammed uEnv.txt
   * **On Odroid-C1** - it's nammed config.ini
+  * **On Odroid-XU3** - it's nammed config.ini
   * **On the Generic PC** - you'd better hit tab at boot
 
 The name of the argument passed from the bootloader to the Linux kernel is called the **cmdline**.
