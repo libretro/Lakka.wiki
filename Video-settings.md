@@ -22,3 +22,7 @@ The setting **Aspect Ratio Index** will let you override the aspect ratio. Some 
 ## Monitor index
 
 If you setup Lakka on your laptop, but want the display to be on your TV using a cable, you can use this setting.
+
+## Integer scale
+
+This settings set the scaling to an integer number. It aligns the pixels of the game to the pixels of your screen. It makes the game image smaller in most cases, but each pixel will be neat. This setting is needed for some shaders.
