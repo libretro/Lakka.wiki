@@ -33,8 +33,8 @@ and [RetroArch](http://www.libretro.com/).
 
  * [Multitaps](Multitaps)
  * [Rewind](Rewind)
- * [Netplay](Netplay)
- * [Recording and streaming](Recording-and-streaming)
+ * [Netplay]
+ * [Recording and streaming]
  * [Shaders](Shaders)
 
 ## Contributing
