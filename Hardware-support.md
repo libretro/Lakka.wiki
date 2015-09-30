@@ -18,6 +18,10 @@ without installing it. The drive can also be used to install Lakka on your PC,
 but does not support dual boot so you'd better use a dedicated machine like a 
 NUC.
 
+### Allwinner 10 : Cubieboard (Mali-400)
+
+More powerful than a RPi1, but still weak. Lakka works well on it. Can run some SNES games, some arcade games. Suffers from the same issues as Allwinner 20, see below.
+
 ### Allwinner 20 : Cubieboard2, Cubietruck and Banana Pi (Mali-400)
 
 RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad 
@@ -25,13 +29,17 @@ quality of MALI GLES userspace drivers provided by sunxi make it a bad
 choice for gaming. The kernel is also stuck at 3.4, version not supported by 
 systemd. Lakka is being ported to these boards anyway and games are playable.
 
-### i.MX6: WandBoard, Hummingboard and Cubox-i (Vivante)
+### i.MX6: Hummingboard and Cubox-i (Vivante)
 
 Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka runs very well on them. Runs full speed PSX games, and some PSP games are playable. No vsync bugs. However, only two USB ports.
 
 ### Amlogic: Odroid-C1 (Mali-450)
 
-A very powerfull board for its price. It can even run some PSP games. However, the monitor resolution is not detected automatically, and there are some vsync issues that cause tearing on some cores.
+A very powerful board for its price. It can even run some PSP games. However, the monitor resolution is not detected automatically, and there is a tilling issue that causes the top right corner of the screen to be not synced correctly.
+
+### Exynos: Odroid-XU3 (Mali-T628)
+
+Very powerful. Can run most PSP games. No vsync issue, no tearing. FPS is capped at 55 instead of 60, we don't know yet why.
 
 ## Which systems are supported?
 
