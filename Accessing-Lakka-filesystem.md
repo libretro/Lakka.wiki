@@ -1,4 +1,4 @@
-Accessing Lakka filesystem is useful to send content like ROMs or BIOSes to your Lakka box, or download contents like screeshots or savefiles from your box.
+Accessing Lakka filesystem is useful to send content like ROMs or BIOSes to your Lakka box, or download contents like screeshonts or savefiles from your box.
 
 ## Using SAMBA
 
