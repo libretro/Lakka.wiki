@@ -35,11 +35,11 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 
 ### Amlogic: Odroid-C1 (Mali-450)
 
-A very powerful board for its price. It can even run some PSP games. However, the monitor resolution is not detected automatically, and there is a tilling issue that causes the top right corner of the screen to be not synced correctly.
+A very powerful board for its price. It can even run some PSP games. However, the monitor resolution is not detected automatically, and there is a tilling issue that causes the top right corner of the screen to be not synced correctly. The board supports eMMC.
 
 ### Exynos: Odroid-XU3 (Mali-T628)
 
-Very powerful. Can run most PSP games. No vsync issue, no tearing. FPS is capped at 55 instead of 60, we don't know yet why.
+Very powerful. Can run most PSP games. No vsync issue, no tearing. FPS is capped at 55 instead of 60, we don't know yet why. The board supports eMMC. The fan is a noisy.
 
 ## Which systems are supported?
 
@@ -54,7 +54,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Atari 7800       |-   |-    |-   |-    |-  |A  |
 |Atari Jaguar     |?   |?    |?   |?    |?  |?  |
 |Atari Lynx       |A   |A    |A   |A    |A  |A  |
-|Cave Story       |B   |A    |A   |A    |Av |A  |
+|Cave Story       |B   |A    |A   |A    |A  |A  |
 |Dinothawr        |A   |A    |A   |A    |A  |A  |
 |Doom             |A   |A    |A   |A    |A  |A  |
 |FB Alpha         |C   |B    |B   |A    |A  |A  |
@@ -64,9 +64,9 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Game Boy Color   |A   |A    |A   |A    |A  |A  |
 |Game Gear        |?   |?    |?   |?    |?  |?  |
 |Lutro            |?   |?    |?   |?    |?  |?  |
-|Master System    |A   |A    |A   |A    |Av |A  |
+|Master System    |A   |A    |A   |A    |A  |A  |
 |Mega Drive       |A   |A    |A   |A    |A  |A  |
-|NES              |B   |A    |A   |A    |Av |A  |
+|NES              |B   |A    |A   |A    |A  |A  |
 |Neo Geo Pocket   |-   |A    |A   |A    |A  |A  |
 |Nintendo 64      |-   |C    |-   |C    |-  |A  |
 |Nintendo DS      |-   |-    |-   |-    |-  |A  |
@@ -78,12 +78,10 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Quake            |?   |?    |?   |?    |?  |?  |
 |Sega 32X         |?   |A    |?   |A    |A  |-  |
 |Sega CD          |?   |?    |?   |?    |?  |?  |
-|SuperNES         |C   |B    |B   |A    |Av |A  |
+|SuperNES         |C   |B    |B   |A    |A  |A  |
 |Vectrex          |A   |A    |A   |A    |A  |A  |
 |Virtual Boy      |-   |?    |?   |?    |?  |A  |
 |WonderSwan Color |-   |?    |?   |?    |?  |A  |
-
-Some grades on the C1 noted **v** because we noticed some vsync issues on the C1 for these cores.
 
 Please note that Nintendo 64 fails on 32 bit PC for now.
 
