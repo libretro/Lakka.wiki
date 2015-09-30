@@ -39,7 +39,7 @@ A very powerful board for its price. It can even run some PSP games. However, th
 
 ### Exynos: Odroid-XU3 (Mali-T628)
 
-Very powerful. Can run most PSP games. No vsync issue, no tearing. FPS is capped at 55 instead of 60, we don't know yet why. The board supports eMMC. The fan is a noisy.
+Very powerful. Can run most PSP games. No vsync issue, no tearing. However, the FPS is capped at 55 instead of 60, we don't know yet why. The board supports eMMC. The fan is noisy.
 
 ## Which systems are supported?
 
