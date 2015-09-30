@@ -16,6 +16,9 @@ and [RetroArch](http://www.libretro.com/).
 * [Accessing Lakka filesystem](Accessing-Lakka-filesystem)
 * [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
 * [ROMs and BIOSes](ROMs-and-BIOSes)
+
+## Configuring Lakka
+
 * [Configuring Lakka](Configuring-Lakka)
   * [The bootloader](The-bootloader)
   * [Menu drivers](Menu-drivers)
@@ -25,11 +28,14 @@ and [RetroArch](http://www.libretro.com/).
   * [Video settings](Video-settings)
   * [Network settings](Network-settings)
   * [Timezone settings](Timezone-settings)
-* [Advanced features](Advanced-features)
-  * [Rewind](Rewind)
-  * [Netplay](Netplay)
-  * [Recording and streaming](Recording-and-streaming)
-  * [Shaders](Shaders)
+
+## Advanced usage
+
+ * [Multitaps](Multitaps)
+ * [Rewind](Rewind)
+ * [Netplay](Netplay)
+ * [Recording and streaming](Recording-and-streaming)
+ * [Shaders](Shaders)
 
 ## Contributing
 
