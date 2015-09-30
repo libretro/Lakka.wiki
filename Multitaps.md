@@ -14,6 +14,6 @@ Then, go to Settings, and select Input Settings.
 
 Set the player 1 mode to Multitap (can be named differently depending on the current core)
 
-![](images/multitap2.png)
+![](images/multitap3.png)
 
 Go back to the game, you should now be able to play with more than 2 friends.
