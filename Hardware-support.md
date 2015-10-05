@@ -46,42 +46,42 @@ Very powerful. Can run most PSP games. No vsync issue, no tearing. However, the 
 This table shows which systems can be emulated on each of our supported hardware.  
 Please note that the hardware of a PC can vary a lot, and performance accordingly.
 
-|                 |RPi |RPi2 |a20 |imx6 |C1 |PC |
-|-----------------|----|-----|----|-----|---|---|
-|2048             |A   |A    |A   |A    |A  |A  |
-|3DO              |-   |-    |-   |-    |-  |A  |
-|Atari 2600       |A   |A    |A   |A    |A  |A  |
-|Atari 7800       |-   |-    |-   |-    |-  |A  |
-|Atari Jaguar     |?   |?    |?   |?    |?  |?  |
-|Atari Lynx       |A   |A    |A   |A    |A  |A  |
-|Cave Story       |B   |A    |A   |A    |A  |A  |
-|Dinothawr        |A   |A    |A   |A    |A  |A  |
-|Doom             |A   |A    |A   |A    |A  |A  |
-|FB Alpha         |C   |B    |B   |A    |A  |A  |
-|FFmpeg           |D   |?    |?   |C    |C  |B  |
-|Game Boy         |A   |A    |A   |A    |A  |A  |
-|Game Boy Advance |B   |B    |B   |A    |A  |A  |
-|Game Boy Color   |A   |A    |A   |A    |A  |A  |
-|Game Gear        |?   |?    |?   |?    |?  |?  |
-|Lutro            |?   |?    |?   |?    |?  |?  |
-|Master System    |A   |A    |A   |A    |A  |A  |
-|Mega Drive       |A   |A    |A   |A    |A  |A  |
-|NES              |B   |A    |A   |A    |A  |A  |
-|Neo Geo Pocket   |-   |A    |A   |A    |A  |A  |
-|Nintendo 64      |-   |C    |-   |C    |-  |A  |
-|Nintendo DS      |-   |-    |-   |-    |-  |A  |
-|PCEngine         |A   |A    |A   |A    |A  |A  |
-|PCEngine CD      |B   |A    |A   |A    |A  |A  |
-|PC-FX            |-   |-    |-   |-    |-  |A  |
-|PlayStation      |-   |B    |A   |A    |A  |A  |
-|PSP              |-   |-    |-   |C    |C  |A  |
-|Quake            |?   |?    |?   |?    |?  |?  |
-|Sega 32X         |?   |A    |?   |A    |A  |-  |
-|Sega CD          |?   |?    |?   |?    |?  |?  |
-|SuperNES         |C   |B    |B   |A    |A  |A  |
-|Vectrex          |A   |A    |A   |A    |A  |A  |
-|Virtual Boy      |-   |?    |?   |?    |?  |A  |
-|WonderSwan Color |-   |?    |?   |?    |?  |A  |
+|                 |RPi |RPi2 |a10 |a20 |imx6 |C1 |PC |
+|-----------------|----|-----|----|----|-----|---|---|
+|2048             |A   |A    |A   |A   |A    |A  |A  |
+|3DO              |-   |-    |-   |-   |-    |-  |A  |
+|Atari 2600       |A   |A    |A   |A   |A    |A  |A  |
+|Atari 7800       |-   |-    |-   |-   |-    |-  |A  |
+|Atari Jaguar     |?   |?    |?   |?   |?    |?  |?  |
+|Atari Lynx       |A   |A    |A   |A   |A    |A  |A  |
+|Cave Story       |B   |A    |?   |A   |A    |A  |A  |
+|Dinothawr        |A   |A    |A   |A   |A    |A  |A  |
+|Doom             |A   |A    |A   |A   |A    |A  |A  |
+|FB Alpha         |C   |B    |?   |B   |A    |A  |A  |
+|FFmpeg           |D   |?    |?   |?   |C    |C  |B  |
+|Game Boy         |A   |A    |A   |A   |A    |A  |A  |
+|Game Boy Advance |B   |B    |?   |B   |A    |A  |A  |
+|Game Boy Color   |A   |A    |A   |A   |A    |A  |A  |
+|Game Gear        |?   |?    |?   |?   |?    |?  |?  |
+|Lutro            |?   |?    |?   |?   |?    |?  |?  |
+|Master System    |A   |A    |A   |A   |A    |A  |A  |
+|Mega Drive       |A   |A    |A   |A   |A    |A  |A  |
+|NES              |B   |A    |A   |A   |A    |A  |A  |
+|Neo Geo Pocket   |-   |A    |?   |A   |A    |A  |A  |
+|Nintendo 64      |-   |C    |?   |-   |C    |-  |A  |
+|Nintendo DS      |-   |-    |-   |-   |-    |-  |A  |
+|PCEngine         |A   |A    |?   |A   |A    |A  |A  |
+|PCEngine CD      |B   |A    |?   |A   |A    |A  |A  |
+|PC-FX            |-   |-    |-   |-   |-    |-  |A  |
+|PlayStation      |-   |B    |?   |A   |A    |A  |A  |
+|PSP              |-   |-    |-   |-   |C    |C  |A  |
+|Quake            |?   |?    |?   |?   |?    |?  |?  |
+|Sega 32X         |?   |A    |?   |?   |A    |A  |-  |
+|Sega CD          |?   |?    |?   |?   |?    |?  |?  |
+|SuperNES         |C   |B    |B   |B   |A    |A  |A  |
+|Vectrex          |A   |A    |A   |A   |A    |A  |A  |
+|Virtual Boy      |-   |?    |?   |?   |?    |?  |A  |
+|WonderSwan Color |-   |?    |?   |?   |?    |?  |A  |
 
 Please note that Nintendo 64 fails on 32 bit PC for now.
 
