@@ -29,8 +29,8 @@ You can now launch *make*, set the PROJECT and ARCH variables to fit your needs:
 
 Building Lakka the first time takes a lot of time, you can go grab a coffee or
 two :)  
-If the build fails, try to figure out wich package is missing, install it, and
-*make* again.
+If the build fails, make sure you have at least 10 GB of free space and 
+try to figure out which package is missing, install it, and *make* again.
 
 You will find the result in Lakka/target:
 
