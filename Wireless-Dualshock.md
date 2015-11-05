@@ -1,3 +1,5 @@
+All the following commands have to be executed on your Lakka Box using the [Command Line Interface](Accessing-Lakka-command-line-interface)
+
 ## Enabling bluetooth
 
 Enable and start bluetooth service
