@@ -21,9 +21,9 @@ You will get this kind of output
 
 ## On Windows
 
-If you're on Windows, you can install this http://www.netscantools.com/nstpro_arp_scan.html
-
-TODO
+If you're on Windows, you can install this tool: [LAN Scanner](http://mougino.free.fr/freeware/#LANS). 
+Select "SSH" (port 22) as the service to be searched for, and hit Scan. 
+One of the active IP addresses listed should be your Lakka box.
 
 ## On Mac OS X
 
