@@ -2,41 +2,39 @@ Some libretro cores require a BIOS to work. You need to find those BIOSes by you
 
 # BIOS table
 
-Next you can find a table order by SYSTEM to know what BIOS file is needed by RetroArch to run the ROMs that you want to emulate.
+This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
 
-Remember, this is a Case-Sensitive system (linux), you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
+Remember, since Linux is a Case-Sensitive system, you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
 
 | Manufacturer  | Model                  | BIOS                 | Additional info                    |
 | ------------- |:-----------------------|:---------------------|------------------------------------|
 | 3DO           | 3DO (4DO)              | panafz10.bin         |                                    |
-| Atari         | Atari 2600 (Stella)    | 'not needed'         |                                    |
-| Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | Atari 7800 Database                |
-| Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    | Atari 7800 BIOS                    |
-| Atari         | Lynx (Handy)           | lynxboot.img         | (Lynx Boot Image)                  |
-| Id Software   | Doom (PrBoom)          | prboom.wad           | (PrBoom WAD) Need to be near your Doom wads                  |
-| Magnavox      | Odyssey2               | o2rom.bin            | (Odyssey 2 BIOS)                   |
+| Atari         | Atari 7800 (ProSystem) | ProSystem.dat        | A database                         |
+| Atari         | Atari 7800 (ProSystem) | 7800 BIOS (U).rom    |                                    |
+| Atari         | Lynx (Handy)           | lynxboot.img         |                                    |
+| Id Software   | Doom (PrBoom)          | prboom.wad           | Store it next to your Doom WADs    |
+| Magnavox      | Odyssey2               | o2rom.bin            |                                    |
 | NEC           | PC-FX                  | pcfx.bios            |                                    |
-| NEC           | PC Engine/PCE-CD       | syscard3.pce         | (PCE-CD BIOS)                      |
-| Nintendo      | NES (Nestopia)         | disksys.rom          | (Famicom Disk System BIOS)         |
-| Nintendo      | N64 (Mupen64Plus)      | 'not needed'         |                                    |
-| Nintendo      | Game Boy Advance       | gba_bios.bin         | (GBA BIOS)                         |
-| Sony          | PS (Beetle PSX)        | scph5500.bin         | (PS1 JP BIOS)                      |
-| Sony          | PS (Beetle PSX)        | scph5501.bin         | (PS1 US BIOS)                      |
-| Sony          | PS (Beetle PSX)        | scph5502.bin         | (PS1 EU BIOS)                      |
-| Sega          | MegaCD                 | bios_CD_E.bin        | (MegaCD EU BIOS)                   |
-| Sega          | SegaCD                 | bios_CD_U.bin        | (SegaCD US BIOS)                   |
-| Sega          | MegaCD                 | bios_CD_J.bin        | (MegaCD JP BIOS)                   |
-| Sega          | Saturn                 | saturn_bios.bin      | (Saturn BIOS)                      |
-| SNK           | NeoGeo                 | neogeo.zip           | (NeoGeo BIOS) MUST BE PLACED IN ROMS FOLDER|
+| NEC           | PC Engine/PCE-CD       | syscard3.pce         | PCE-CD BIOS                        |
+| Nintendo      | NES (Nestopia)         | disksys.rom          | Famicom Disk System BIOS           |
+| Nintendo      | Game Boy Advance       | gba_bios.bin         |                                    |
+| Sony          | PS (Beetle PSX)        | scph5500.bin         | Japanese BIOS                      |
+| Sony          | PS (Beetle PSX)        | scph5501.bin         | US BIOS                            |
+| Sony          | PS (Beetle PSX)        | scph5502.bin         | European BIOS                      |
+| Sega          | MegaCD                 | bios_CD_J.bin        | Japanese BIOS                      |
+| Sega          | SegaCD                 | bios_CD_U.bin        | US BIOS                            |
+| Sega          | MegaCD                 | bios_CD_E.bin        | European BIOS                      |
+| Sega          | Saturn                 | saturn_bios.bin      |                                    |
+| SNK           | NeoGeo                 | neogeo.zip           | Place it next to your NeoGeo ROMs  |
 
 **Note:** PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
 This file can be found there <https://github.com/lakkatv/libretro-ppsspp/tree/master/assets>
 
-A full and up-to-date list of BIOSes can be found here: <https://github.com/libretro/libretro-super/tree/master/dist/info>. These files contains the name of BIOSes needed for each libretro core. It also contains the checksum, if you want to check that your BIOS is the right one. This is particulary needed for PSX BIOSes, since there are a lot of versions that will not work.
+An exhaustive and up-to-date list of BIOSes can be found here: <https://github.com/libretro/libretro-super/tree/master/dist/info>. These files contains the name of BIOSes needed for each libretro core. It also contains the checksum, if you want to check that your BIOS is the right one. This is particulary needed for PSX BIOSes, since there are a lot of versions that will not work.
 
 # ROM extentions table
 
-In order to organize your ROMs, on the next table you will find, ordered by SYSTEM name the file extension used for the emulators: 
+In order to organize your ROMs, on the next table you will find, ordered by SYSTEM name the file extension used for each emulator: 
 
 | System        | Model                  | Filename Extension                             | Additional info |
 | ------------- |:-----------------------|:-----------------------------------------------|-----------------|
@@ -58,3 +56,9 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |                 |
 | Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
 | Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
+
+# ROM scanning
+
+The latest development versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. This database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
+
+We recommand you to use ROMs from the No-Intro sets to make sure that all your ROMs match an entry in our database. Also, all the dumps listed by No-Intro are good tested dumps.
