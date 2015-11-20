@@ -64,3 +64,9 @@ The arcade ROMs are a special case, they always need to stay zipped.
 The latest development versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. This database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
 
 We recommand you to use ROMs from the No-Intro sets to make sure that all your ROMs match an entry in our database. Also, all the dumps listed by No-Intro are good tested dumps.
+
+The following systems doesn't support scanning yet:
+ 
+ * PCE-CD
+ * Sega CD
+ * Arcade
