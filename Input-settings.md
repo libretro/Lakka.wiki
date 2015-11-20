@@ -4,15 +4,17 @@ When you plug a joypad into your Lakka box, RetroArch will try to match its `vid
 
 Those config files are maintained in this git repository: <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
 
-You should then see a yellow message with the name of your joypad appear on your screen.
+You should then see a yellow message with the name of your joypad appearing on the bottom part of the screen.
 
 ## For joypads not yet supported in auto configuration
 
 If your joypad is not recognized by Lakka, you have two choice:
 
-One is to [switch to the rgui menu](Menu-drivers#switching-menu-drivers) to configure your joypad into the input section. It's OK to get started.
+One is to go to the *Input Settings* using a keyboard and bind all the keys of your joypad. It's OK to get started.
 
-The other choice is to [generate a configuration file for your joypad](Contributing-your-joypad-config), and contribute it to the repository. This last choice is the best in long term, because your joypad will then be supported for all platforms and available to all other Lakka users.
+The other choice is to [generate an autoconfig file for your joypad](Contributing-your-joypad-config), and contribute it to our repository. This last choice is the best in long term, because your joypad will then be supported for all platforms and available to all other Lakka users.
+
+The latest development versions of Lakka lets you generate autoconfig files directly from the Input Settings.
 
 ## Wireless joypads
 
@@ -24,7 +26,7 @@ The **DualShock3**. You will need a bluetooth dongle, or a computer with integra
 
 ## Mapping
 
-When configuring a joypad, keep in mind that RetroArch joypad abstraction is inspired by the SNES pad for the placement of buttons ABXY:
+When configuring a joypad, keep in mind that RetroArch joypad abstraction is inspired by the SNES pad for the placement of the buttons ABXY:
 
 ![RetroPad](http://wiki.libretro.com/images/6/68/Retropad_360pad.png)
 
