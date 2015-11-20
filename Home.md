@@ -67,4 +67,4 @@ Sometimes, we are on hollyday :)
 
 ## Credits
 
-Lakka is just a small distribution built by a bunch of friend. All the real work is done by the RetroArch and the OpenELEC teams. Without their efforts Lakka would not be possible.
+Lakka is just a small distribution built by a bunch of friend. All the real work is done by the Libretro and the OpenELEC teams. Without their efforts Lakka would not be possible. Lakka became the official Linux distribution of RetroArch and libretro, and we work together to improve adapt RetroArch to this use case.
