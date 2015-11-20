@@ -27,6 +27,5 @@ One of the active IP addresses listed should be your Lakka box.
 
 ## On Mac OS X
 
-ifconfig | grep broadcast
-
-arp -a
+    ifconfig | grep broadcast
+    arp -a
