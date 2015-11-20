@@ -36,26 +36,28 @@ An exhaustive and up-to-date list of BIOSes can be found here: <https://github.c
 
 In order to organize your ROMs, on the next table you will find, ordered by SYSTEM name the file extension used for each emulator: 
 
-| System        | Model                  | Filename Extension                             | Additional info |
-| ------------- |:-----------------------|:-----------------------------------------------|-----------------|
-| 3DO           | 3DO (4DO)              | .iso .cue                                      |                 |
-| Atari         | Atari ST/STE/TT/Falcon | .st .msa .zip                                  |                 |
-| Atari         | Atari 2600             | .a26 .bin                                      |                 |
-| Atari         | Atari 7800 (ProSystem) | .a78 .bin                                      |                 |
-| Atari         | Lynx (Handy)           | .lnx                                           |                 |
-| Id Software   | Quake                  | .pak                                           |                 |
-| MSX           | MSX (fMSX)             | .rom .mx1 .mx2                                 |                 |
-| Magnavox      | Odyssey2               | .bin                                           |                 |
-| NEC           | PC-FX                  | .cue .ccd .toc                                 |                 |
-| NEC           | PC Engine/PCE-CD       | .pce .cue .ccd                                 |                 |
-| Nintendo      | SNES / Super Famicom   | .sfc .smc .bml                                 |                 |
-| Nintendo      | NES / Famicom (FCEUmm) | .fds .nes .unif                                |                 |
-| Nintendo      | N64                    | .n64 .v64 .z64 .bin .u1                        |                 |
-| Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |                 |
-| PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |                 |
-| Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |                 |
-| Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
-| Sega          | Sega Saturn            | .bin .cue .iso                                 |                 |
+| System        | Model                  | Filename Extension                             |
+| ------------- |:-----------------------|:-----------------------------------------------|
+| 3DO           | 3DO (4DO)              | .iso .cue                                      |
+| Atari         | Atari ST/STE/TT/Falcon | .st .msa .zip                                  |
+| Atari         | Atari 2600             | .a26 .bin                                      |
+| Atari         | Atari 7800 (ProSystem) | .a78 .bin                                      |
+| Atari         | Lynx (Handy)           | .lnx                                           |
+| Id Software   | Quake                  | .pak                                           |
+| MSX           | MSX (fMSX)             | .rom .mx1 .mx2                                 |
+| Magnavox      | Odyssey2               | .bin                                           |
+| NEC           | PC-FX                  | .cue .ccd .toc                                 |
+| NEC           | PC Engine/PCE-CD       | .pce .cue .ccd                                 |
+| Nintendo      | SNES / Super Famicom   | .sfc .smc .bml                                 |
+| Nintendo      | NES / Famicom (FCEUmm) | .fds .nes .unif                                |
+| Nintendo      | N64                    | .n64 .v64 .z64 .bin .u1                        |
+| Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |
+| PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |
+| Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |
+| Sega          | Sega Saturn            | .bin .cue .iso                                 |
+| Sega          | Sega Saturn            | .bin .cue .iso                                 |
+
+The arcade ROMs are a special case, they always need to stay zipped.
 
 # ROM scanning
 
