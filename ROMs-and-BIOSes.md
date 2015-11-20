@@ -4,7 +4,7 @@ Some libretro cores require a BIOS to work. You need to find those BIOSes by you
 
 This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
 
-Remember, since Linux is a Case-Sensitive system, you have to rename the bios files according to this table, so Lakka will be able to find the BIOS.
+Remember, since Linux is a case sensitive system, you have to rename the BIOS files according to this table, so Lakka will be able to find the BIOS.
 
 | Manufacturer  | Model                  | BIOS                 | Additional info                    |
 | ------------- |:-----------------------|:---------------------|------------------------------------|
