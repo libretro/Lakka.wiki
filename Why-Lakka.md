@@ -5,8 +5,8 @@ These projects support only the RPi, while Lakka wants to support many other boa
 RetroPie uses [EmulationStation](https://github.com/Aloshi/EmulationStation) as frontend to many emulators, while Lakka decided to support RetroArch only and bring a nice menu _inside_ RetroArch. This choice has downsides because many libretro cores are slow on the RPi 1, but it brings the following features:
 
  * No manual joypad configuration, we use RetroArch autoconfig feature and it works for all consoles
- * You can pause your game to use savestates, take screenshots, switch psx CD and then go back to the game
- * Less code
+ * Better integration with the frontend : you can pause your game to use savestates, take screenshots, or switch PlayStation CDs and then go back to your game
+ * Less code, and no effort duplication
 
 Other projects are based on general purpose distributions like Debian or Arch. Lakka is based on OpenELEC, with this, we get:
 
