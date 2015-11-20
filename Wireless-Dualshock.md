@@ -93,7 +93,7 @@ Next time you hit the Playstation button it will connect without asking anything
 
 ## Configuring the controller
 
-If the autoconfiguration does not work, you can manually configure your PS3 controller. You need to use the *rgui* menu driver to do this configuration for now. You can then switch back to *lakka*.
+If the autoconfiguration does not work, you can manually configure your PS3 controller. You need to use the *rgui* menu driver to do this configuration for now. You can then switch back to *lakka*. The recent development builds lets you do that from the default XMB menu.
 
 ## Make changes survive a reboot
 
