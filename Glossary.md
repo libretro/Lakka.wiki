@@ -5,8 +5,9 @@ Here is a list of frequently used terms are their definitions.
  * **The system / The OS:** Lakka, the Operating System
  * **Your Lakka box:** Your hardware, running Lakka
  * **CLI:** Command Line Interface, a terminal to type commands
+ * **The filesystem:** The folders and files in your Lakka storage
  * **Development boards:** Single board computers like the Raspberry Pi
- * **The bootloader:** the software responsible of booting the kernel
- * **The kernel:** the central component of the operating system
- * **The init system:** the software and scripts responsible of initializing the system, and launching RetroArch
- * **The cmdline:** a list of options passed by the bootloader to the kernel and the init system
+ * **The bootloader:** The software responsible of booting the kernel
+ * **The kernel:** The central component of the operating system, in our case Linux. It handles hardware.
+ * **The init system:** The software and scripts responsible of initializing the system, and launching RetroArch
+ * **The cmdline:** A list of options passed by the bootloader to the kernel and the init system
