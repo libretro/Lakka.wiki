@@ -11,8 +11,7 @@ First enable the wifi interface:
 
     # connmanctl enable wifi
 
-##### Please Note
-For protected access points, you will want to start interactive mode. For the remainder of the steps, omit the `connmanctl` command prefix. This should not be necessary for non-protected networks. 
+**Note:** For protected access points, you'll need to start interactive mode. For the remainder of the steps, omit the `connmanctl` command prefix. This should not be necessary for non-protected networks.
 
     connnmanctl
 
