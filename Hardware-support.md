@@ -63,6 +63,8 @@ RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad q
 
 **Cons:** Old kernel, difficult to maintain. Wifi and bluetooth will not work. The Mali blobs are leaked. Only 2 USB ports.
 
+**Conclusion:** Don't buy chinese crap, prefer a RPi2.
+
 ### Hummingboard and Cubox-i
 
 **CPU:** i.MX6 i2ex to i4
@@ -70,7 +72,7 @@ RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad q
 
 Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka runs very well on them. Runs full speed PSX games, and some PSP games are playable. No vsync bugs. However, only two USB ports.
 
-**Pros:** Goods quality. Powerfull. Silent. Pretty good support of TVs. Powered by microUSB. Uses the normal HDMI port. The SolidRun team have been friendly enough to send us free samples. Officially supported by OpenELEC. Silent. The microSOM allow you to build your own carrier.
+**Pros:** Good quality. Powerfull. Silent. Pretty good support of TVs. Powered by microUSB. Uses the normal HDMI port. The SolidRun team have been friendly enough to send us free samples. Officially supported by OpenELEC. Silent. The microSOM makes it modular.
 
 **Cons:** Expensive. Hot CPU. mupen64plus bugs on it. The menu is not always 60fps, sometimes 55fps. Only 2 USB ports.
 
@@ -82,6 +84,8 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 **Pros:** Powerfull CPU able to run some PSP games. Cheap like $35. The C1+ Model uses the big HDMI port, and can be powered by microUSB. Supports eMMC and microSD. The Hardkernel team is friendly, they sent us 2 free samples, and they love emulation. 4 USB ports.
 
 **Cons:** Doesn't try to detect the reolution of TVs. Vsync or tilling bug that causes flickering on the right top of the screen.
+
+**Conclusion:** If there were not those display issues, it would be way better than the RPi2.
 
 ### Odroid-XU3
 
