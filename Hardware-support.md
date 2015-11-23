@@ -1,34 +1,42 @@
 ## Computers
 
+This page is a compilation of remarks that will help you to choose the best hardware for your use case.
+
 ### Raspberry Pi (VideoCore)
 
-The first version of the RPi. It works well, but have poor performance. It means less cores can run at full speed. Non playable cores are removed from the build. Lakka on Raspberry is very straightforward to setup, you just have to flash a SD card and boot.
+**Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. Easy to setup a dual boot.
 
-**Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB.
-
-**Cons:** Weak, can't even run snes9x_next at full spead. Obsolete since the RPi2 is out.
+**Cons:** Weak, can't even run snes9x_next at full spead. Obsolete since the RPi2 is out. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth.
 
 ### Raspberry Pi 2 (VideoCore)
 
 The new version of the RPi. It works well and can run PlayStation games with pcsx_rearmed and SNES games with snes9x_next at full speed most of the time. Some CPS3 arcade games are slow. A good choice for beginners who want a cheap hardware and a lot of documentation.
 
-**Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB.
+**Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to setup a dual boot. Officially supported by OpenELEC.
 
-**Cons:** Still weak, can't run mupen64plus at full speed.
+**Cons:** Still weak, can't run mupen64plus at full speed. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth. The RPi Foundation is not friendly, they don't reply to our mails about including Lakka on NOOBS.
 
 ### Generic PC (Intel/Nvidia/Radeon)
 
-Works well too, performance depends on your hardware. Nvidia and Intel 
-graphic cards should work. If you have to choose, choose Intel HD graphics for now.
+PCs can work very well. In fact, performance depends on your hardware.
+
+Nvidia and Intel graphic cards should work. If you have to choose, choose Intel HD graphics for now.
+
 On PC, you will have to flash a USB drive. This drive
 can be used as a live environment, allowing you to try Lakka on your hardware 
 without installing it. The drive can also be used to install Lakka on your PC, 
 but does not support dual boot so you'd better use a dedicated machine like a 
 NUC.
 
+**Pros:** Can virtualy run any core. The live USB mode is convenient. The shaders can work well. Modular. Officially supported by OpenELEC.
+
+**Cons:** Can be noisy. IO can be slow if not using an SSD. Very expensive. You will see a lot of messages on boot, like the BIOS and the syslinux bootloader. Not easy to setup a dual boot. Not easy to unplug the hard drive to mount it on your laptop.
+
 ### Allwinner 10 : Cubieboard (Mali-400)
 
-More powerful than a RPi1, but still weak. Lakka works well on it. Can run some SNES games, some arcade games. Suffers from the same issues as Allwinner 20, see below.
+More powerful than a RPi1, but still weak. Lakka works well on it. Can run some SNES games with snes9x_next, some arcade games. Suffers from the same issues as Allwinner 20, see below.
+
+**Cons:** Obsolete, use the Cubietruck or the Banana Pi instead.
 
 ### Allwinner 20 : Cubieboard2, Cubietruck and Banana Pi (Mali-400)
 
@@ -37,17 +45,35 @@ quality of MALI GLES userspace drivers provided by sunxi make it a bad
 choice for gaming. The kernel is also stuck at 3.4, version not supported by 
 systemd. Lakka is being ported to these boards anyway and games are playable.
 
+**Pros:** Some of these devices have Wifi, Bluetooth, SATA, and NAND. Powered by microUSB. Uses the normal HDMI port.
+
+**Cons:** Old kernel, difficult to maintain. Wifi and bluetooth will not work. The Mali blobs are leaked. Only 2 USB ports.
+
 ### i.MX6: Hummingboard and Cubox-i (Vivante)
 
 Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka runs very well on them. Runs full speed PSX games, and some PSP games are playable. No vsync bugs. However, only two USB ports.
 
-### Amlogic: Odroid-C1 (Mali-450)
+**Pros:** Goods quality. Powerfull. Silent. Pretty good support of TVs. Powered by microUSB. Uses the normal HDMI port. The SolidRun team have been friendly enough to send us free samples. Officially supported by OpenELEC.
 
-A very powerful board for its price. It can even run some PSP games. However, the monitor resolution is not detected automatically, and there is a tilling issue that causes the top right corner of the screen to be not synced correctly. The board supports eMMC.
+**Cons:** Expensive. Hot CPU. mupen64plus bugs on it. The menu is not always 60fps, sometimes 55fps. Only 2 USB ports.
+
+### Amlogic: Odroid-C1 and Odroid-C1+ (Mali-450)
+
+**Pros:** Powerfull CPU able to run some PSP games. Cheap like $35. The C1+ Model uses the big HDMI port, and can be powered by microUSB. Supports eMMC and microSD. The Hardkernel team is friendly, they sent us 2 free samples, and they love emulation. 4 USB ports.
+
+**Cons:** Doesn't try to detect the reolution of TVs. Vsync or tilling bug that causes flickering on the right top of the screen.
 
 ### Exynos: Odroid-XU3 (Mali-T628)
 
-Very powerful. Can run most PSP games. No vsync issue, no tearing. However, the FPS is capped at 55 instead of 60, we don't know yet why. The board supports eMMC. The fan is noisy.
+**Pros:** Very powerful CPU able to run most PSP games. No vsync issue, no tearing. The board supports eMMC. 4 USB ports.
+
+**Cons:** The FPS is capped at 55 instead of 60, we don't know yet why. The fan is noisy. Uses his own barel power supply. Uses miro HDMI.
+
+### Amlogic: WeTek_Play
+
+**Pros:** Box provided. Powerful CPU. Good quality for the GPU BLOBs able to run mupen64plus at full speed. The WeTek team have been nice with us, they sent us a free sample. Officially supported by OpenELEC.
+
+**Cons:** No access to the booloader. Resolution fixed to 720p. No way to disable their white bootsplash that stays behind the game viewport.
 
 ## Which systems are supported?
 
