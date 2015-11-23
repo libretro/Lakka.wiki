@@ -2,21 +2,32 @@
 
 This page is a compilation of remarks that will help you to choose the best hardware for your use case.
 
-### Raspberry Pi (VideoCore)
+### Raspberry Pi
+
+**CPU:** BCM2835  
+**GPU:** VideoCore VI
 
 **Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. Easy to setup a dual boot.
 
 **Cons:** Weak, can't even run snes9x_next at full spead. Obsolete since the RPi2 is out. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth.
 
-### Raspberry Pi 2 (VideoCore)
+**Conclusion:** Buy a RPi 2
 
-The new version of the RPi. It works well and can run PlayStation games with pcsx_rearmed and SNES games with snes9x_next at full speed most of the time. Some CPS3 arcade games are slow. A good choice for beginners who want a cheap hardware and a lot of documentation.
+### Raspberry Pi 2
 
-**Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to setup a dual boot. Officially supported by OpenELEC.
+**CPU:** BCM2836  
+**GPU:** VideoCore VI
 
-**Cons:** Still weak, can't run mupen64plus at full speed. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth. The RPi Foundation is not friendly, they don't reply to our mails about including Lakka on NOOBS.
+**Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to setup a dual boot. Officially supported by OpenELEC.
 
-### Generic PC (Intel/Nvidia/Radeon)
+**Cons:** Still weak, can't run mupen64plus at full speed. Some CPS3 arcade games are slow. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth. The RPi Foundation is not friendly, they don't reply to our mails about including Lakka on NOOBS.
+
+**Conclusion:** A good choice for beginners who want a cheap hardware and a lot of documentation.
+
+### Generic PC
+
+**CPU:** Various Intel  
+**GPU:** Intel/Nvidia/Radeon
 
 PCs can work very well. In fact, performance depends on your hardware.
 
@@ -32,11 +43,18 @@ NUC.
 
 **Cons:** Can be noisy. IO can be slow if not using an SSD. Very expensive. You will see a lot of messages on boot, like the BIOS and the syslinux bootloader. Not easy to setup a dual boot. Not easy to unplug the hard drive to mount it on your laptop.
 
-### Allwinner 10 : Cubieboard (Mali-400)
+**Conclusion:** If you want to build the ultimate emulation console and don't care about money, choose PC.
 
-More powerful than a RPi1, but still weak. Lakka works well on it. Can run some SNES games with snes9x_next, some arcade games. Suffers from the same issues as Allwinner 20, see below.
+### Cubieboard
 
-**Cons:** Obsolete, use the Cubietruck or the Banana Pi instead.
+**CPU:** A10  
+**GPU:** Mali-400
+
+**Pros:** Can run some SNES games with snes9x_next, some arcade games. Cheap.
+
+**Cons:** Obsolete, use the Cubietruck or the Banana Pi instead. Powered by a barel. 
+
+**Conclusion:** More powerful than a RPi1, but still weak.
 
 ### Allwinner 20 : Cubieboard2, Cubietruck and Banana Pi (Mali-400)
 
