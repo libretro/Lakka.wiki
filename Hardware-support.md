@@ -67,7 +67,7 @@ RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad q
 
 ### Hummingboard and Cubox-i
 
-**CPU:** i.MX6 i2ex to i4
+**CPU:** i.MX6 i2ex to i4  
 **GPU:** Vivante GC2000
 
 Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka runs very well on them. Runs full speed PSX games, and some PSP games are playable. No vsync bugs. However, only two USB ports.
