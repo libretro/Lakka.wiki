@@ -5,6 +5,7 @@
 The first version of the RPi. It works well, but have poor performance. It means less cores can run at full speed. Non playable cores are removed from the build. Lakka on Raspberry is very straightforward to setup, you just have to flash a SD card and boot.
 
 **Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB.
+
 **Cons:** Weak, can't even run snes9x_next at full spead. Obsolete since the RPi2 is out.
 
 ### Raspberry Pi 2 (VideoCore)
@@ -12,7 +13,8 @@ The first version of the RPi. It works well, but have poor performance. It means
 The new version of the RPi. It works well and can run PlayStation games with pcsx_rearmed and SNES games with snes9x_next at full speed most of the time. Some CPS3 arcade games are slow. A good choice for beginners who want a cheap hardware and a lot of documentation.
 
 **Pros:** Silent with no fan, cheap like $35, very good compatibility with TVs, open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB.
-**Cons:** Weak, can't run mupen64plus at full speed.
+
+**Cons:** Still weak, can't run mupen64plus at full speed.
 
 ### Generic PC (Intel/Nvidia/Radeon)
 
