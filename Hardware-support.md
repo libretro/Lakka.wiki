@@ -94,9 +94,9 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 
 **Pros:** $74 for an octa core is cheap. Very powerful CPU able to run most PSP games. No vsync issue, no tearing. The board supports eMMC. 4 USB ports. Friendly team, they provided two C1, one XU3 and one XU4 for free.
 
-**Cons:** The FPS is capped at 55 instead of 60, we don't know yet why. The fan is noisy. Uses his own barel power supply. Uses miro HDMI. Only 2 USB ports.
+**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses miro HDMI. Only 2 USB ports on the XU4.
 
-**Conclusion:** When the 55fps issue will be fixed, it will be a good alternative to PC.
+**Conclusion:** A good alternative to PC.
 
 ### WeTek_Play
 
