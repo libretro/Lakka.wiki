@@ -96,7 +96,7 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 
 **Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses miro HDMI. Only 2 USB ports on the XU4.
 
-**Conclusion:** A good alternative to PC.
+**Conclusion:** A good and cheap alternative to PC.
 
 ### WeTek_Play
 
