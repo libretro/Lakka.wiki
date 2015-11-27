@@ -32,10 +32,6 @@ If you want to go wireless without hassle choose XBOX360 pad + microsoft dongle.
 
 Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some chinese clones, but not yet all of them.
 
-### My games are listed under every core
-
-Don't use zipped roms for now, except for arcade. A better solution for this issue will be implemented in a future version.
-
 ### None of my GBA/NES/PS1 games works
 
 You need to put the BIOS in the system directory. Bios names are listed [here](ROMs-and-BIOSes).
@@ -44,7 +40,7 @@ You need to put the BIOS in the system directory. Bios names are listed [here](R
 
 You need to use bin+cue, check that the content of the cue file matches the bin name.
 
-### How do I upgrade Lakka without flashing the whole SD card?
+### How do I upgrade Lakka?
 
 Read this: [Upgrading Lakka](Upgrading-Lakka)
 
@@ -63,9 +59,9 @@ These devices have more than one alsa cards. The distribution sets the HDMI card
 
     audio_device = "hw:0,0"
 
-### How do I configure Wifi or more generally a network?
+### How do I configure network and Wifi?
 
-Use connmanctl <https://wiki.archlinux.org/index.php/Connman>
+Read the [documentation](Network-settings)
 
 ### Is it possible to access the OS with SSH?
 
