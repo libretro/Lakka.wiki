@@ -4,11 +4,11 @@ Log in Lakka using SSH or TTY as explained [here](Accessing-Lakka-command-line-i
 
 Create a folder to store your joypad config files:
 
-    mkdir joyconfigs
+    mkdir -p joypads
 
 Plug only one joypad at a time. Create a config file for your joypad using this command:
 
-    retroarch-joyconfig -a joyconfigs/randomname.cfg
+    retroarch-joyconfig -a joypads/randomname.cfg
 
 You may be confused by the naming of the buttons, `B (Down)` means the down button on the right side of the pad, like the yellow B button on a SNES pad.
 
@@ -22,7 +22,7 @@ The vid:pid here are `045e:028e`. You need to convert them from hexadecimal to d
 
 Open your config file:
 
-    nano joyconfigs/randomname.cfg
+    nano joypads/randomname.cfg
 
 And add your vid and pid converted to decimal:
 
@@ -31,7 +31,7 @@ And add your vid and pid converted to decimal:
 
 ## Check your config file
 
-Once your file is OK, change the retroarch setting **joypad_autoconfig_dir** to `/storage/joyconfigs`. (You may have to stop the retroarch service to get your change not overriden).
+Once your file is OK, change the retroarch setting **joypad_autoconfig_dir** to `/storage/joypads`. (You may have to stop the retroarch service to get your change not overriden).
 
 Start RetroArch again, and you should see a yellow message with the name of your joypad. It means it is detected properly. If you can move around the menu and play games, then your config file is correct and you may contribute with it to Lakka.
 
