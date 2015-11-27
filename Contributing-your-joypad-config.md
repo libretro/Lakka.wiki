@@ -1,3 +1,5 @@
+**Warning** - This page is partly obsolete. Since the release of 11/2015, you can generate autoconfig profiles using the graphical interface instead of the CLI.
+
 ## Generate the joypad config file
 
 Log in Lakka using SSH or TTY as explained [here](Accessing-Lakka-command-line-interface).
