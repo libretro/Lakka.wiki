@@ -15,6 +15,9 @@ The SAMBA service will let you access the following folders:
  * **Shaders** - Unused yet, to store shaders
  * **System** - to store BIOSes
  * **Update** - put your update files here, to update the system
+ * **Playlists** - to edit the lists of games
+ * **Joypad** - to store your personnal joypad autoconfiguration profiles
+ * **Boxarts** - RetroArch will read images in this directory and display them in the menu
 
 ## Mounting Lakka filesystem on your computer
 
@@ -66,6 +69,6 @@ TODO
 
 ## Using an external USB drive
 
-This method is not supported on the PC version of Lakka yet but it works well on the other platforms.
+Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
 
-Your USB drive must be formatted as FAT or NTFS. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
+If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
