@@ -12,9 +12,10 @@ The booloader configuration file is generally present on the first partition of 
   * **On a20** - it's named uEnv.cb2 for the Cubieboard2, and uEnv.ct for the Cubietruck
   * **On Bananapi** - it's nammed uEnv.txt
   * **On imx6** - it's nammed uEnv.txt
-  * **On Odroid-C1** - it's nammed config.ini
-  * **On Odroid-XU3** - it's nammed config.ini
-  * **On the Generic PC** - you'd better hit tab at boot
+  * **On Odroid-C1** - it's nammed boot.ini
+  * **On Odroid-XU3** - it's nammed boot.ini
+  * **On the Generic PC** - you'd better hit tab at boot **FIXME**
+  * **On WeTek Play** - not accessible
 
 The name of the argument passed from the bootloader to the Linux kernel is called the **cmdline**.
 
