@@ -31,7 +31,7 @@ This procedure will not update your bootloader config. It will not update your r
 
 ## Reflash everything
 
-The safest method to update your Lakka OS.
+The safest method to update your Lakka OS. We recommand this method when upgrading to a new major version.
 
 1. Backup all your ROMs, Saves, Savestates, Screenshots, etc
 2. Reinstall Lakka from scratch
