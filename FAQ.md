@@ -90,7 +90,7 @@ And you'll get logs.
 
 Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
 
-### I use Raspberry Pi on a TV connected by HDMI, why do I not get sound?
+### I use Raspberry Pi on a TV connected by HDMI, and get no audio.
 
 This can happen on some TVs. 
 Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI no matter what the TV says.
