@@ -1,0 +1,1 @@
+On the first partition of your SD card, you will find a file named config.txt. This file allows you to tweak a lot of things like framebuffer resolution, overclocking, audio, and is documented [here](https://www.raspberrypi.org/documentation/configuration/config-txt.md)
