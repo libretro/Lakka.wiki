@@ -1,0 +1,18 @@
+## No video output on some TVs
+
+You may need to disable EDID detection in the boot.ini on the first partition:
+
+    #------------------------------------------------------------------------------------------------------
+    #
+    # Video output
+    #
+    # Setup the video output
+    #   Unset variable = automatic
+    #
+    #   setenv video_output "video=HDMI-A-1:1920x1080M@60" : 1080p (Use connected display's EDID)
+    #   setenv video_output "video=HDMI-A-1:1280x720@60"   :  720p (Use connected display's EDID)
+    # 
+    #   setenv video_output "drm_kms_helper.edid_firmware=edid/1920x1080.bin" : 1080p (Use system EDID)
+    #   setenv video_output "drm_kms_helper.edid_firmware=edid/1280x720.bin"  :  720p (Use system EDID)
+    #------------------------------------------------------------------------------------------------------
+    # setenv video_output "video=HDMI-A-1:1920x1080M@60"
