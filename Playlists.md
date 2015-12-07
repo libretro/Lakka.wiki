@@ -48,7 +48,11 @@ And invoke it like this:
 
     ./scan.sh "/storage/roms/arcade/*.zip" "/tmp/cores/fba_libretro.so" "Arcade (FB Alpha - SVN)" "FB Alpha - Arcade Games.lpl" > "/storage/playlists/FB Alpha - Arcade Games.lpl"
 
-A More robust script can be found in [this forum post](http://libretro.com/forums/showthread.php?t=4549)
+Result:
+
+![Custom playlist](images/fba-playlist.png)
+
+**Note:** A More robust script can be found in [this forum post](http://libretro.com/forums/showthread.php?t=4549)
 
 ## Icons
 
