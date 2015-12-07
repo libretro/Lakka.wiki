@@ -41,3 +41,11 @@ And invoke it like this:
     ./scan.sh "/storage/roms/arcade/*.zip" "/tmp/cores/fba_libretro.so" "Arcade (FB Alpha - SVN)" "FB Alpha - Arcade Games.lpl" > "/storage/playlists/FB Alpha - Arcade Games.lpl"
 
 A More robust script can be found in [this forum post](http://libretro.com/forums/showthread.php?t=4549)
+
+## Icons
+
+If you want your playlist to be displayed with the appropriate icons, you have to name your lpl file like one of the no-intro DAT. See our icons here:
+
+    ls /usr/share/retroarch-assets/xmb/monochrome/png/
+
+Adding your own icons will be eased by an asset overriding system in the future versions of Lakka. In the meanwhile, you will have to rely on dirty solutions like changing the asset directory in RetroArch settings, and copying your assets to the storage partition.
