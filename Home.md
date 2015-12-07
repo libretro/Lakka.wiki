@@ -37,6 +37,10 @@ and [RetroArch](http://www.libretro.com/).
  * [Recording and streaming]
  * [Shaders](Shaders)
 
+## Hardware specific tips
+
+ * [Raspberry Pi](Raspberry-Pi)
+
 ## Contributing
 
 You can contribute to Lakka but as the project is still very young, please get 
