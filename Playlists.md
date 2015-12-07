@@ -35,3 +35,7 @@ You can use this example bash script:
     	echo "DETECT"
     	echo $4
     done
+
+And invoke it like this:
+
+    ./scan.sh "/storage/roms/arcade/*.zip" "/tmp/cores/fba_libretro.so" "Arcade (FB Alpha - SVN)" "FB Alpha - Arcade Games.lpl" > "/storage/playlists/FB Alpha - Arcade Games.lpl"
