@@ -40,6 +40,7 @@ and [RetroArch](http://www.libretro.com/).
 ## Hardware specific tips
 
  * [Raspberry Pi](Raspberry-Pi)
+ * [Cubieboard](Cubieboard)
 
 ## Contributing
 
