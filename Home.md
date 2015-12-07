@@ -16,6 +16,7 @@ and [RetroArch](http://www.libretro.com/).
 * [Accessing Lakka filesystem](Accessing-Lakka-filesystem)
 * [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
 * [ROMs and BIOSes](ROMs-and-BIOSes)
+* [Playlists](Playlists)
 
 ## Configuring Lakka
 
