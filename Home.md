@@ -41,6 +41,7 @@ and [RetroArch](http://www.libretro.com/).
 
  * [Raspberry Pi](Raspberry-Pi)
  * [Cubieboard](Cubieboard)
+ * [Odroid-XU3](Odroid-XU3)
 
 ## Contributing
 
