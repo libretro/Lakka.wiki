@@ -27,6 +27,7 @@ and [RetroArch](http://www.libretro.com/).
 * [Audio settings](Audio-settings)
 * [Video settings](Video-settings)
 * [Network settings](Network-settings)
+* [Language settings](Language-settings)
 * [Timezone settings](Timezone-settings)
 
 ## Advanced usage
