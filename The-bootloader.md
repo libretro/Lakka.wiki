@@ -33,6 +33,8 @@ The cmdline on RPi looks like this:
 
 Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, this will let you edit the cmdline.
 
+**Note:** Tab will just work in the live USB mode. If you installed Lakka on a dedicated machine, things will get complex... You will need to SSH and mount the first partition to edit the syslinux configuration file.
+
 ### On imx6
 
 Edit uEnv.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file.
