@@ -58,12 +58,6 @@ The config key for the audio device is **audio_device**. For example:
 
     audio_device = "hdmi:CARD=PCH,DEV=0"
 
-## Special cases
+## Audio Output Rate
 
-### RPi HDMI to VGA adaptor
-
-If you are using a HDMI to vga adaptor on a Raspberry Pi 1 or 2 and you want to use the jack output for the sound you have to write in "config.txt" on the first partition : 
-
-    hdmi_ignore_edid_audio=1
-
-So the board'll not use the hdmi sound output.
+The default rate, 48KHz, should be OK in most case. If you hear audio crackling or if games are slow like 55fps, you may need to use 44.1KHz instead.
