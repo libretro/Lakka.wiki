@@ -16,3 +16,7 @@ You may need to disable EDID detection in the boot.ini on the first partition:
     #   setenv video_output "drm_kms_helper.edid_firmware=edid/1280x720.bin"  :  720p (Use system EDID)
     #------------------------------------------------------------------------------------------------------
     # setenv video_output "video=HDMI-A-1:1920x1080M@60"
+
+## Audio Output Rate
+
+Setting the audio output rate to 44100 instead of 48000 fixes the 55FPS bug.
