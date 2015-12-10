@@ -63,7 +63,7 @@ The default uEnv.ct for Cubietruck:
 
 ### On Odroid-C1
 
-The file is named config.ini on the first FAT32 partition:
+The file is named boot.ini on the first FAT32 partition:
 
     ODROIDC-UBOOT-CONFIG
     
@@ -72,3 +72,7 @@ The file is named config.ini on the first FAT32 partition:
     fatload mmc 0:1 0x21800000 meson8b_odroidc.dtb
     fdt addr 21800000
     bootm 0x21000000 - 0x21800000
+
+### On Odroid-XU3/4
+
+The file is named boot.ini on the first FAT32 partition.
