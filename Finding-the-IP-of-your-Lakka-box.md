@@ -1,5 +1,9 @@
 Our graphical interface is not yet able to display the current IP of your box, so you will have to use a networking utility to find the IP address of your box in your network. Knowing this address is required to connect your box using SSH, SCP or SSHFS.
 
+## Avahi
+
+Lakka use Avahi, so you should be able to use the shortcut **lakka.local** in place of the IP when trying to connect Lakka on your local network. If it doesn't work, use the real IP.
+
 ## On Linux
 
 If you're on Linux, you can install the *arp-scan* utility, and run this command in a terminal:
