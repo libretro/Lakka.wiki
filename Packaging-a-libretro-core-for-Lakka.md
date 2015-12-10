@@ -78,11 +78,10 @@ list in packages/lakka/RPi/package.mk.
 
 ## Forcing rebuild of a package
 
-If you need to force the rebuild a certain package, you have to remove it from:
+If you need to force the rebuild a certain package, you can use the following scripts
 
- * sources/packagename
- * build*/packagename*
- * build*/.stamps/packagename
+    DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/clean snes9x
+    DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/build snes9x
+    DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/install snes9x
 
-And launch make again
-
+Adapt the values to your case.
