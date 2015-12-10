@@ -30,7 +30,7 @@ Use putty to connect your Lakka box, enter the IP of your box in the hostname fi
 
 ## Direct access
 
-Accessing Lakka command line interface by direct access is only possible in very recent nightly builds (starting from 2014-12-22). You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable tty service and disable retroarch service. You will also need to plug an USB keyboard to switch to tty3 and type commands.
+You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable the *tty service* and disable the *retroarch service*. You will also need to plug an USB keyboard to switch to tty3 and type commands.
 
 ### Editing the cmdline
 
