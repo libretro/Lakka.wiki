@@ -13,7 +13,8 @@ RetroArch lets you set manually the refresh rate of your TV if needed.
 ## Threaded video driver
 
 Using threaded video can result in a big performance improvement on systems with more than one processor core. For this reason, it is enabled by default on all Lakka images.
-However, the vsync is better without this setting enabled.
+
+However, the vsync is disabled when this setting is enabled.
 
 ## Aspect ratio
 
@@ -26,3 +27,7 @@ If you setup Lakka on your laptop, but want the display to be on your TV using a
 ## Integer scale
 
 This settings set the scaling to an integer number. It aligns the pixels of the game to the pixels of your screen. It makes the game image smaller in most cases, but each pixel will be neat. This setting is needed for some shaders.
+
+## HW Bilinear Filtering
+
+Disabled by default on Lakka. This setting will make the display smoother. You need to restart RetroArch for it to take effect. It's a matter of taste.
