@@ -23,7 +23,7 @@ The name of the argument passed from the bootloader to the Linux kernel is calle
 
 ### On Raspberry Pi 1 & 2
 
-Edit cmdline.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file.
+Edit **cmdline.txt** in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file.
 
 The cmdline on RPi looks like this:
 
@@ -37,7 +37,7 @@ Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, thi
 
 ### On imx6
 
-Edit uEnv.txt in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file.
+Edit **uEnv.txt** in the first partition of your SD card. This first partition is FAT32, so you can just plug the SD card in your PC to find that file.
 
 The content of uEnv.txt looks like this:
 
@@ -47,14 +47,14 @@ The content of uEnv.txt looks like this:
 
 ### On Allwinner 20
 
-The default uEnv.cb2 for Cubieboard2:
+The default **uEnv.cb2** for Cubieboard2:
 
     script=cubieboard2.bin
     kernel=KERNEL
     extraargs='console=ttyS0,115200 console=tty0 boot=/dev/mmcblk0p1 disk=/dev/mmcblk0p2 rootwait quiet ssh loglevel=2 hdmi.audio=EDID:0 disp.screen0_output_mode=EDID:1280x1024p60 consoleblank=0'
     boot_mmc=fatload mmc 0 0x43000000 ${script}; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
 
-The default uEnv.ct for Cubietruck:
+The default **uEnv.ct** for Cubietruck:
 
     script=cubietruck.bin
     kernel=KERNEL
@@ -63,7 +63,7 @@ The default uEnv.ct for Cubietruck:
 
 ### On Odroid-C1
 
-The file is named boot.ini on the first FAT32 partition:
+The file is named **boot.ini** on the first FAT32 partition:
 
     ODROIDC-UBOOT-CONFIG
     
@@ -75,4 +75,4 @@ The file is named boot.ini on the first FAT32 partition:
 
 ### On Odroid-XU3/4
 
-The file is named boot.ini on the first FAT32 partition.
+The file is named **boot.ini** on the first FAT32 partition.
