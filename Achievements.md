@@ -11,7 +11,7 @@ Please refer to the **Getting Started** portion of the wiki for help installing 
 Once installed please follow these steps:
 
 1.	Power on Lakka with your ethernet cable connected to your device.
-2.	Once fully booted, move over one column to the left to **Settings** and scroll down to “**Retro Achievements**.”
+2.	Once fully booted, move over one column to the right to **Settings** and scroll down to “**Retro Achievements**.”
 3.	Switch both settings from “**OFF**” to “**ON**”
 4.	Go back to **Settings**,  and scroll down and enter “**User**”
 5.	When in “**User**,” proceed to “**Accounts**” **->** "**Retro Achievements**”
