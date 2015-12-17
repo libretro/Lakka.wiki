@@ -38,6 +38,7 @@ and [RetroArch](http://www.libretro.com/).
  * [Netplay]
  * [Recording and streaming]
  * [Shaders](Shaders)
+ * [Achievements](Achievements)
 
 ## Hardware specific tips
 
