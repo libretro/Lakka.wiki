@@ -4,9 +4,9 @@ You can also use an alternative method : backing up your data and reinstalling.
 
 ## Manual updates
 
-1. Download the latest tar corresponding to your device from [here](http://sources.lakka.tv/nightly/) (not the *-noobs.tar).
-2. Place this file in your *Storage* partition, in the .update folder, either using SAMBA or by mounting it
-3. Reboot your device.
+1. Download the latest **tar** file corresponding to your hardware from [here](http://sources.lakka.tv/nightly/) (not the *-noobs.tar).
+2. Place this file in your **Storage** partition, in the .update folder, either using SAMBA or by mounting it
+3. Boot or reboot your hardware.
 
 This procedure will not update your bootloader config. It will not update your retroarch.cfg either. It's good sometimes to comletely reinstall Lakka, after a backup of your data.
 
