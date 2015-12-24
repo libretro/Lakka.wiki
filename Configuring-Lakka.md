@@ -12,7 +12,7 @@ You can also edit the configuration file by hand using the [command line interfa
 
 Then edit the config file:
 
-    nano .config/retroarch/retroarch.cfg
+    nano /storage/.config/retroarch/retroarch.cfg
 
 Then start retroarch using the service:
 
