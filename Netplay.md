@@ -2,9 +2,9 @@
 
 To keep this guide simple, we will setup two Lakka boxes in the same house, on the same local network, behind one router.
 
-The first Lakka box, that we will call **box1** will act as server. The other one, **box2** will act as client.
+The first Lakka box, that we will call **box1** will operate as server. The other one, **box2** will operate as client.
 
-You need to know the IP of the server, **box1**.
+You need to know the IP address of the server, **box1**.
 
 On the **box1** side:
 
