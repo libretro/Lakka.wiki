@@ -9,7 +9,7 @@ This page is a compilation of remarks that will help you to choose the best hard
 
 **Pros:** Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Hype. Well documented. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. Easy to setup a dual boot.
 
-**Cons:** Weak, can't even run snes9x_next at full spead. Obsolete since the RPi2 is out. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth.
+**Cons:** Weak, can't even run snes9x_next at full speed. Obsolete since the RPi2 is out. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth.
 
 **Conclusion:** Buy a RPi 2
 
@@ -35,7 +35,7 @@ Nvidia and Intel graphic cards should work. If you have to choose, choose Intel 
 
 On PC, you will have to flash a USB drive. This drive can be used as a live environment, allowing you to try Lakka on your hardware without installing it. The drive can also be used to install Lakka on your PC, but does not support dual boot so you'd better use a dedicated machine like a NUC.
 
-**Pros:** Can virtualy run any core. The live USB mode is convenient. The shaders can work well. Modular. Officially supported by OpenELEC.
+**Pros:** Can virtually run any core. The live USB mode is convenient. The shaders can work well. Modular. Officially supported by OpenELEC.
 
 **Cons:** Can be noisy. IO can be slow if not using an SSD. Very expensive. You will see a lot of messages on boot, like the BIOS and the syslinux bootloader. Not easy to setup a dual boot. Not easy to unplug the hard drive to mount it on your laptop.
 
@@ -83,7 +83,7 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 
 **Pros:** Powerfull CPU able to run some PSP games. Cheap like $35. The C1+ Model uses the big HDMI port, and can be powered by microUSB. Supports eMMC and microSD. The Hardkernel team is friendly, they sent us 2 free samples, and they love emulation. 4 USB ports.
 
-**Cons:** Doesn't try to detect the reolution of TVs. Vsync or tilling bug that causes flickering on the right top of the screen.
+**Cons:** Doesn't try to detect the resolution of TVs. Vsync or tilling bug that causes flickering on the right top of the screen.
 
 **Conclusion:** If there were not those display issues, it would be way better than the RPi2.
 
@@ -94,7 +94,7 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 
 **Pros:** $74 for an octa core is cheap. Very powerful CPU able to run most PSP games. No vsync issue, no tearing. The board supports eMMC. 4 USB ports. Friendly team, they provided two C1, one XU3 and one XU4 for free.
 
-**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses miro HDMI. Only 2 USB ports on the XU4.
+**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses micro HDMI. Only 2 USB ports on the XU4.
 
 **Conclusion:** A good and cheap alternative to PC.
 
@@ -105,7 +105,7 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1, but Lakka r
 
 **Pros:** Box provided. Powerful CPU. Good quality for the GPU BLOBs able to run mupen64plus at full speed. The WeTek team have been nice with us, they sent us a free sample. Officially supported by OpenELEC.
 
-**Cons:** No access to the booloader. Resolution fixed to 720p. No way to disable their white bootsplash that stays behind the game viewport.
+**Cons:** No access to the bootloader. Resolution fixed to 720p. No way to disable their white bootsplash that stays behind the game viewport.
 
 **Conclusion:** If you are a N64 fan, and you have a 720p TV, and are not annoyed to play with a white background, it can be OK.
 
@@ -176,5 +176,5 @@ Joypads with no central button can use a L3+R3 combo to trigger the menu.
 The best joypads to use with Lakka are, in descending order:
 
 - XBox 360 wired controller
-- XBox 360 wireless controller + its microsoft adapter
+- XBox 360 wireless controller + Microsoft adapter
 - Wired Dualshock 3 controller
