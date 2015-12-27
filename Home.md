@@ -35,7 +35,7 @@ and [RetroArch](http://www.libretro.com/).
 
  * [Multitaps](Multitaps)
  * [Rewind](Rewind)
- * [Netplay]
+ * [Netplay](Netplay)
  * [Recording and streaming]
  * [Shaders](Shaders)
  * [Achievements](Achievements)
