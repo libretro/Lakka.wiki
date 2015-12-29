@@ -15,11 +15,11 @@ First, you will need to head on over to [RetroAchievements.org](http://retroachi
 5.	When in “**User**,” proceed to “**Accounts**” **->** "**Retro Achievements**”
 6.	Enter your “**Username**” and “**Password**” (If Lakka isn’t registering what you type please continue to the alternate way to enter your credentials)
 
-## Alternate way - Editing **Retroarch.cfg**
+## Alternate way - Editing **retroarch.cfg**
 
 1.	Access Lakka shares - http://www.lakka.tv/get/windows/rpi/install/first-boot/games/ 
-2.	Navigate to **Config Folder -> Retroarch-> Retroarch.cfg**
-3.	Right-Click **Retroarch.cfg**, and open the file with (Windows Users Notepad or Notepad ++) 
+2.	Navigate to **Config Folder -> retroarch-> retroarch.cfg**
+3.	Right-Click **retroarch.cfg**, and open the file with (Windows Users Notepad or Notepad ++) 
 4.	At the bottom of the file add **cheevos_username = “Username you wrote down”** and add a second line **cheevos_password = “Your Password”**
 5.	Save the document
 6.	In Lakka go to the main menu tab and “**Quit Retroarch**”
