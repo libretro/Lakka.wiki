@@ -1,3 +1,9 @@
+### 
+What is the origin of the project's name ?
+
+When we started the project, it was working only on RPi and we were looking for a berry name.
+The word Lakka means cloudberry in Finnish. The logo of the project is not a flower but a Lakka berry.
+
 ### Do you support installation though CD or DVD?
 
 Not yet. For now, we provide only USB images. However, some users managed to setup Lakka on PC without USB boot support using [Plop](https://www.plop.at/en/bootmanagers.html).
@@ -24,9 +30,9 @@ You have to push the central button once and it should start working.
 
 ### Do you support wireless PS3 controller?
 
-Yes, you will need a bluetooth dongle, and some linux command line knowledge: [Wireless-Dualshock](Wireless-Dualshock)
+Yes, you will need a Bluetooth dongle, and some Linux command line knowledge: [Wireless-Dualshock](Wireless-Dualshock)
 
-If you want to go wireless without hassle choose XBOX360 pad + microsoft dongle.
+If you want to go wireless without hassle choose XBOX360 pad + Microsoft dongle.
 
 ### Do you support XBOX 360 wireless controllers?
 
@@ -55,7 +61,7 @@ Jack audio output should work out of the box as long as you use an HDMI2DVI conv
 
 ### How do I use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard...?
 
-These devices have more than one alsa cards. The distribution sets the HDMI card as default. You can override this setting in retroarch config:
+These devices have more than one alsa cards. The distribution sets the HDMI card as default. You can override this setting in RetroArch configuration file :
 
     audio_device = "hw:0,0"
 
@@ -103,7 +109,7 @@ Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
 
 In Settings -> Video Settings, disable VSync.
 
-Or manualy set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
+Or manually set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
 ### How do I develop games for Lakka?
 
@@ -111,15 +117,15 @@ Take a look at there <https://github.com/kivutar/libretro-lutro> and there <http
 
 ### I get no inputs on my Cubietruck
 
-Do not use the USB OTG to power your Cubietruck, use the barel instead.
+Do not use the USB OTG to power your Cubietruck, use the barrel instead.
 
 ### FBA or another core's sound is laggy on my BananaPi/Cubieboard2/Cubietruck
 
 Remove `EDID:` from your uEnv.txt and set your exact resolution, to force 60FPS. You can alternatively disable vsync.
 
-### Do you support dualbooting?
+### Do you support dual booting?
 
-Some boards like the RPi provide some tools to dualboot Lakka with other distro. We try to support NOOBS and Berryboot, but it's not the priority right now. Lakka is meant to be installed on a dedicated machine.
+Some boards like the RPi provide some tools to dual boot Lakka with other distro. We try to support NOOBS and Berryboot, but it's not the priority right now. Lakka is meant to be installed on a dedicated machine.
 
 ### Trying to setup Lakka for PC, my hard drive is not listed by the installer
 
