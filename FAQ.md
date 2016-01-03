@@ -1,5 +1,4 @@
-### 
-What is the origin of the project's name ?
+### What is the origin of the project's name ?
 
 When we started the project, it was working only on RPi and we were looking for a berry name.
 The word Lakka means cloudberry in Finnish. The logo of the project is not a flower but a Lakka berry.
