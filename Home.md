@@ -42,6 +42,7 @@ and [RetroArch](http://www.libretro.com/).
 
 ## Hardware specific tips
 
+ * [PC](PC)
  * [Raspberry Pi](Raspberry-Pi)
  * [Cubieboard](Cubieboard)
  * [Odroid-XU3](Odroid-XU3)
