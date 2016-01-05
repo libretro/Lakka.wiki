@@ -7,7 +7,7 @@ Log in via ssh or console and run this command to list the available video outpu
 
 On my system, this outputs the following:
 
-    VDS-1: connected
+    LVDS-1: connected
     VGA-1: connected
 
 The LVDS-1 output is the HDMI, but it shows connected even though it's unplugged. The solution is to disable the output via a kernel cmdline option.
