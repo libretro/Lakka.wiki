@@ -17,6 +17,7 @@ and [RetroArch](http://www.libretro.com/).
 * [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
 * [ROMs and BIOSes](ROMs-and-BIOSes)
 * [Playlists](Playlists)
+* [The Live USB Mode](The-Live-USB-Mode)
 
 ## Configuring Lakka
 
