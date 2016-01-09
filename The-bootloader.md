@@ -14,7 +14,7 @@ The booloader configuration file is generally present on the first partition of 
   * **On imx6** - it's nammed uEnv.txt
   * **On Odroid-C1** - it's nammed boot.ini
   * **On Odroid-XU3** - it's nammed boot.ini
-  * **On the Generic PC** - you'd better hit tab at boot **FIXME**
+  * **On the Generic PC** - it's nammed extlinux.conf
   * **On WeTek Play** - not accessible
 
 The name of the argument passed from the bootloader to the Linux kernel is called the **cmdline**.
@@ -31,9 +31,19 @@ The cmdline on RPi looks like this:
 
 ### On Generic PC
 
+#### In Live Mode
+
 Start your Lakka Box with an USB keyboard. Hit tab while on the boot screen, this will let you edit the cmdline.
 
-**Note:** Tab will just work in the live USB mode. If you installed Lakka on a dedicated machine, things will get complex... You will need to SSH and mount the first partition to edit the syslinux configuration file.
+#### In Installed Mode
+
+Remount the /flash mount r/w:
+
+    mount -o remount,rw /flash
+
+Edit the file /flash/extlinux.conf with nano:
+
+    nano /flash/extlinux.conf
 
 ### On imx6
 
