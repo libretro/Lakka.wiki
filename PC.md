@@ -14,11 +14,11 @@ The LVDS-1 output is the HDMI, but it shows connected even though it's unplugged
 
 Remount the /flash mount r/w:
 
-`mount -o remount,rw /flash`
+    mount -o remount,rw /flash
 
 Edit the file /flash/extlinux.conf with nano:
 
-`nano /flash/extlinux.conf`
+    nano /flash/extlinux.conf
 
 Find the line that starts with "APPEND" and add "video=LVDS-1:d" to the end. Replace LVDS-1 with whichever video output you want to disable. It should look something like this:
 
@@ -31,6 +31,6 @@ Find the line that starts with "APPEND" and add "video=LVDS-1:d" to the end. Rep
 
 Save the file, then remount /flash r/o:
 
-`mount -o remount,ro /flash`
+    mount -o remount,ro /flash
 
 Then reboot.
