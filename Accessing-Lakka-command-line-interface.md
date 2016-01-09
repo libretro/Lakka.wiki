@@ -20,19 +20,19 @@ If you're using Linux or Mac OS X, there is already an SSH client on your system
 
     ssh root@ip-of-your-box
 
-SSH will then ask for your password, the default password is *root*.
+SSH will then ask for your password, the default password is **root**.
 
 ### On Windows
 
 On Windows, you will need an SSH client like [Putty](http://www.putty.org/)
 
-Use putty to connect your Lakka box, enter the IP of your box in the hostname field, set SSH connection type. The username is *root* and the password is *root* too.
+Use putty to connect your Lakka box, enter the IP of your box in the hostname field, set SSH connection type. The username is **root** and the password is also **root**.
 
 ## Direct access
 
 **Warning:** This doesn't work for RPi and RPi2
 
-You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable the *tty service* and disable the *retroarch service*. You will also need to plug an USB keyboard to switch to tty3 and type commands.
+You will need to edit the cmdline passed to the kernel by the bootloader, in order to enable the **tty service** and disable the **retroarch service**. You will also need to plug an USB keyboard to switch to tty3 and type commands.
 
 ### Editing the cmdline
 
@@ -45,7 +45,7 @@ You have to ensure that these options are present in the [cmdline](The-bootloade
 
 ### Switching to tty3
 
-Once the system is booting, you will not see RetroArch launching. It's normal, since we disabled retroarch service. You then need to switch to tty3 by hitting CTRL + ALT + F3. You will get a command prompt and be able to type commands.
+Once the system is booting, you will not see RetroArch launching. It's normal, since we disabled retroarch service. You then need to switch to tty3 by hitting **CTRL + ALT + F3**. You will get a command prompt and be able to type commands.
 
 ## Serial
 
