@@ -24,4 +24,4 @@ Or launch it manually (useful to get a log):
 
 ## Using the filesystem
 
-If you are on Linux, you can also configure Lakka by mounting your SD card or USB key on your PC, and editing the configuration file with a text editor. See [this](Accessing-Lakka-filesystem).
+You can also configure Lakka by mounting your SD card or USB key on your PC, and edit the configuration file with a text editor. This way is not convenient when you've installed Lakka on a PC's internal hard drive. It can be difficult if you are using Windows or OSX too. But it will be easy with Linux and an SD Card or a Live USB. See [this](Accessing-Lakka-filesystem).
