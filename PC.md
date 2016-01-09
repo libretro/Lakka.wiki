@@ -3,7 +3,7 @@ This may apply to other small pc's with multiple video outputs as well. This ato
 
 Log in via ssh or console and run this command to list the available video outputs:
 
-`for p in /sys/class/drm/*/status; do con=${p%/status}; echo -n "${con#*/card?-}: "; cat $p; done`
+    for p in /sys/class/drm/*/status; do con=${p%/status}; echo -n "${con#*/card?-}: "; cat $p; done
 
 On my system, this outputs the following:
 
