@@ -97,7 +97,7 @@ If the autoconfiguration does not work, you can manually configure your PS3 cont
 
 ## Make changes survive a reboot
 
-If you had to type `power on` in bluetoothctl earlier, you will have to do this every time you reboot the system.
+If you had to type **power on** in bluetoothctl earlier, you will have to do this every time you reboot the system.
 
 A simple way to avoid this is to write a udev rule. Create a file:
 
@@ -107,3 +107,9 @@ Then put
 
     # Set bluetooth power up
     ACTION=="add", KERNEL=="hci0", RUN+="/usr/bin/hciconfig hci0 up"
+
+Also, you should add the MAC address of each of your remote controllers in **/storage/.cache/services/bluez.conf**:
+
+    HIDD_OPTIONS="--connect xx:xx:xx:xx:xx:xx --connect xx:xx:xx:xx:xx:xx"
+
+This causes bluez to always try to connect to those controllers.
