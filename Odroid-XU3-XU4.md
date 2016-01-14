@@ -25,6 +25,12 @@ Setting the audio output rate to 44100 instead of 48000 fixes the 55FPS bug.
 
 One of our users installed Lakka on his SD card, and wanted to keep its eMMC plugged. He had to change the dev names in the boot.ini. /dev/mmcblk1p1 instead of /dev/mmcblk0p1, and /dev/mmcblk1p2 instead of /dev/mmcblk0p2
 
-## A less noisy fan
+## A less noisy fan (XU3-Lite/XU4)
 
-The fan is loud and constantly switches ON/OFF. You can improve it using this https://github.com/fluffymadness/odroid-xu3-fan-control (Not well tested, use it at your own risk).
+The fan is loud and constantly switches ON/OFF. You can improve it using this fan control script https://github.com/fluffymadness/odroid-xu3-fan-control (Not well tested, use it at your own risk).
+
+XU4 Fan-Mod
+
+To take it one step further, you can replace the stock fan with a 3rd party one.
+http://www.bitkistl.com/2015/09/noctua-nf-a4-flx-5v.html
+http://forum.odroid.com/viewtopic.php?f=65&t=15310
