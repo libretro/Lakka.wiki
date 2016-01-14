@@ -24,3 +24,7 @@ Setting the audio output rate to 44100 instead of 48000 fixes the 55FPS bug.
 ## Using eMMC and SD at the same time
 
 One of our users installed Lakka on his SD card, and wanted to keep its eMMC plugged. He had to change the dev names in the boot.ini. /dev/mmcblk1p1 instead of /dev/mmcblk0p1, and /dev/mmcblk1p2 instead of /dev/mmcblk0p2
+
+## A less noisy fan
+
+The fan is loud and constantly switches ON/OFF. You can improve it using this https://github.com/fluffymadness/odroid-xu3-fan-control (Not well tested, use it at your own risk).
