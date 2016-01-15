@@ -13,7 +13,7 @@ First enable the wifi interface:
 
 **Note:** For protected access points, you'll need to start interactive mode. For the remainder of the steps, omit the `connmanctl` command prefix. This should not be necessary for non-protected networks.
 
-    connnmanctl
+    connmanctl
 
 Start the agent (required by some wifi cards)
 
