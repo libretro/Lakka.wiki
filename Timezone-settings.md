@@ -7,4 +7,6 @@ And export your timezone like this:
     #!/bin/sh
     export TZ="Europe/Helsinki"
 
+This is the [List of tz database time zones available on Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
+
 You may need to reboot.
