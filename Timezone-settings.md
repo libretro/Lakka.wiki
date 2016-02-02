@@ -1,3 +1,9 @@
+## Regular way
+
+    echo "TIMEZONE=Europe/Rome" > /storage/.cache/timezone
+
+## Alternative way
+
 Using the [command line interface](Accessing-Lakka-filesystem):
 
     nano .config/autostart.sh
