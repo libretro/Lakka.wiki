@@ -48,6 +48,7 @@ and [RetroArch](http://www.libretro.com/).
  * [Cubieboard](Cubieboard)
  * [Odroid-XU3](Odroid-XU3)
  * [WeTek Play](WeTek Play)
+ * [WeTek Core](WeTek Core)
 
 ## Contributing
 
