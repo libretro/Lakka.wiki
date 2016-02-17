@@ -67,21 +67,27 @@ Download the free software Filezilla, and connect to Lakka using the SCP protoco
 
 ###Windows sharing (CIFS) 
 First of all create the mount point folder : 
+
 `mkdir /storage/roms/nas`
 
 Create and save (CTRL+O then Enter to save then CTRL+X to exit) a script called **autostart.sh**  
+
 `nano /storage/.config/autostart.sh`
 
-With this content
-`#!/bin/sh  (sleep 5;   mount -t cifs -o username=**xxxx**,password=**xxxx**,rw //<IP Address>/<NameofShare> /storage/roms/nas;  )&`
+Add this content with your information
+
+`#!/bin/sh  (sleep 5;   mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  )&`
 
 Make the script executable
+
 `chmod +x /storage/.config/autostart.sh `
 
 Test it
+
 `/storage/.config/autostart.sh  `
 
 Check it by typing (wait 5 seconds)
+
 `mount | grep cifs`
 
 If it's ok, it will be mounted automatically when you reboot.
