@@ -4,6 +4,8 @@ Our graphical interface is not yet able to display the current IP of your box, s
 
 Lakka use Avahi, so you should be able to use the hostname **lakka** in place of the IP when trying to connect Lakka on your local network. If it doesn't work, use the real IP.
 
+    ssh root@lakka.local
+
 ## On Linux
 
 If you're on Linux, you can install the *arp-scan* utility, and run this command in a terminal:
