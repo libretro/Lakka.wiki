@@ -79,15 +79,15 @@ Add this content with your information
     #!/bin/sh  
     (sleep 5;   
     mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  
-    )&`
+    )&
 
 Make the script executable
 
-`chmod +x /storage/.config/autostart.sh `
+`chmod +x /storage/.config/autostart.sh`
 
 Test it
 
-`/storage/.config/autostart.sh  `
+`/storage/.config/autostart.sh`
 
 Check it by typing (wait 5 seconds)
 
