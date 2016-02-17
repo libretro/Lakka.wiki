@@ -76,14 +76,13 @@ With this content
     #!/bin/sh  (sleep 5;   mount -t cifs -o username=**xxxx**,password=**xxxx**,rw //<IP Address>/<NameofShare> /storage/roms/nas;  )&
 
 Make the script executable
-     chmod +x /storage/.config/autostart.sh 
+    chmod +x /storage/.config/autostart.sh 
 
 Test it
     /storage/.config/autostart.sh  
 
 Check it by typing (wait 5 seconds)
-
-   mount | grep cifs
+    mount | grep cifs
 
 If it's ok, it will be mounted automatically when you reboot.
 
