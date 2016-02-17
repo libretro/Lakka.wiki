@@ -76,7 +76,10 @@ Create and save (CTRL+O then Enter to save then CTRL+X to exit) a script called 
 
 Add this content with your information
 
-`#!/bin/sh  (sleep 5;   mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  )&`
+`#!/bin/sh  
+(sleep 5;   
+mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  
+)&`
 
 Make the script executable
 
