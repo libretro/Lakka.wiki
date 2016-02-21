@@ -89,7 +89,7 @@ Launch retroarch manually:
 
     $ retroarch --menu --verbose >> log.txt 2>&1
 
-And you'll get logs.
+And you'll get the log in log.txt file.
 
 ### How do I overclock Raspberry Pi CPU?
 
