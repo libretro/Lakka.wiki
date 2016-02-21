@@ -35,7 +35,7 @@ If you want to go wireless without hassle choose XBOX360 pad + Microsoft dongle.
 
 ### Do you support XBOX 360 wireless controllers?
 
-Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some chinese clones, but not yet all of them.
+Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some Chinese clones, but not yet all of them.
 
 ### None of my GBA/NES/PS1 games works
 
@@ -85,9 +85,9 @@ Login using SSH, and stop retroarch.service:
 
     $ systemctl stop retroarch
 
-Launch retroarch manualy:
+Launch retroarch manually:
 
-    $ retroarch
+    $ retroarch --menu --verbose >> log.txt 2>&1
 
 And you'll get logs.
 
