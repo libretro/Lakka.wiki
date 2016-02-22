@@ -2,7 +2,7 @@ Our graphical interface is not yet able to display the current IP of your box, s
 
 ## Avahi
 
-Lakka use Avahi, so you should be able to use the hostname **lakka** in place of the IP when trying to connect Lakka on your local network. If it doesn't work, use the real IP.
+Lakka use Avahi, so you should be able to use the hostname **lakka.local** in place of the IP when trying to connect Lakka on your local network. If it doesn't work, use the real IP.
 
     ping lakka.local
 
