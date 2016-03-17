@@ -8,7 +8,7 @@
 
 ## Enabling SSH
 
-WeTek Play doesn't support bootloader configuration. So you can't add SHH on boot. However, you can create this file
+WeTek Play doesn't support bootloader configuration. So you can't add SSH on boot. However, you can create this file
 
     touch /storage/.cache/services/sshd.conf
 
