@@ -1,5 +1,5 @@
 Most of the existing libretro cores are listed [here](https://github.com/libretro/libretro-super/tree/master/dist/info).  
-The libretro cores we already packaged are listed [here](https://github.com/lakkatv/Lakka/tree/lakka/packages/lakka).
+The libretro cores we already packaged are listed [here](https://github.com/lakkatv/Lakka/tree/lakka/packages/libretro).
 
 You have to read this before packaging cores for Lakka : [Compiling Lakka](Compiling-Lakka)
 
