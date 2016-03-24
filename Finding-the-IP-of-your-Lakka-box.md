@@ -1,4 +1,6 @@
-Our graphical interface is not yet able to display the current IP of your box, so you will have to use a networking utility to find the IP address of your box in your network. Knowing this address is required to connect your box using SSH, SCP or SSHFS.
+## Lakka interface
+
+You can have access to your IP Address via the menu Information > Network Information.
 
 ## Avahi
 
