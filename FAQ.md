@@ -21,7 +21,7 @@ Use the directional arrows, and X and W keys.
 
 ### My controller is not working
 
-Read the documentation about inputs, then if you still don't get how to configure your controller, join our IRC chan or our forum. Someone will help you.
+Read the documentation about [inputs](Input-settings), then if you still don't get how to configure your controller, join our IRC chan or our forum. Someone will help you.
 
 ### I use wired PS3 controller, but pressing buttons does nothing
 
