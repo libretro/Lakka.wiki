@@ -40,6 +40,7 @@ and [RetroArch](http://www.libretro.com/).
  * [Recording and streaming]
  * [Shaders](Shaders)
  * [Achievements](Achievements)
+ * [Game Thumbnails](Game-Thumbnails)
 
 ## Hardware specific tips
 
