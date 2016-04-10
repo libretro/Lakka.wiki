@@ -31,6 +31,8 @@ and [RetroArch](http://www.libretro.com/).
 * [Network settings](Network-settings)
 * [Language settings](Language-settings)
 * [Timezone settings](Timezone-settings)
+* [Game Thumbnails](Game-Thumbnails)
+* [Dynamic Wallpapers](Dynamic-Wallpapers)
 
 ## Advanced usage
 
@@ -40,8 +42,6 @@ and [RetroArch](http://www.libretro.com/).
  * [Recording and streaming]
  * [Shaders](Shaders)
  * [Achievements](Achievements)
- * [Game Thumbnails](Game-Thumbnails)
- * [Dynamic Wallpapers](Dynamic-Wallpapers)
 
 ## Hardware specific tips
 
