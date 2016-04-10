@@ -5,7 +5,7 @@ RetroArch has more than one graphical interface. These are refered as *menu driv
 The menu drivers you can find in Lakka are:
 
   * **rgui** - The old good grey and green menu, works well on low performance devices
-  * **glui** - An interface for touch devices
+  * **glui / materialui** - An interface for touch devices
   * **xmb** - The default menu of Lakka
 
 ## Switching menu drivers
