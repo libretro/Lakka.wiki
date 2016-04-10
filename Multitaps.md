@@ -1,5 +1,7 @@
 Multitaps were devices allowing to plug more than two joypads on consoles like the SNES or the Sega Genesis. RetroArch allows you to play up to five people on some games, by emulating these multitap devices.
 
+![](images/multitap0.jpg)
+
 The following guide explains how to configure inputs to use that multitap.
 
 First, launch a game that supports more than 2 players.
