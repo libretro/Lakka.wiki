@@ -17,3 +17,5 @@ We provide packs of thumbnails here https://archive.org/details/No-Intro_Thumbna
 You can download those packs, and extract them directly in your Thumbnails directory.
 
 Then, go to **Menu Settings**, and change the **Thumbnails** option to reflect the type of thumbnail you prefer to display.
+
+**Note:** If you prefer to store the thumbnails in another location, you can change the **Thumbnails Dir** setting in the **Directory Settings**.
