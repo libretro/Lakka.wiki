@@ -10,4 +10,4 @@ Then, you must go to the **Directory Settings** and set your **Dynamic Wallpaper
 
 ![Setting your Dynamic Wallpapers Dir](images/dyn-wallpapers-dir.png)
 
-At least 3 wallpaper themes are provided in the default installation of Lakka. They are located in your **Assets Dir**.
+At least 3 wallpaper themes are provided in the default installation of Lakka. They are located in your **Assets Dir** (/tmp/assets/wallpapers).
