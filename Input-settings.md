@@ -6,7 +6,9 @@ Those config files are maintained in this git repository: <https://github.com/li
 
 You should then see a yellow message with the name of your joypad appearing on the bottom part of the screen.
 
-## For joypads not yet supported in auto configuration
+If your joypad is already supported, it will work out of the box.
+
+## For joypads not yet supported by the auto configuration
 
 If your joypad is not recognized by Lakka, you have two choice:
 
