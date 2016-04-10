@@ -1,5 +1,7 @@
 The XMB menu can display thumbnails for any games in the playlists.
 
+![XMB Thumbnails](images/thumbnails.png)
+
 There are 3 types of thumbnails:
 
  * In game snapshots
