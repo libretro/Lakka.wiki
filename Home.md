@@ -41,6 +41,7 @@ and [RetroArch](http://www.libretro.com/).
  * [Shaders](Shaders)
  * [Achievements](Achievements)
  * [Game Thumbnails](Game-Thumbnails)
+ * [Dynamic Wallpapers](Dynamic-Wallpapers)
 
 ## Hardware specific tips
 
