@@ -11,5 +11,5 @@ Here is a list of frequently used terms are their definitions.
  * **The kernel:** The central component of the operating system, in our case Linux. It handles hardware.
  * **The init system:** The software and scripts responsible of initializing the system, and launching RetroArch
  * **The cmdline:** A list of options passed by the bootloader to the kernel and the init system
- * **ROM:** A game dumped to a file
- * **BIOS:** A special ROM required by some emulators to operate properly.
+ * **A ROM:** A game dumped to a file
+ * **A BIOS:** A special ROM required by some emulators to operate properly.
