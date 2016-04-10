@@ -33,6 +33,7 @@ and [RetroArch](http://www.libretro.com/).
 * [Timezone settings](Timezone-settings)
 * [Game Thumbnails](Game-Thumbnails)
 * [Dynamic Wallpapers](Dynamic-Wallpapers)
+* [XMB Themes](XMB-Themes)
 
 ## Advanced usage
 
