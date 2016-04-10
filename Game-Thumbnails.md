@@ -10,7 +10,7 @@ There are 3 types of thumbnails:
 
 Images have to be PNG, placed in the Thumbnails directory (/storage/thumbnails).
 
-They need to follow this naming convention: /storage/thumbnails/<Playlist_Name>/<Game_Name>.png
+They need to follow this naming convention: /storage/thumbnails/Playlist_Name/Game_Name.png
 
 We provide packs of thumbnails here https://archive.org/details/No-Intro_Thumbnails_2016-04-10
 
