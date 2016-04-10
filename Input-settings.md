@@ -12,7 +12,7 @@ If your joypad is not recognized by Lakka, you have two choice:
 
 One is to go to the *Input Settings* using a keyboard and bind all the keys of your joypad. It's OK to get started.
 
-The other choice is to [generate an autoconfig file for your joypad](Contributing-your-joypad-config), and contribute it to our repository. This last choice is the best in long term, because your joypad will then be supported for all platforms and available to all other Lakka users.
+Once done, you can [generate an autoconfig file for your joypad](Contributing-your-joypad-config), and contribute it to our repository. Your joypad will then be supported for all platforms after the next release, and be available to all other Lakka users.
 
 The latest development versions of Lakka lets you generate autoconfig files directly from the Input Settings.
 
