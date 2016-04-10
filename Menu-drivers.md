@@ -7,6 +7,7 @@ The menu drivers you can find in Lakka are:
   * **rgui** - The old good grey and green menu, works well on low performance devices
   * **glui / materialui** - An interface for touch devices
   * **xmb** - The default menu of Lakka
+  * **zarch** - A mouse driven menu, disabled in Lakka
 
 ## Switching menu drivers
 
