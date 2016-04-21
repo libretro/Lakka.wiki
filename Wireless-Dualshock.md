@@ -120,7 +120,7 @@ If you had to type **power on** in bluetoothctl earlier, you will have to do thi
 
 A simple way to avoid this is to write a udev rule. Create a file:
 
-    nano /etc/udev/rules.d/10-local.rules
+    nano .config/udev.rules.d/bluetooth.rules
 
 Then put
 
