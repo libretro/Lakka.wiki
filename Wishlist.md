@@ -2,7 +2,7 @@ This is a list of hardware that we would need to improve Lakka:
 
 Important:
 
- * Hummingboard (Mine is broken)
+ * SolidRun Hummingboard (Mine is broken)
  * DualShock 4 from Sony
  * An ATI graphic card
  * Wireless XBOX360 controller
