@@ -1,0 +1,17 @@
+This is a list of hardware that we would need to improve Lakka:
+
+Important:
+
+ * Hummingboard (Mine is broken)
+ * DualShock 4 from Sony
+ * An ATI graphic card
+ * Wireless XBOX360 controller
+ * XBOX One Controller
+ * Steam Controller
+
+Less important:
+
+ * Chinese clones of DualShock 3
+ * SD cards and Micro SD cards of various sizes
+ * Official Wii U GameCube adapter
+ * Any NUC or ARM board
