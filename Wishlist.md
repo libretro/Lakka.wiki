@@ -2,6 +2,7 @@ This is a list of hardware that we would need to improve Lakka:
 
 Important:
 
+ * Raspberry Pi 3
  * SolidRun Hummingboard (Mine is broken)
  * DualShock 4 from Sony
  * An ATI graphic card
