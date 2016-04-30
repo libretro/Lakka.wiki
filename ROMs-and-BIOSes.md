@@ -1,3 +1,5 @@
+Lakka uses an internal database to sort the ROMs in the playlists. ROMs will be checked againts this database. You need to use good dumps. The best way to find good dumps is to use the No-Intro ROMs.
+
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
 # BIOS table
@@ -34,8 +36,6 @@ An exhaustive and up-to-date list of BIOSes can be found here: <https://github.c
 
 # ROM extensions table
 
-In order to organize your ROMs, on the next table you will find, ordered by SYSTEM name the file extension used for each emulator: 
-
 | System        | Model                  | Filename Extension                             |
 | ------------- |:-----------------------|:-----------------------------------------------|
 | 3DO           | 3DO (4DO)              | .iso .cue                                      |
@@ -57,7 +57,7 @@ In order to organize your ROMs, on the next table you will find, ordered by SYST
 | Sega          | Sega Saturn            | .bin .cue .iso                                 |
 | Sega          | Sega Saturn            | .bin .cue .iso                                 |
 
-The arcade ROMs are a special case, they always need to stay zipped.
+You can keep your ROMs zipped. Arcade ROMs need to stay zipped. CD images shouldn't be zipped.
 
 # ROM scanning
 
