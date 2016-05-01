@@ -10,9 +10,9 @@ If your joypad is already supported, it will work out of the box.
 
 ## For joypads not yet supported by the auto configuration
 
-If your joypad is not recognized by Lakka, you have two choice:
+If your joypad is not recognized by Lakka, you will need to bind the buttons manually.
 
-One is to go to the *Input Settings* using a keyboard and bind all the keys of your joypad. It's OK to get started.
+Go to the **Input Settings** using a keyboard and bind all the keys of your joypad for the **User #1**.
 
 Once done, you can [generate an autoconfig file for your joypad](Contributing-your-joypad-config), and contribute it to our repository. Your joypad will then be supported for all platforms after the next release, and be available to all other Lakka users.
 
@@ -20,7 +20,7 @@ The latest development versions of Lakka lets you generate autoconfig files dire
 
 ## Wireless joypads
 
-Two different wireless joypads have been tested with Lakka.
+These wireless joypads have been tested with Lakka:
 
 The **XBox360 wireless joypad and it's microsoft adapter**. It works out of the box on Lakka. You will get better results with an official adapter. We do support some chinese clones, but not all. This adapter does not use bluetooth but a proprietary infrared protocol.
 
