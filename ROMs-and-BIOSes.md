@@ -1,4 +1,4 @@
-Lakka uses an internal database to sort the ROMs in the playlists. ROMs will be checked againts this database. You need to use good dumps. The best way to find good dumps is to use the No-Intro ROMs.
+Lakka uses an internal database to sort the ROMs in the playlists. ROMs will be checked againts this database. You need to use good dumps. The best way to find good dumps is to use the No-Intro ROMs. Roms have to be placed in the **roms** folder.
 
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
