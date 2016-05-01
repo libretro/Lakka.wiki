@@ -12,7 +12,9 @@ Images have to be PNG, placed in the Thumbnails directory (/storage/thumbnails).
 
 They need to follow this naming convention: /storage/thumbnails/Playlist_Name/Game_Name.png
 
-We provide packs of thumbnails here https://archive.org/details/No-Intro_Thumbnails_2016-04-10
+We provide packs of thumbnails here http://thumbnailpacks.libretro.com/
+
+**Note:** In recent versions of Lakka, a thumbnails updater let you download the thumbnail packs directly from the interface.
 
 You can download those packs, and extract them directly in your Thumbnails directory.
 
