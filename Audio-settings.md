@@ -4,7 +4,13 @@ Generic PCs can have even more.
 
 Lakka can use only one of these cards at a time. So if you get no sound, it means you need to switch to another card.
 
-## Listing your audio cards
+## Switching audio device from the GUI
+
+In recent versions of Lakka, you can go to the **Audio Settings** and switch the **Audio Device** using the left and right keys. You may need to restart RetroArch for this change to take effect.
+
+## Switching audio device manually
+
+### Listing your audio cards
 
 To list those cards, you have use the [command line interface](Accessing-Lakka-command-line-interface) and type one of these commands:
 
@@ -52,7 +58,7 @@ You will get this kind of output:
         HDA Intel PCH, HDMI 2
         HDMI Audio Output
 
-## Setting audio_device
+### Setting audio_device
 
 The config key for the audio device is **audio_device**. For example:
 
