@@ -1,16 +1,12 @@
-OpenELEC, on which Lakka is based, provides 2 ways of upgrading the OS. The easiest way, automatic updates, is tightly integrated to Kodi. We plan to develop such automatic updates and integrate them with RetroArch. It will take a lot of time, so until it is done, you should proceed to manual updates.
+Updating Lakka can break your system if you have customized it a lot. Before you choose to update, it is wise to backup important things like your savefiles.
 
-You can also use an alternative method : backing up your data and reinstalling.
+The following upgrade procedures will upgrade the kernel and the system. Sometimes, the bootloader configuration will be updated too. But it will not update the configuration file of retroarch. This can lead to problems like wrong paths.
 
-## Manual updates
+To avoid these issues, you should purge your retroarch.cfg after the upgrade.
 
-1. Download the latest **tar** file corresponding to your hardware from [here](http://sources.lakka.tv/nightly/) (not the *-noobs.tar).
-2. Place this file in your **Storage** partition, in the .update folder, either using SAMBA or by mounting it
-3. Boot or reboot your hardware.
+## Upgrade procedures
 
-This procedure will not update your bootloader config. It will not update your retroarch.cfg either. It's good sometimes to completely reinstall Lakka, after a backup of your data.
-
-## Manual updates from the graphical interface
+### Updating from the graphical interface
 
 Latest versions of Lakka supports upgrading to the next (or previous) versions directly from the graphical interface. For this,
 
@@ -19,9 +15,17 @@ Latest versions of Lakka supports upgrading to the next (or previous) versions d
 3. Scroll to the OS image you want to download (be careful with the dates) and hit OK
 4. Once the download is finished, reboot
 
-This procedure will not update your bootloader config. It will not update your retroarch.cfg either. It's good sometimes to comletely reinstall Lakka, after a backup of your data.
+You should see some messages about the upgrade process. After some seconds, your system will reboot.
 
-## Updating using a USB drive (PC only)
+### Manual updates
+
+1. Download the latest **tar** file corresponding to your hardware from [here](http://sources.lakka.tv/nightly/) (not the *-noobs.tar).
+2. Place this file in your **Storage** partition, in the .update folder, either using SAMBA or by mounting it
+3. Boot or reboot your hardware.
+
+You should see some messages about the upgrade process. After some seconds, your system will reboot.
+
+### Updating using a USB drive (PC only)
 
 This method works only for PC.
 
@@ -32,9 +36,7 @@ This method works only for PC.
 5. Boot, and select **installer** while in the bootloader menu
 6. Once in the installer, there is an **update** entry
 
-This procedure will not update your bootloader config. It will not update your retroarch.cfg either. It's good sometimes to comletely reinstall Lakka, after a backup of your data.
-
-## Reflash everything
+### Reflash everything
 
 The safest method to update your Lakka OS. We recommand this method when upgrading to a new major version.
 
@@ -42,7 +44,7 @@ The safest method to update your Lakka OS. We recommand this method when upgradi
 2. Reinstall Lakka from scratch
 3. Add your data back
 
-## Upgrading using lakka-update
+### Upgrading using lakka-update
 
 If you're used to connect to your Lakka box using SSH, this method will fit your needs. It downloads the latest development tar, extract it and let you reboot.
 
@@ -50,4 +52,10 @@ If you're used to connect to your Lakka box using SSH, this method will fit your
 2. Type lakka-update, wait for the download to finish
 3. Reboot
 
-This procedure will not update your bootloader config. It will not update your retroarch.cfg either. It's good sometimes to comletely reinstall Lakka, after a backup of your data.
+## Purging your retroarch.cfg
+
+Connect using SSH, and type:
+
+    systemctl stop retroarch
+    rm .config/retroarch/retroarch.cfg
+    systemctl start retroarch
