@@ -2,6 +2,23 @@ Lakka uses an internal database to sort the ROMs in the playlists. ROMs will be 
 
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
+# ROM scanning
+
+The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. This database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
+
+We recommand you to use ROMs from the **No-intro 2016-01-03 Fixed ROMset** to make sure that all your ROMs match an entry in our database. Also, all the dumps listed by No-Intro are good tested dumps.
+
+Regarding Arcade games, we recommand the **FBA v0.2.97.38 ROMset**.
+
+Our emulators prefer the format **BIN+CUE** for the CD Images.
+
+You can keep your ROMs zipped. Arcade ROMs need to stay zipped. CD images shouldn't be zipped.
+
+The following systems doesn't support scanning yet:
+ 
+ * PCE-CD
+ * Sega CD
+
 # BIOS table
 
 This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
@@ -33,40 +50,3 @@ Remember, since Linux is a case sensitive system, you have to rename the BIOS fi
 This file can be found there <https://github.com/lakkatv/libretro-ppsspp/tree/master/assets>
 
 An exhaustive and up-to-date list of BIOSes can be found here: <https://github.com/libretro/libretro-super/tree/master/dist/info>. These files contains the name of BIOSes needed for each libretro core. It also contains the checksum, if you want to check that your BIOS is the right one. This is particulary needed for PSX BIOSes, since there are a lot of versions that will not work.
-
-# ROM extensions table
-
-| System        | Model                  | Filename Extension                             |
-| ------------- |:-----------------------|:-----------------------------------------------|
-| 3DO           | 3DO (4DO)              | .iso .cue                                      |
-| Atari         | Atari ST/STE/TT/Falcon | .st .msa .zip                                  |
-| Atari         | Atari 2600             | .a26 .bin                                      |
-| Atari         | Atari 7800 (ProSystem) | .a78 .bin                                      |
-| Atari         | Lynx (Handy)           | .lnx                                           |
-| Id Software   | Quake                  | .pak                                           |
-| MSX           | MSX (fMSX)             | .rom .mx1 .mx2                                 |
-| Magnavox      | Odyssey2               | .bin                                           |
-| NEC           | PC-FX                  | .cue .ccd .toc                                 |
-| NEC           | PC Engine/PCE-CD       | .pce .cue .ccd                                 |
-| Nintendo      | SNES / Super Famicom   | .sfc .smc .bml                                 |
-| Nintendo      | NES / Famicom (FCEUmm) | .fds .nes .unif                                |
-| Nintendo      | N64                    | .n64 .v64 .z64 .bin .u1                        |
-| Nintendo      | Game Boy Advance       | .gba .agb .bin                                 |
-| PSX           | PS (Beetle PSX)        | .bin .cue .toc .m3u .ccd .exe .mdf .cbn .pbp   |
-| Sega          | MS/GG/MD/CD +GX        | .mdx .md .smd .gen .bin .cue .iso .sms .gg .sg |
-| Sega          | Sega Saturn            | .bin .cue .iso                                 |
-| Sega          | Sega Saturn            | .bin .cue .iso                                 |
-
-You can keep your ROMs zipped. Arcade ROMs need to stay zipped. CD images shouldn't be zipped.
-
-# ROM scanning
-
-The latest development versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. This database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
-
-We recommand you to use ROMs from the No-Intro sets to make sure that all your ROMs match an entry in our database. Also, all the dumps listed by No-Intro are good tested dumps.
-
-The following systems doesn't support scanning yet:
- 
- * PCE-CD
- * Sega CD
- * Arcade
