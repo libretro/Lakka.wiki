@@ -13,7 +13,7 @@ Not yet. Supporting virtualization would mean having an X server with some speci
 
 ### What hardware is the best for Lakka?
 
-A small PC with an Intel graphic card will emulate most systems at full speed. See other supported hardware [here](Hardware-support).
+A small PC with an Intel graphic card will emulate most systems at full speed. The Odroid-XU4 is also very capable for a smaller price. The Raspberry Pi 3 is a decent choice too. It depends on how you want to use Lakka. See other supported hardware [here](Hardware-support).
 
 ### How to navigate with a keyboard?
 
@@ -112,7 +112,7 @@ Or manually set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
 ### How do I develop games for Lakka?
 
-Take a look at there <https://github.com/kivutar/libretro-lutro> and there <https://github.com/Niouby/lutro-game-of-life> and there <https://github.com/Kivutar/lutro-platformer>.
+Take a look at there <https://github.com/libretro/libretro-lutro> and there <https://github.com/libretro/lutro-game-of-life> and there <https://github.com/libretro/lutro-platformer>.
 
 ### I get no inputs on my Cubietruck
 
@@ -129,3 +129,7 @@ Some boards like the RPi provide some tools to dual boot Lakka with other distro
 ### Trying to setup Lakka for PC, my hard drive is not listed by the installer
 
 Your hard drive must have a MBR partition table, and at least one partition (it will be erased).
+
+### When booting Lakka on my PC, I get stuck at the flower screen
+
+Probably a graphic card issue. Register on github and report the bug.
