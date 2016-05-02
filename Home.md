@@ -66,7 +66,7 @@ in touch with us before so efforts don't get wasted. We hang on the IRC chans
 * [Updating an existing package]
 * [Keeping Lakka up to date with upstream OpenELEC master]
 * [Porting Lakka to a new device]
-* [Wishlist]
+* [Wishlist](Wishlist)
 
 ## Support
 
