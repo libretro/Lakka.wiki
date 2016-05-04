@@ -17,3 +17,9 @@ Less important:
  * SD cards and Micro SD cards of various sizes
  * Official Wii U GameCube adapter
  * Any NUC or ARM board
+
+## Money received
+
+|--------------|----------|----------------|---------------------------------------------------------|
+| 04 may 2016  | $15USD   | Kevin Lowe     | For Lakka hardware. Esp. interested in official Wii U Gamecube Adapter support, and Raspberry Pi 3 support. |
+|--------------|----------|----------------|---------------------------------------------------------|
