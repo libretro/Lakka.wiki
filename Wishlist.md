@@ -20,6 +20,6 @@ Less important:
 
 ## Money received
 
+| Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
 | 04 may 2016  | $15USD   | Kevin Lowe     | For Lakka hardware. Esp. interested in official Wii U Gamecube Adapter support, and Raspberry Pi 3 support. |
-|--------------|----------|----------------|---------------------------------------------------------|
