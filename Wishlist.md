@@ -22,4 +22,5 @@ Less important:
 
 | Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
+| 06 may 2016  | $10USD   | VITOR L BASTOS JR | This is a donation for Lakka project effort. Thank you so much for making it available for different os and hardware. |
 | 04 may 2016  | $15USD   | Kevin Lowe     | For Lakka hardware. Esp. interested in official Wii U Gamecube Adapter support, and Raspberry Pi 3 support. |
