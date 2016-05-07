@@ -18,6 +18,8 @@ Less important:
  * Official Wii U GameCube adapter
  * Any NUC or ARM board
 
+You can donate using [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=jean%2eandre%2esantoni%40gmail%2ecom&lc=GB&item_name=Lakka%2etv&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted)
+
 ## Money received
 
 | Date         | Amount   | Donator        | Note                                                    |
