@@ -24,6 +24,7 @@ You can donate using [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donatio
 
 | Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
+| 11 may 2016  | $20USD   | Rob Wood       | Hoping you can get an Rpi3 for development. Also consider this a small thank-you for the hard work the Lakka team has put in!  |
 | 09 may 2016  | 10€      | Jukka Timonen  |                                                         |
 | 06 may 2016  | $10USD   | VITOR L BASTOS JR | This is a donation for Lakka project effort. Thank you so much for making it available for different os and hardware. |
 | 04 may 2016  | $15USD   | Kevin Lowe     | For Lakka hardware. Esp. interested in official Wii U Gamecube Adapter support, and Raspberry Pi 3 support. |
