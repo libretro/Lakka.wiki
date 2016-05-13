@@ -24,6 +24,7 @@ You can donate using [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donatio
 
 | Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
+| 13 may 2016  | $10USD   | Francesco Maida  |   |
 | 11 may 2016  | $20USD   | Rob Wood       | Hoping you can get an Rpi3 for development. Also consider this a small thank-you for the hard work the Lakka team has put in!  |
 | 09 may 2016  | 10€      | Jukka Timonen  |                                                         |
 | 06 may 2016  | $10USD   | VITOR L BASTOS JR | This is a donation for Lakka project effort. Thank you so much for making it available for different os and hardware. |
