@@ -1,4 +1,4 @@
-Welcome to Lakka documentation!
+Welcome to the official documentation of Lakka!
 
 Lakka is a linux distribution aimed to transform a small computer into a retro 
 emulation console.  
