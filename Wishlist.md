@@ -24,6 +24,7 @@ You can donate using [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donatio
 
 | Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
+| 15 may 2016  | 10€      | World Archive Center  |   |
 | 13 may 2016  | $50USD   | Thi Tran  |   |
 | 13 may 2016  | $25USD   | Francesco Maida  |   |
 | 13 may 2016  | $10USD   | Francesco Maida  |   |
