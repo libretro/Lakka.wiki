@@ -22,7 +22,8 @@ The full list of projects can be listed like this:
 You can now launch *make*, set the PROJECT and ARCH variables to fit your needs:
 
     $ cd Lakka
-    $ DISTRO=Lakka PROJECT=RPi ARCH=arm make image         # for the Raspberry
+    $ DISTRO=Lakka PROJECT=RPi ARCH=arm make image         # for the Raspberry Pi
+    $ DISTRO=Lakka PROJECT=RPi2 ARCH=arm make image        # for the Raspberry Pi2/ Pi3
     $ DISTRO=Lakka PROJECT=imx6 ARCH=arm make image        # for the Hummingboard and Cubox-i
     $ DISTRO=Lakka PROJECT=Generic ARCH=x86_64 make image  # for 64 bits PCs
     $ DISTRO=Lakka PROJECT=Generic ARCH=i386 make image    # for 32 bits PCs
@@ -53,4 +54,4 @@ If some time passed and you want to rebuild from newer sources:
 But if you just want to rebuild a particular package, for example a package you are trying to port to Lakka, you can just remove it like this and rebuild.
 
     $ rm -rf build*/yourpackage*/ build*/.stamps/yourpackage*/
-    $ DISTRO=Lakka PROJECT=RPi ARCH=arm script/build yourpackage
+    $ DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/build yourpackage
