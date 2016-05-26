@@ -1,11 +1,10 @@
 # ROM scanning
-###Please note: Roms have to be placed in the **roms** folder.
-The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. For consoles, this database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
+####Please note: ROMs have to be placed in Lakka's **roms** folder.
+The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. You can keep your ROMs zipped.
 
-We recommand you to use ROMs from the **No-intro 2016-01-03 Fixed ROMset** to make sure that all your ROMs match an entry in our database. All the dumps listed by No-Intro are good tested dumps and are recommended for use with Lakka over other console ROM sets when available. You can keep your ROMs zipped.
+Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro] (http://www.no-intro.org/) ROMs are well-tested dumps and are recommended for use with Lakka over other console ROM sets when available for a console.
 
 The following emulators doesn't support scanning yet:
- 
  * PCE-CD
  * Sega CD
  * MAME
@@ -28,7 +27,6 @@ The RetroPie wiki includes [a more in-depth article on these standardized MAME p
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
 **BIOS table**
-
 This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
 
 Remember, since Linux is a case sensitive system, you have to rename the BIOS files according to this table, so Lakka will be able to find the BIOS.
