@@ -1,25 +1,35 @@
-Lakka uses an internal database to sort the ROMs in the playlists. ROMs will be checked againts this database. You need to use good dumps. The best way to find good dumps is to use the No-Intro ROMs. Roms have to be placed in the **roms** folder.
-
-Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
+Roms have to be placed in the **roms** folder.
 
 # ROM scanning
 
-The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. This database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
+The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. For consoles, this database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
 
-We recommand you to use ROMs from the **No-intro 2016-01-03 Fixed ROMset** to make sure that all your ROMs match an entry in our database. Also, all the dumps listed by No-Intro are good tested dumps.
+We recommand you to use ROMs from the **No-intro 2016-01-03 Fixed ROMset** to make sure that all your ROMs match an entry in our database. All the dumps listed by No-Intro are good tested dumps and are recommended for use with Lakka over other console ROM sets when available. You can keep your ROMs zipped.
 
-Regarding Arcade games, we recommand the **FBA v0.2.97.38 ROMset**.
-
-Our emulators prefer the format **BIN+CUE** for the CD Images.
-
-You can keep your ROMs zipped. Arcade ROMs need to stay zipped. CD images shouldn't be zipped.
-
-The following systems doesn't support scanning yet:
+The following emulators doesn't support scanning yet:
  
  * PCE-CD
  * Sega CD
+ * MAME
 
-# BIOS table
+# Disc Images
+Our emulators prefer the format **BIN+CUE** for the CD Images. CD images shouldn't be zipped.
+
+# Arcade Cores and ROM Sets
+We recommend the **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set, as it is currently the only arcade ROM set supported by Lakka's playlist generator. MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool. Arcade ROMs need to stay zipped.
+
+As with libretro/Retroarch, Lakka currently supports the following MAME cores in addition to the latest stable MAME release from the git repository:
+mame2000  		MAME 0.37b5
+mame2003 		MAME 0.78
+mame2010 		MAME 0.139
+mame2014		MAME 0.159
+
+The RetroPie wiki includes a more in-depth article on these standardized MAME profiles and how to use the ClrMamePro tool to check their integrity against the correct MAME .dat file.
+
+# Bios images
+Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
+
+**BIOS table**
 
 This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
 
