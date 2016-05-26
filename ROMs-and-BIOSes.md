@@ -1,7 +1,5 @@
-Roms have to be placed in the **roms** folder.
-
 # ROM scanning
-
+###Please note: Roms have to be placed in the **roms** folder.
 The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. For consoles, this database is provided by the [No-Intro](http://www.no-intro.org/) and can be browsed [here](http://datomatic.no-intro.org/).
 
 We recommand you to use ROMs from the **No-intro 2016-01-03 Fixed ROMset** to make sure that all your ROMs match an entry in our database. All the dumps listed by No-Intro are good tested dumps and are recommended for use with Lakka over other console ROM sets when available. You can keep your ROMs zipped.
@@ -24,7 +22,7 @@ mame2003 		MAME 0.78
 mame2010 		MAME 0.139
 mame2014		MAME 0.159
 
-The RetroPie wiki includes a more in-depth article on these standardized MAME profiles and how to use the ClrMamePro tool to check their integrity against the correct MAME .dat file.
+The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
 
 # Bios images
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
