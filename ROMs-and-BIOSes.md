@@ -1,6 +1,14 @@
+###In general, two types of files must be added to a Lakka installation: ROMs and BIOS images.\* 
+
+####Please note:
+* ROMs must be placed in the **roms** folder.
+* BIOS images must be placed in the **system** folder.
+
+\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image.
+
 # ROM scanning
-####Please note: ROMs have to be placed in Lakka's **roms** folder.
-The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM will be checked against our local database. You can keep your ROMs zipped.
+
+The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM is be checked against a local database. You can keep ROMs zipped. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
 
 Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro] (http://www.no-intro.org/) ROMs are well-tested dumps and are recommended for use with Lakka over other console ROM sets when available for a console.
 
@@ -9,8 +17,8 @@ The following emulators doesn't support scanning yet:
  * Sega CD
  * MAME
 
-# Disc Images
-Our emulators prefer the format **BIN+CUE** for the CD Images. CD images shouldn't be zipped.
+## Disc Images
+Lakka's emulators prefer the format **BIN+CUE** for the CD Images. CD images shouldn't be zipped.
 
 # Arcade Cores and ROM Sets
 We recommend the **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set, as it is currently the only arcade ROM set supported by Lakka's playlist generator. MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool. Arcade ROMs need to stay zipped.
@@ -21,19 +29,18 @@ As with libretro/Retroarch, Lakka currently supports the following MAME cores in
 |------------- |:-----------------|
 |MAME 2000     | MAME 0.37b5      |
 |MAME 2003     | MAME 0.78u5      |
-|MAME 2010     | MAME 0.139u4     |
+|MAME 2010     | MAME 0.139u6     |
 |MAME 2014     | MAME 0.159       |
 
 The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
 
-# Bios images
+# BIOS images
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
-**BIOS table**
+## BIOS requirements table
 
-This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
+Note: If a system is not listed here, it means that it does not require a BIOS image file. Remember, since Linux is a case sensitive system, please name BIOS files exactly according to this table.
 
-Remember, since Linux is a case sensitive system, you have to rename the BIOS files according to this table, so Lakka will be able to find the BIOS.
 
 | Manufacturer  | Model                  | BIOS                 | Additional info                    |
 | ------------- |:-----------------------|:---------------------|------------------------------------|
