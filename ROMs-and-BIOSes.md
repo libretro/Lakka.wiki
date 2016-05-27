@@ -20,8 +20,8 @@ As with libretro/Retroarch, Lakka currently supports the following MAME cores in
 | MAME Profile | MAME ROM Set     |
 |------------- |:-----------------|
 |MAME 2000     | MAME 0.37b5      |
-|MAME 2003     | MAME 0.78        |
-|MAME 2010     | MAME 0.139       |
+|MAME 2003     | MAME 0.78u5      |
+|MAME 2010     | MAME 0.139u4     |
 |MAME 2014     | MAME 0.159       |
 
 The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
@@ -30,6 +30,7 @@ The RetroPie wiki includes [a more in-depth article on these standardized MAME p
 Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
 **BIOS table**
+
 This table lists all the required BIOSes. If a system is not listed here, it means that it requires no BIOS.
 
 Remember, since Linux is a case sensitive system, you have to rename the BIOS files according to this table, so Lakka will be able to find the BIOS.
