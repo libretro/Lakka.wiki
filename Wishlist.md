@@ -32,6 +32,7 @@ Postal Address (subject to change, let contact me before sending)
 
 | Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
+| 28 may 2016  | $30USD   | pierluigi tomasicchio  |   |
 | 15 may 2016  | 10€      | World Archive Center  |   |
 | 13 may 2016  | $50USD   | Thi Tran  |   |
 | 13 may 2016  | $25USD   | Francesco Maida  |   |
