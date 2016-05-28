@@ -28,8 +28,8 @@ As with libretro/Retroarch, Lakka currently supports the following MAME cores in
 | MAME Profile | MAME ROM Set     |
 |------------- |:-----------------|
 |MAME 2000     | MAME 0.37b5      |
-|MAME 2003     | MAME 0.78u5      |
-|MAME 2010     | MAME 0.139u6     |
+|MAME 2003     | MAME 0.78u6      |
+|MAME 2010     | MAME 0.139u4     |
 |MAME 2014     | MAME 0.159       |
 
 The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
