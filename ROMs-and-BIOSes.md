@@ -1,10 +1,8 @@
-###In general, two types of files must be added to a Lakka installation: ROMs and BIOS images.\* 
+####In general, two types of files must be added to a Lakka installation: ROMs and BIOS images.\*
+* Game ROMs must be placed in subfolders within the **roms** folder. Generally, ROMs should be zipped. Exceptions are noted below.
+* Game system images (BIOS images) must be placed in the **system** folder.
 
-####Please note:
-* ROMs must be placed in the **roms** folder.
-* BIOS images must be placed in the **system** folder.
-
-\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image. You can keep generally keep ROMs zipped. 
+\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a system image. You can keep 
 
 # ROM scanning
 
@@ -23,18 +21,18 @@ Lakka's emulators prefer the format **BIN+CUE** for the CD Images. CD images sho
 # Arcade Cores and ROM Sets
 
 ###Final Burn Alpha
-We recommend the **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set, as it is currently the only arcade ROM set supported by Lakka's playlist generator.
+The **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set are currently supported by Lakka's playlist generator.
 
 ###MAME
 MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool. Arcade ROMs need to stay zipped.
 
 Lakka supports the following MAME profiles and their corresponding libretro cores:
 
-|Core Name (MAME Profile) |Core Filename |MAME ROM Set |[.DAT Files](https://github.com/HerbFargus/retropie-dat/archive/master.zip) |Compatibility List |
-| :-: | :-: | :-: | :-: | :-: |
-|MAME 2000 |mame2000-libretro.so |[MAME 0.37b5](https://archive.org/details/MAME0.37b5-MAME2000-ROMSet) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHQnJqS19JRUhzSmM/view?usp=sharing) |[List](https://docs.google.com/spreadsheets/d/1gpuoZx78kDDdnf_yADicsSZHMfpOxNySSov7UdCDAik/edit?usp=sharing) |
-|MAME 2000 |mame2003-libretro.so |MAME 0.78 |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing) |[List](https://docs.google.com/spreadsheets/d/1LP1MELCvcxu7TfiowF_0ZuvRVEMqlfQyTVetnOJvuJc/edit?usp=sharing) |
-|MAME 2010|mame2010-libretro.so|MAME 0.139|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHUFdCc04zZ3o4dnM/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1IRSmFrSDvIc6gAw0gn12TcQ3HDOwmrETTor8wvvb7VI/edit?usp=sharing)|
+|Core Name (MAME Profile) |Core Filename |MAME ROM Set |.DAT File |
+| :-: | :-: | :-: | :-: |
+|MAME 2000 |mame2000-libretro.so |[MAME 0.37b5](https://archive.org/details/MAME0.37b5-MAME2000-ROMSet) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHQnJqS19JRUhzSmM/view?usp=sharing) |
+|MAME 2000 |mame2003-libretro.so |MAME 0.78 |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing) |
+|MAME 2010|mame2010-libretro.so|MAME 0.139|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHUFdCc04zZ3o4dnM/view?usp=sharing)|
 |MAME 2014|mame2014-libretro.so|MAME 0.159|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHa2E5Rzl4ZEdMdjQ/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1AEQ94buG0rvbW0xdnYKeuEhHeCbuZlRfRJQCb1Dt8fw/edit?usp=sharing)|
 
 The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
