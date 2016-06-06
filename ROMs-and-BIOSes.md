@@ -27,7 +27,7 @@ As with libretro/Retroarch, Lakka currently supports the following MAME cores in
 
 | MAME Profile | MAME ROM Set     |
 |------------- |:-----------------|
-|MAME 2000     | MAME 0.37b5      |
+|MAME 2000     | [MAME 0.37b5](https://archive.org/details/MAME0.37b5-MAME2000-ROMSet)      |
 |MAME 2003     | MAME 0.78        |
 |MAME 2010     | MAME 0.139       |
 |MAME 2014     | MAME 0.159       |
