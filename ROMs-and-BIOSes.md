@@ -2,7 +2,7 @@
 * Game ROMs must be placed in subfolders within the **roms** folder. Generally, ROMs should be zipped. Exceptions are noted below.
 * Game system images (BIOS images) must be placed in the **system** folder.
 
-\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a system image. You can keep 
+\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a system image.
 
 # ROM scanning
 
@@ -10,13 +10,13 @@ The latest versions of Lakka feature a ROM scanning system to produce the playli
 
 Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro](http://www.no-intro.org/) ROMs are well-tested dumps and are recommended for use with Lakka over other console ROM sets when available for a console.
 
-The following emulators doesn't support scanning yet:
+Automatic playlist generation is not yet available for the following emulators:
 * PCE-CD
 * Sega CD
 * MAME
 
 ## Disc Images
-Lakka's emulators prefer the format **BIN+CUE** for the CD Images. CD images shouldn't be zipped.
+Lakka's emulators prefer the format **BIN+CUE** for CD images. CD images should not be zipped.
 
 # Arcade Cores and ROM Sets
 
