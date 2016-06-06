@@ -4,18 +4,18 @@
 * ROMs must be placed in the **roms** folder.
 * BIOS images must be placed in the **system** folder.
 
-\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image.
+\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image. You can keep generally keep ROMs zipped. 
 
 # ROM scanning
 
-The latest versions of Lakka feature a ROM scanning system to produce the playlists in the horizontal menu of Lakka. Each ROM is be checked against a local database. You can keep ROMs zipped. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
+The latest versions of Lakka feature a ROM scanning system to produce the playlists Lakka horizontal menu. Each ROM is be checked against a local database. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
 
-Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro] (http://www.no-intro.org/) ROMs are well-tested dumps and are recommended for use with Lakka over other console ROM sets when available for a console.
+Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro](http://www.no-intro.org/) ROMs are well-tested dumps and are recommended for use with Lakka over other console ROM sets when available for a console.
 
 The following emulators doesn't support scanning yet:
- * PCE-CD
- * Sega CD
- * MAME
+* PCE-CD
+* Sega CD
+* MAME
 
 ## Disc Images
 Lakka's emulators prefer the format **BIN+CUE** for the CD Images. CD images shouldn't be zipped.
@@ -28,8 +28,8 @@ As with libretro/Retroarch, Lakka currently supports the following MAME cores in
 | MAME Profile | MAME ROM Set     |
 |------------- |:-----------------|
 |MAME 2000     | MAME 0.37b5      |
-|MAME 2003     | MAME 0.78u6      |
-|MAME 2010     | MAME 0.139u4     |
+|MAME 2003     | MAME 0.78        |
+|MAME 2010     | MAME 0.139       |
 |MAME 2014     | MAME 0.159       |
 
 The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
