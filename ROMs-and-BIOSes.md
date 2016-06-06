@@ -25,12 +25,12 @@ We recommend the **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set, as it i
 
 As with libretro/Retroarch, Lakka currently supports the following MAME cores in addition to the latest stable MAME release from the git repository:
 
-| MAME Profile | MAME ROM Set     |
-|------------- |:-----------------|
-|MAME 2000     | [MAME 0.37b5](https://archive.org/details/MAME0.37b5-MAME2000-ROMSet)      |
-|MAME 2003     | MAME 0.78        |
-|MAME 2010     | MAME 0.139       |
-|MAME 2014     | MAME 0.159       |
+|Core Name (MAME Profile)|Core Filename |MAME ROM Set|[.DAT Files](https://github.com/HerbFargus/retropie-dat/archive/master.zip)|Compatibility List|
+| :-: | :-: | :-: |
+|MAME 2000|mame2000-libretro.so|[MAME 0.37b5](https://archive.org/details/MAME0.37b5-MAME2000-ROMSet) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHQnJqS19JRUhzSmM/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1gpuoZx78kDDdnf_yADicsSZHMfpOxNySSov7UdCDAik/edit?usp=sharing)|
+|MAME 2000|mame2003-libretro.so |MAME 0.78 |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1LP1MELCvcxu7TfiowF_0ZuvRVEMqlfQyTVetnOJvuJc/edit?usp=sharing)|
+|MAME 2010|mame2010-libretro.so|MAME 0.139|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHUFdCc04zZ3o4dnM/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1IRSmFrSDvIc6gAw0gn12TcQ3HDOwmrETTor8wvvb7VI/edit?usp=sharing)|
+|MAME 2014|mame2014-libretro.so|MAME 0.159|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHa2E5Rzl4ZEdMdjQ/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1AEQ94buG0rvbW0xdnYKeuEhHeCbuZlRfRJQCb1Dt8fw/edit?usp=sharing)|
 
 The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
 
