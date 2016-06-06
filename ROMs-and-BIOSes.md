@@ -21,7 +21,7 @@ Lakka's emulators prefer the format **BIN+CUE** for the CD Images. CD images sho
 # Arcade Cores and ROM Sets
 
 ###Final Burn Alpha
-The **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set are currently supported by Lakka's playlist generator.
+The **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set are currently supported by Lakka's playlist generator. [A corresponding DAT file](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) is available from the RetroPie github wiki.
 
 ###MAME
 MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool. Arcade ROMs need to stay zipped.
@@ -60,13 +60,11 @@ Note: If a system is not listed here, it means that it does not require a BIOS i
 | Sony          | PS (Beetle PSX)        | scph5500.bin         | Japanese BIOS                      |
 | Sony          | PS (Beetle PSX)        | scph5501.bin         | US BIOS                            |
 | Sony          | PS (Beetle PSX)        | scph5502.bin         | European BIOS                      |
+| Sony          | PlayStation Portable (PPSSPP) | [system/PPSSPP/ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | The file [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP. It can be found [within the libretro ppsspp assets](https://github.com/lakkatv/libretro-ppsspp/tree/master/assets). |
 | Sega          | MegaCD                 | bios_CD_J.bin        | Japanese BIOS                      |
 | Sega          | SegaCD                 | bios_CD_U.bin        | US BIOS                            |
 | Sega          | MegaCD                 | bios_CD_E.bin        | European BIOS                      |
 | Sega          | Saturn                 | saturn_bios.bin      |                                    |
 | SNK           | NeoGeo                 | neogeo.zip           | Place it next to your NeoGeo ROMs  |
-
-**Note:** PPSSPP, the PSP emulator, will need the file ppge_atlas.zim to be placed at system/PPSSPP/ppge_altas.zim  
-This file can be found there <https://github.com/lakkatv/libretro-ppsspp/tree/master/assets>
 
 An exhaustive and up-to-date list of BIOSes can be found here: <https://github.com/libretro/libretro-super/tree/master/dist/info>. These files contains the name of BIOSes needed for each libretro core. It also contains the checksum, if you want to check that your BIOS is the right one. This is particulary needed for PSX BIOSes, since there are a lot of versions that will not work.
