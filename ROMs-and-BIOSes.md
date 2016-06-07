@@ -19,12 +19,15 @@ Automatic playlist generation is not yet available for the following emulators:
 Lakka's emulators prefer the format **BIN+CUE** for CD images. CD images should not be zipped.
 
 # Arcade Cores and ROM Sets
+Lakka supports several of libretro's MAME and Final Burn Alpha arcade emulation cores. The RetroPie wiki includes [a more in-depth article on how to compile the correct ROM sets to match these cores](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
+
+Arcade ROMs need to stay zipped.
 
 ###Final Burn Alpha
 The **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set are currently supported by Lakka's playlist generator. [A corresponding DAT file](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) is available from the RetroPie github wiki.
 
 ###MAME
-MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool. Arcade ROMs need to stay zipped.
+MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool.
 
 Lakka supports the following MAME profiles and their corresponding libretro cores:
 
@@ -35,10 +38,8 @@ Lakka supports the following MAME profiles and their corresponding libretro core
 |MAME 2010|mame2010-libretro.so|MAME 0.139|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHUFdCc04zZ3o4dnM/view?usp=sharing)|
 |MAME 2014|mame2014-libretro.so|MAME 0.159|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHa2E5Rzl4ZEdMdjQ/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1AEQ94buG0rvbW0xdnYKeuEhHeCbuZlRfRJQCb1Dt8fw/edit?usp=sharing)|
 
-The RetroPie wiki includes [a more in-depth article on these standardized MAME profiles](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
-
 # BIOS images
-Some libretro cores require a BIOS to work. You need to find those BIOSes by yourself as it is illegal to provide them. Those BIOSes must be placed in the **system** folder on your Lakka Box. To know how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
+Some libretro cores require a system or "BIOS" image to work. BIOSes must be placed in the **system** folder on your Lakka Box. To learnhow to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
 ## BIOS requirements table
 
