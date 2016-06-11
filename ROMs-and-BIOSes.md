@@ -4,11 +4,11 @@
 
 \*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a system image.
 
-# ROM scanning
+# ROM scanning and playlist generation
 
-The latest versions of Lakka feature a ROM scanning system to produce the playlists Lakka horizontal menu. Each ROM is be checked against a local database. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
+The latest versions of Lakka feature a ROM scanning system to produce the playlists Lakka horizontal menu. Each ROM that is in a folder being scanned by the playlist generator is checked against a database of checksums of ROMs that are known to be good copies. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
 
-Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro](http://www.no-intro.org/) ROMs are well-tested dumps and are recommended for use with Lakka over other console ROM sets when available for a console.
+Console ROMs from the **No-intro 2016-01-03 Fixed ROMset** are best supported by the Lakka playlist generator. [No-Intro](http://www.no-intro.org/) When a No-Intro ROM set is available for a particular console that Lakka emulates, the No-Intro set is the one recommended for use.
 
 Automatic playlist generation is not yet available for the following emulators:
 * PCE-CD
@@ -19,12 +19,12 @@ Automatic playlist generation is not yet available for the following emulators:
 Lakka's emulators prefer the format **BIN+CUE** for CD images. CD images should not be zipped.
 
 # Arcade Cores and ROM Sets
-Lakka supports several of libretro's MAME and Final Burn Alpha arcade emulation cores. The RetroPie wiki includes [a more in-depth article on how to compile the correct ROM sets to match these cores](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check ROM set integrity against the corresponding MAME .dat file.
+Lakka supports several MAME and Final Burn Alpha libretro arcade emulation cores. The RetroPie wiki includes [a more in-depth article on how to compile the correct ROM sets to match these cores](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) and how to use the ClrMamePro tool to check your ROM set integrity against a .dat file.
 
 Arcade ROMs need to stay zipped.
 
 ###Final Burn Alpha
-The **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set are currently supported by Lakka's playlist generator. [A corresponding DAT file](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) is available from the RetroPie github wiki.
+The **FBA v0.2.97.38 (Final Burn Alpha)** core and ROM set are supported by Lakka's playlist generator. [A corresponding DAT file](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) is available from the RetroPie github wiki.
 
 ###MAME
 MAME cores and ROM sets are not yet supported by the playlist generator, requiring the user to generate one manually or by using a third-party tool.
@@ -34,7 +34,7 @@ Lakka supports the following MAME profiles and their corresponding libretro core
 |Core Name (MAME Profile) |Core Filename |MAME ROM Set |.DAT File |
 | :-: | :-: | :-: | :-: |
 |MAME 2000 |mame2000-libretro.so |[MAME 0.37b5](https://archive.org/details/MAME0.37b5-MAME2000-ROMSet) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHQnJqS19JRUhzSmM/view?usp=sharing) |
-|MAME 2000 |mame2003-libretro.so |MAME 0.78 |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing) |
+|MAME 2000 |mame2003-libretro.so |[MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing) |
 |MAME 2010|mame2010-libretro.so|MAME 0.139|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHUFdCc04zZ3o4dnM/view?usp=sharing)|
 |MAME 2014|mame2014-libretro.so|MAME 0.159|[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHa2E5Rzl4ZEdMdjQ/view?usp=sharing)|[List](https://docs.google.com/spreadsheets/d/1AEQ94buG0rvbW0xdnYKeuEhHeCbuZlRfRJQCb1Dt8fw/edit?usp=sharing)|
 
