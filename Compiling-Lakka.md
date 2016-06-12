@@ -44,7 +44,7 @@ Please follow this turorial to know how to flash Lakka on a drive : <http://www.
 
 ## Upgrading your Lakka build
 
-If some time passed and you want to rebuild from newer sources:
+If some time passed and you want to rebuild from newer sources and from scratch:
 
     $ cd Lakka
     $ git pull
