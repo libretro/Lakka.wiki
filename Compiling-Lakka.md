@@ -44,14 +44,16 @@ Please follow this turorial to know how to flash Lakka on a drive : <http://www.
 
 ## Upgrading your Lakka build
 
-If some time passed and you want to rebuild from newer sources and from scratch:
+If some time passed and you want to rebuild from newer sources:
 
     $ cd Lakka
     $ git pull
-    $ rm -rf target build*
+    $ rm -rf target
     $ DISTRO=Lakka PROJECT=RPi ARCH=arm make image
 
 But if you just want to rebuild a particular package, for example a package you are trying to port to Lakka, you can just remove it like this and rebuild.
 
     $ DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/clean yourpackage
     $ DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/build yourpackage
+
+If you want to rebuild all from scratch, remove the build* folders
