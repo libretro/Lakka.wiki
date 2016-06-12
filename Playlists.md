@@ -1,11 +1,9 @@
-Playlists are the lists of games displayed under each joypad icon in our graphical interface. A playlist is a plain text files with Unix-style newlines and the .lpl extension. Playlists can be generated automatically by the ROM scanning process or be created by users and uploaded to the Lakka device.
-
-Playlists are located within the ##playlists## folder [which is accessible via SAMBA](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). 
+Playlists are the lists of games displayed under each joypad icon in the Lakka graphical interface. Playlists can be generated automatically by the ROM scanning process or be created by users and uploaded to the Lakka device. Playlists are located within the **playlists** folder [which is accessible via SAMBA](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). 
 
 ## Automatic playlist generation
 Lakka includes an internal database that can be used to scan ROMs from many kinds of systems in order to automatically generate playlists. In order for the playlist scanner to recognize the ROMs from these systems, they must be formatted according to a standard which varies from system to system.
 
-##Playlist generator support##: (this list is a work in progress)
+####Playlist generator support: (this list is a work in progress)
 |System Name |ROM standard |Notes |
 | :-: | :-: | :-: |
 |Atari - Jaguar |No-Intro 2016-01-03 | |
@@ -23,8 +21,7 @@ Lakka includes an internal database that can be used to scan ROMs from many kind
 
 
 ## Playlist file format
-
-Each entry in a playlist must be composed of 5 lines. For example:
+Each playlist is a plain text file (with Unix-style newlines) and the .lpl extension. Each entry in a playlist must be composed of 5 lines. For example:
 
     /storage/roms/n64/Legend of Zelda, The - Ocarina of Time (USA).n64
     Legend of Zelda, The - Ocarina of Time (USA)
@@ -40,13 +37,12 @@ Each entry in a playlist must be composed of 5 lines. For example:
  5. Link to the database entry (optional). In this case the link is done by CRC, and in some other cases it is done by serial number. You can omit a link to the database by using the word DETECT here instead.
  6. The name of this playlist, ending in the extension .lpl
 
-## Special case, zipped ROMs
-
+## Zipped ROMs
 If you use zipped ROMs (other than arcade ROMs), your ROM path will have to look like this:
 
     /storage/roms/NEC - Super Grafx/Madou King Granzort (Japan).zip#Madou King Granzort (Japan).pce
 
-Note the **#** in the path.
+**Note the # in the path.**
 
 ## Scripting
 
