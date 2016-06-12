@@ -1,4 +1,4 @@
-The default Nintendo 64 core on all Lakka images is Mupen64plus
+The default Nintendo 64 core on all Lakka images is [Mupen64plus](https://wiki.libretro.com/index.php?title=Mupen64Plus)
 
 ## GFX plugins
 
