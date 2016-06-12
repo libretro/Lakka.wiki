@@ -53,5 +53,5 @@ If some time passed and you want to rebuild from newer sources and from scratch:
 
 But if you just want to rebuild a particular package, for example a package you are trying to port to Lakka, you can just remove it like this and rebuild.
 
-    $ rm -rf build*/yourpackage*/ build*/.stamps/yourpackage*/
+    $ DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/clean yourpackage
     $ DISTRO=Lakka PROJECT=RPi ARCH=arm scripts/build yourpackage
