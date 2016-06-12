@@ -53,6 +53,10 @@ and [RetroArch](http://www.libretro.com/).
  * [WeTek Play](WeTek-Play)
  * [WeTek Core](WeTek-Core)
 
+## System specific tips
+
+ * [Nintendo 64](Nintendo-64)
+
 ## Contributing
 
 You can contribute to Lakka but as the project is still very young, please get 
