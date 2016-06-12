@@ -29,9 +29,7 @@ You have to push the central button once and it should start working.
 
 ### Do you support wireless PS3 controller?
 
-Yes, you will need a Bluetooth dongle, and some Linux command line knowledge: [Wireless-Dualshock](Wireless-Dualshock)
-
-If you want to go wireless without hassle choose XBOX360 pad + Microsoft dongle.
+Yes, if your DS3 is an official Sony controller. Just plug it once, and it should be paired.
 
 ### Do you support XBOX 360 wireless controllers?
 
@@ -70,7 +68,7 @@ Read the [documentation](Network-settings)
 
 ### Is it possible to access the OS with SSH?
 
-Yes, I use arp-scan or other tools to get the IP. SSH is enabled by default (but you can disable it by touching a file somewhere). Credentials are root:root.
+Yes, find the IP of your box in the Network Informations. SSH is enabled by default on most images, if not you can enable it in the Service Settings. Credentials are root:root.
 
 ### How good (or bad) is the support for known joypads, keyboards?
 
