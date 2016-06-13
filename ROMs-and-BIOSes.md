@@ -24,7 +24,7 @@ Remember: since Linux is a case sensitive system, please name BIOS files exactly
 | Final Burn Alpha | [FBA v0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
 | Id Software - Doom (PrBoom) | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
 | Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | |
-| MAME 2003 | [Progetto-SNAPS MAME 0.78 DAT](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing)T | None | 
+| [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | None | - |
 | Microsoft - MSX | No-Intro 2016-01-03 | None | Yes | - |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | None | Yes | - |
 | NEC - PC Engine - TurboGrafx 16 |No-Intro 2016-01-03 | syscard.pce| Yes | - |
@@ -40,7 +40,7 @@ Remember: since Linux is a case sensitive system, please name BIOS files exactly
 | Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | |
 | Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | |
 | Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | |
-| Sony - PlayStation Portable | Unknown | [system/PPSSPP/ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | The file [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP. It can be found [within the libretro ppsspp assets](https://github.com/lakkatv/libretro-ppsspp/tree/master/assets). |
+| Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | The file [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP. It can be found [within the libretro ppsspp assets](https://github.com/lakkatv/libretro-ppsspp/tree/master/assets). |
 |Sega - 32X |No-Intro 2016-01-03 | None | Yes | - |
 |Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | None | Yes | - |
 | Sega - MegaCD (Japan) | Unknown |  bios_CD_J.bin | Unknown | - |
