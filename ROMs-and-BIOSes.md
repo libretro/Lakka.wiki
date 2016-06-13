@@ -21,7 +21,7 @@ Remember: since Linux is a case sensitive system, please name BIOS files exactly
 | Atari - Atari 7800 (ProSystem) | Unknown | ProSystem.dat & 7800 BIOS (U).rom | Unknown | - |
 | Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
 | Atari - Lynx (Handy) | No-Intro 2016-01-03 | lynxboot.img | Yes | - |                                  |
-| Final Burn Alpha | [FBA v0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing | None | Yes | - |
+| Final Burn Alpha | [FBA v0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
 | Id Software - Doom (PrBoom) | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
 | Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | |
 | MAME 2003 | [Progetto-SNAPS MAME 0.78 DAT](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) |[.DAT](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing)T | None | 
