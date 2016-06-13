@@ -3,23 +3,6 @@ Playlists are the lists of games displayed under each joypad icon in the Lakka g
 ## Automatic playlist generation
 Lakka includes an internal database that can be used to scan ROMs from many kinds of systems in order to automatically generate playlists. In order for the playlist scanner to recognize the ROMs from these systems, they must be formatted according to a standard which varies from system to system.
 
-####Playlist generator support: (this list is a work in progress)
-|System Name |ROM standard |Notes |
-| :-: | :-: | :-: |
-|Atari - Jaguar |No-Intro 2016-01-03 | |
-|Microsoft - MSX |No-Intro 2016-01-03 | |
-|Microsoft - MSX 2 |No-Intro 2016-01-03 | |
-|NEC - PC Engine - TurboGrafx 16 |No-Intro 2016-01-03 | |
-|NEC - Super Grafx |No-Intro 2016-01-03 | |
-|Nintendo - Famicom Disk System |No-Intro 2016-01-03 | |
-|Nintendo - Game Boy |No-Intro 2016-01-03 | |
-|Nintendo - Nintendo 64 |No-Intro 2016-01-03 | |
-|Nintendo - Nintendo Entertainment System |No-Intro 2016-01-03 | |
-|Nintendo - Super Nintendo Entertainment System |No-Intro 2016-01-03 | |
-|Sega - 32X |No-Intro 2016-01-03 | |
-|Sega - Mega Drive - Genesis |No-Intro 2016-01-03 | |
-
-
 ## Playlist file format
 Each playlist is a plain text file (with Unix-style newlines) and the .lpl extension. Each entry in a playlist must be composed of 5 lines. For example:
 
