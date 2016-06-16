@@ -32,7 +32,7 @@ Coming soon.
 #### Connecting the Lakka system to a router via a wireless interface in the Lakka system
 Coming soon. Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
 
-## Transferring files to and from Lakka via a network connection
+## Transferring files via a network connection
 ### Transferring files via SAMBA
 SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files, but it will let you access only some folders, not all. Also, it can be slow. Your box needs to be connected to your network using an ethernet cable.
 
