@@ -22,14 +22,14 @@ There are three routes available to access Lakka over a network connection. In o
 
 Additionally, Lakka can be configured to use ROMs that are stored on a NAS server, which can be an alternative approach to accessing the filesystem.
 
-## Methods to establish network access
-### Connecting the Lakka system to a router via a network patch cable
+### Methods to establish network access
+#### Connecting the Lakka system to a router via a network patch cable
 Coming soon.
 
-### Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
+#### Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
 Coming soon.
 
-### Connecting the Lakka system to a router via a wireless interface in the Lakka system
+#### Connecting the Lakka system to a router via a wireless interface in the Lakka system
 Coming soon. Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
 
 ## Transferring files to and from Lakka via a network connection
@@ -38,7 +38,7 @@ SAMBA is a service running on Lakka, using the network sharing protocol of Windo
 
 The procedure depends on what OS you're using on your own computer, and is described on the installation guide here: <http://www.lakka.tv/get/>
 
-#### Transferring files via SCP
+### Transferring files via SCP
 This method requires that SSH be enabled in Lakka, but it is faster than SAMBA. It will also require that you have and be familiar with operating SCP-enabled file transfer software or an SSH client capable of managing SCP file transfers.
 
 First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box).
@@ -53,7 +53,7 @@ In a terminal, copy the files over network using the scp command:
 #### SCP on Windows hosts
 Download the free software Filezilla, and connect to Lakka using the SCP protocol. Filezilla will expose the directories of Lakka, you can transfer files by dragging and dropping.
 
-### Direct attached file access
+## Direct attached file access
 This method consists of plugging your SD card or Live USB in your PC and copy the files directly. It is not convenient if you have installed Lakka on PC, since you would have to connect the hard drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time. It also works well for the Live USB.
 
 #### Direct attached access on a Linux host
@@ -74,14 +74,14 @@ Mac OS X does not allow users to mount ext4 partitions natively. So here you hav
 
 We have not tested any of these yet.
 
-## Using an external USB drive
+### Using an external USB drive
 Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
 
 If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
 
-## Serving your ROMs from a NAS
+### Serving your ROMs from a NAS
 
-###Windows sharing (CIFS) 
+####Windows sharing (CIFS) 
 First of all create the mount point folder : 
 
 `mkdir /storage/roms/nas`
