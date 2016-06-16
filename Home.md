@@ -5,6 +5,6 @@ emulation console.
 It is based on [OpenELEC](http://openelec.tv/)
 and [RetroArch](http://www.libretro.com/).
 
-## Credits
+### Credits
 
 Lakka is just a small distribution built by a bunch of friend. All the real work is done by the Libretro and the OpenELEC teams. Without their efforts Lakka would not be possible. Lakka became the official Linux distribution of RetroArch and libretro, and we work together to improve and adapt RetroArch to this use case.
