@@ -4,6 +4,10 @@
 
 \*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a system image.
 
+Generally, the most successful approach to adding ROMs to Lakka is to use ROM sets that have been validated by software like ClrMamePro or ROMVault. These programs check a collection of ROMs against a database of ROMs that are known to work with Lakka. Information about which databases to use to validate ROMs can be found in the table below.
+
+Please note: ClrMamePro and ROMVault are powerful, but also somewhat complex and not friendly to new users. The RetroPie documentation has [a helpful guide for those getting started with ClrMamePro](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs). The Lakka forums are also a good place to learn more about how to identify and prepare ROMs for Lakka.
+
 # ROM scanning and playlist generation
 The latest versions of Lakka feature a ROM scanning system to produce the playlists Lakka horizontal menu. Each ROM that is in a folder being scanned by the playlist generator is checked against a database of checksums of ROMs that are known to be good copies. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
 
