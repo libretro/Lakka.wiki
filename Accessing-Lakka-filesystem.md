@@ -1,11 +1,7 @@
-Accessing Lakka filesystem is useful to send content like ROMs or BIOSes to your Lakka box, or download contents like screeshonts or savefiles from your box.
+It is necessary to access the Lakka filesystem in order to accomplish tasks such as adding ROMs or BIOSes. Access to the filesystem also makes it possible to content like screeshonts or savefiles from Lakka. **There are two overall approaches to gaining access to the Lakka filesystem: network access and direct attached file access.**
 
-## Using SAMBA
-SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files, but it will let you access only some folders, not all. Also, it can be slow. Your box needs to be connected to your network using an ethernet cable.
-
-The procedure depends on what OS you're using on your own computer, and is described on the installation guide here: <http://www.lakka.tv/get/>
-
-The SAMBA service will let you access the following folders:
+## Filesystem layout
+The editable portions of the Lakka system can be found in the following folders. Note that these the only folders which are made accessible via SAMBA -- accessing other areas of the filesystem requires a different approach.
 
  * **roms** - to store content like ROMs, films, music
  * **savefiles** - RetroArch will save here the state of the games
@@ -18,20 +14,59 @@ The SAMBA service will let you access the following folders:
  * **joypad** - to store your personnal joypad autoconfiguration profiles
  * **thumbnails** - RetroArch will read images in this directory and display them in the menu
 
-## Mounting Lakka filesystem on your computer
+## Network access
+There are three routes available to access Lakka over a network connection. In order of complexity:
+* Connecting the Lakka system to a router via a network patch cable
+* Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
+* Connecting the Lakka system to a router via a wireless interface in the Lakka system (only recommended for those comfortable in the Linux commandline environment).
+
+Additionally, Lakka can be configured to use ROMs that are stored on a NAS server, which can be an alternative approach to accessing the filesystem.
+
+## Methods to establish network access
+### Connecting the Lakka system to a router via a network patch cable
+Coming soon.
+
+### Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
+Coming soon.
+
+### Connecting the Lakka system to a router via a wireless interface in the Lakka system
+Coming soon. Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
+
+## Transferring files to and from Lakka via a network connection
+### Transferring files via SAMBA
+SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files, but it will let you access only some folders, not all. Also, it can be slow. Your box needs to be connected to your network using an ethernet cable.
+
+The procedure depends on what OS you're using on your own computer, and is described on the installation guide here: <http://www.lakka.tv/get/>
+
+#### Transferring files via SCP
+This method requires that SSH be enabled in Lakka, but it is faster than SAMBA. It will also require that you have and be familiar with operating SCP-enabled file transfer software or an SSH client capable of managing SCP file transfers.
+
+First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box).
+The credentials for SCP are the same as for SSH: username **root** and password **root**.
+
+#### SCP on Linux and Mac OS X hosts
+In a terminal, copy the files over network using the scp command:
+
+    scp -r roms/* root@ip-of-your-lakka:roms/
+    scp -r bios/* root@ip-of-your-lakka:system/
+
+#### SCP on Windows hosts
+Download the free software Filezilla, and connect to Lakka using the SCP protocol. Filezilla will expose the directories of Lakka, you can transfer files by dragging and dropping.
+
+### Direct attached file access
 This method consists of plugging your SD card or Live USB in your PC and copy the files directly. It is not convenient if you have installed Lakka on PC, since you would have to connect the hard drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time. It also works well for the Live USB.
 
-### On Linux
+#### Direct attached access on a Linux host
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
-### On Windows
+### Direct attached access on a Windows host
 Windows doesn't support reading or writing ext4 partitions natively. You need to use a driver or an external program to copy the files.
 
 This page talks about 3 ways to accomplish that <http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/>.
 
 We have not tested any of these yet.
 
-### On Mac OS X
+### Direct attached access on an OS X host
 Mac OS X does not allow users to mount ext4 partitions natively. So here you have two choices:
 
 * The paid [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/)
@@ -39,20 +74,10 @@ Mac OS X does not allow users to mount ext4 partitions natively. So here you hav
 
 We have not tested any of these yet.
 
-## Using SCP
-This method requires that SSH be enabled in Lakka, but it is faster than SAMBA. It will also require that you have and be familiar with operating SCP-enabled file transfer software or an SSH client capable of managing SCP file transfers.
+## Using an external USB drive
+Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
 
-First, you need to [find the IP of your Lakka box](Finding-the-IP-of-your-Lakka-box).
-The credentials for SCP are the same as for SSH: username **root** and password **root**.
-
-### On Linux or Mac OS X
-In a terminal, copy the files over network using the scp command:
-
-    scp -r roms/* root@ip-of-your-lakka:roms/
-    scp -r bios/* root@ip-of-your-lakka:system/
-
-### On Windows
-Download the free software Filezilla, and connect to Lakka using the SCP protocol. Filezilla will expose the directories of Lakka, you can transfer files by dragging and dropping.
+If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
 
 ## Serving your ROMs from a NAS
 
@@ -85,8 +110,3 @@ Check it by typing (wait 5 seconds)
 `mount | grep cifs`
 
 If it's ok, it will be mounted automatically when you reboot.
-
-## Using an external USB drive
-Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
-
-If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
