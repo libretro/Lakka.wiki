@@ -82,7 +82,7 @@ If you are using Lakka for PC in live USB mode, you should be able to access the
 ## Serving your ROMs from a NAS
 This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/).
 
-### Sharing from a NAS with the Windows/CIFS/Samba protocol
+#### Sharing from a NAS with the Windows/CIFS/Samba protocol
 First of all create the mount point folder : 
 
 `mkdir /storage/roms/nas`
