@@ -18,9 +18,9 @@ The editable portions of the Lakka system can be found in the following folders.
 There are three routes available to access Lakka over a network connection. In order of complexity:
 * Connecting the Lakka system to a router via a network patch cable
 * Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
-* Connecting the Lakka system to a router via a wireless interface in the Lakka system (only recommended for those comfortable in the Linux commandline environment).
+* Connecting the Lakka system to a router via a wifi in the Lakka system ([only recommended for those comfortable in the Linux commandline environment](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/)).
 
-Additionally, Lakka can be configured to use ROMs that are stored on a NAS server, which can be an alternative approach to accessing the filesystem.
+Additionally, Lakka can be configured to use ROMs that are stored on a NAS server, which can be an alternative approach to accessing the filesystem. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a text console environment.
 
 ### Methods to establish network access
 #### Connecting the Lakka system to a router via a network patch cable
@@ -79,9 +79,10 @@ Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it
 
 If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
 
-### Serving your ROMs from a NAS
+## Serving your ROMs from a NAS
+This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/).
 
-####Windows sharing (CIFS) 
+### Sharing from a NAS with the Windows/CIFS/Samba protocol
 First of all create the mount point folder : 
 
 `mkdir /storage/roms/nas`
