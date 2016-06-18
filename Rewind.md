@@ -6,7 +6,8 @@ This video demonstrate the rewind feature:
 
 [![Realtime rewinding](http://img.youtube.com/vi/HbSqtE9Ct_s/0.jpg)](http://www.youtube.com/watch?v=HbSqtE9Ct_s "Realtime rewinding")
 
-[![Demo CountPages alpha](http://share.gifyoutube.com/KzB6Gb.gif)](https://www.youtube.com/watch?v=ek1j272iAmc)
+[![Realtime rewinding](http://share.gifyoutube.com/HbSqtE9Ct_s.gif)](https://www.youtube.com/watch?v=HbSqtE9Ct_s)
+
 Rewinding depends on savestates, so it will not work on libretro cores that doesn't support savestates, as NXEngine.
 
 To enable rewinding, go to Settings->Rewind, and set it to ON.
