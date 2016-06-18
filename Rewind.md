@@ -4,8 +4,6 @@ RetroArch will allow you to rewind your game in real time.
 
 This video demonstrate the rewind feature:
 
-[![Realtime rewinding](http://img.youtube.com/vi/HbSqtE9Ct_s/0.jpg)](http://www.youtube.com/watch?v=HbSqtE9Ct_s "Realtime rewinding")
-
 [![Realtime rewinding](https://j.gifs.com/G6rPMK.gif)](https://www.youtube.com/watch?v=HbSqtE9Ct_s)
 
 Rewinding depends on savestates, so it will not work on libretro cores that doesn't support savestates, as NXEngine.
