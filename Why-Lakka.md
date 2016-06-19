@@ -1,4 +1,4 @@
-We are all familiar with [RetroPie](https://github.com/petrockblog/RetroPie-Setup) and [PiMAME](https://github.com/ssilverm/PiMAME). They are very interesting projects and a lot can be learned through them, however, Lakka is trying to achieve quite a different goal.
+We are all familiar with [RetroPie](https://github.com/petrockblog/RetroPie-Setup) and [PiMAME](https://github.com/ssilverm/PiMAME). They are very interesting projects and a lot can be learned from them, however, Lakka is trying to achieve quite a different goal.
 
 These projects support only the RPi, while Lakka wants to support as many boards as possible. Notable examples are the Cubieboards, the Hummingboards, and the Odroids. This is achieved using the OpenELEC architecture. It is an optimized build for a variety of platforms and fast cross compilation.
 
@@ -8,7 +8,7 @@ RetroPie uses [EmulationStation](https://github.com/Aloshi/EmulationStation) as 
  * Better integration with the frontend: you can pause your game to use savestates, take screenshots, or switch PlayStation CDs and then go back to your game
  * Less code, and no effort on duplication
 
-Other projects are based on general -purpose distributions like Debian or Arch. Lakka is based on OpenELEC, with this, we get:
+Other projects are based on general-purpose distributions like Debian or Arch. Lakka is based on OpenELEC, with this, we get:
 
  * A 100mb read-only filesystem you cannot break even with root access
  * A rock solid update system not based on packages, the whole filesystem and kernel are downloaded and replace the actual system
