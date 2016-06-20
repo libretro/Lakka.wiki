@@ -3,7 +3,7 @@ It is necessary to access the Lakka filesystem in order to accomplish tasks such
 1. Network access
 1. Attaching the Lakka drive to a host system running Windows, Linux, or OS X
 
-Additionally, Lakka can be configured to use ROMs that are stored on a NAS server. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a text console environment.
+Additionally, Lakka can be configured to use ROMs that are stored on a NAS server. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a Linux shell environment.
 
 ## Filesystem layout
 The editable portions of the Lakka system can be found in the following folders. Note that these the only folders which are made accessible via SAMBA -- accessing other areas of the filesystem requires a different approach.
