@@ -1,4 +1,8 @@
-It is necessary to access the Lakka filesystem in order to accomplish tasks such as adding ROMs or BIOSes. Access to the filesystem also makes it possible to content like screeshonts or savefiles from Lakka. **There are two overall approaches to gaining access to the Lakka filesystem: network access and direct attached file access.**
+It is necessary to access the Lakka filesystem in order to accomplish tasks such as adding ROMs or BIOSes. Access to the filesystem also makes it possible to content like screenshots or savefiles from Lakka. **There are two overall approaches to gaining access to the Lakka filesystem:**
+1. Network access
+2. Attaching the Lakka drive to a host system running Windows, Linux, or OS X
+
+Additionally, Lakka can be configured to use ROMs that are stored on a NAS server. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a text console environment.
 
 ## Filesystem layout
 The editable portions of the Lakka system can be found in the following folders. Note that these the only folders which are made accessible via SAMBA -- accessing other areas of the filesystem requires a different approach.
@@ -19,8 +23,6 @@ There are three routes available to access Lakka over a network connection. In o
 * Connecting the Lakka system to a router via a network patch cable
 * Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
 * Connecting the Lakka system to a router via a wifi in the Lakka system ([only recommended for those comfortable in the Linux commandline environment](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/)).
-
-Additionally, Lakka can be configured to use ROMs that are stored on a NAS server, which can be an alternative approach to accessing the filesystem. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a text console environment.
 
 ### Methods to establish network access
 #### Connecting the Lakka system to a router via a network patch cable
@@ -53,8 +55,8 @@ In a terminal, copy the files over network using the scp command:
 #### SCP on Windows hosts
 Download the free software Filezilla, and connect to Lakka using the SCP protocol. Filezilla will expose the directories of Lakka, you can transfer files by dragging and dropping.
 
-## Direct attached file access
-This method consists of plugging your SD card or Live USB in your PC and copy the files directly. It is not convenient if you have installed Lakka on PC, since you would have to connect the hard drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time. It also works well for the Live USB.
+## Attaching the Lakka drive to a host system running Windows, Linux, or OS X
+This method consists of mounting the SD card or USB drive where Lakka is installed on a host workstation. It is not convenient if you have installed Lakka on a device with internal storage, since you would have to connect the drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time.
 
 #### Direct attached access on a Linux host
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
