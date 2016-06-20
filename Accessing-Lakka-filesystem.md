@@ -1,6 +1,7 @@
 It is necessary to access the Lakka filesystem in order to accomplish tasks such as adding ROMs or BIOSes. Access to the filesystem also makes it possible to content like screenshots or savefiles from Lakka. **There are two overall approaches to gaining access to the Lakka filesystem:**
+
 1. Network access
-2. Attaching the Lakka drive to a host system running Windows, Linux, or OS X
+1. Attaching the Lakka drive to a host system running Windows, Linux, or OS X
 
 Additionally, Lakka can be configured to use ROMs that are stored on a NAS server. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a text console environment.
 
