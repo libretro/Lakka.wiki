@@ -128,7 +128,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |FB Alpha         |C    |B    |A    |?   |B   |A    |A  |A   |A  |
 |FFmpeg           |D    |?    |?    |?   |?   |C    |C  |B   |B  |
 |Game Boy         |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Game Boy Advance |B    |B    |B    |?   |B   |A    |A  |A   |A  |
+|Game Boy Advance |B    |A    |A    |?   |B   |A    |A  |A   |A  |
 |Game Boy Color   |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |Game Gear        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |Lutro            |?    |?    |?    |?   |?   |?    |?  |A   |A  |
