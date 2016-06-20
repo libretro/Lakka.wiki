@@ -173,8 +173,8 @@ Here is the list of auto configured joypads so far:
 
 Joypads with no central button can use a L3+R3 combo to trigger the menu.
 
-The best joypads to use with Lakka are, in descending order:
+The best joypads to use with Lakka are:
 
 - XBox 360 wired controller
 - XBox 360 wireless controller + Microsoft adapter
-- Wired Dualshock 3 controller
+- Dualshock 3 controller
