@@ -119,7 +119,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |2048             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |3DO              |-    |-    |-    |-   |-   |-    |-  |-   |A  |
 |Atari 2600       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Atari 7800       |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|Atari 7800       |-    |-    |A    |-   |-   |-    |-  |-   |A  |
 |Atari Jaguar     |?    |?    |?    |?   |?   |?    |?  |?   |A  |
 |Atari Lynx       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |Cave Story       |B    |A    |A    |?   |A   |A    |A  |A   |A  |
@@ -131,7 +131,7 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Game Boy Advance |B    |A    |A    |?   |B   |A    |A  |A   |A  |
 |Game Boy Color   |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |Game Gear        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Lutro            |?    |?    |?    |?   |?   |?    |?  |A   |A  |
+|Lutro            |?    |?    |A    |?   |?   |?    |?  |A   |A  |
 |Master System    |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |Mega Drive       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |NES              |B    |A    |A    |A   |A   |A    |A  |A   |A  |
@@ -148,8 +148,8 @@ Please note that the hardware of a PC can vary a lot, and performance accordingl
 |Sega CD          |?    |?    |?    |?   |?   |?    |?  |A   |?  |
 |SuperNES         |C    |B    |B    |B   |B   |A    |A  |A   |A  |
 |Vectrex          |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Virtual Boy      |-    |?    |?    |?   |?   |?    |?  |?   |A  |
-|WonderSwan Color |-    |?    |?    |?   |?   |?    |?  |?   |A  |
+|Virtual Boy      |-    |-    |-    |?   |?   |?    |?  |?   |A  |
+|WonderSwan Color |-    |?    |A    |?   |?   |?    |?  |?   |A  |
 
 Please note that Nintendo 64 fails on 32 bit PC for now.
 
