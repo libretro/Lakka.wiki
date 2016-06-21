@@ -25,21 +25,20 @@ There are three routes available to access Lakka over a network connection. In o
 * Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
 * Connecting the Lakka system to a router via a wifi in the Lakka system ([only recommended for those comfortable in the Linux commandline environment](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/)).
 
-### Methods to establish network access
-#### Connecting the Lakka system to a router via a network patch cable
-Coming soon.
+### Connecting the Lakka system to a router via a network patch cable
+Generally speaking, Lakka will be able to connect to any home or small business network through wired ethernet without any necessary configuration. Lakka will request an IP via DHCP and announces itself as "Lakka" via DNS on its host network.
 
-#### Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
+### Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
 Coming soon.
 
 #### Connecting the Lakka system to a router via a wireless interface in the Lakka system
 Coming soon. Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
 
 ## Transferring files via a network connection
-### Transferring files via SAMBA
-SAMBA is a service running on Lakka, using the network sharing protocol of Windows (but works also on Linux and Mac OS). It's the easier way to access Lakka files, but it will let you access only some folders, not all. Also, it can be slow. Your box needs to be connected to your network using an ethernet cable.
+### Transferring files via Samba
+Sambais a service running on Lakka which allows other systems on the local network to add and remove files from Lakka via the CIFS/SMB protocol.  Only some folders are accessible via Samba. 
 
-The procedure depends on what OS you're using on your own computer, and is described on the installation guide here: <http://www.lakka.tv/get/>
+Windows, OS X, and many Unix/Linux distributions should be able to navigate directly to Lakka's Samba share by entering `\\lakka\` into their file browser. If you cannot reach the Lakka system by name, it may be possible to reach it by IP. [Once you have determined Lakka's IP](Finding-the-IP-of-your-Lakka-box), enter that address in the file browser as with the Lakka name earlier, such as `\\FULL.IP.ADDRESS.HERE\`.
 
 ### Transferring files via SCP
 This method requires that SSH be enabled in Lakka, but it is faster than SAMBA. It will also require that you have and be familiar with operating SCP-enabled file transfer software or an SSH client capable of managing SCP file transfers.
