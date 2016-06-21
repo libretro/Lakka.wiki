@@ -49,6 +49,7 @@
 ## System specific tips
 
  * [Nintendo 64](Nintendo-64)
+ * [PlayStation](PlayStation)
 
 ## Contributing
 
