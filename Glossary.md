@@ -1,4 +1,4 @@
-Here is a list of frequently used terms are their definitions.
+Here is a list of frequently used terms and their definitions.
 
  * **RetroArch:** The main software included in Lakka, RetroArch is a frontend able to run *libretro cores*. It handles video, inputs, configuration, and more.
  * **A libretro core:** A piece of software responsible for running content. For example, the *snes9x-next* libretro core can play Super Nintendo ROMs, the *ffmpeg* libretro core can play videos and music. Lakka is shipped with 20 to 30 libretro cores.
