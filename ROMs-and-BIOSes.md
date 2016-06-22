@@ -17,8 +17,6 @@ Some libretro cores require a system or "BIOS" image to work. BIOSes must be pla
 ## ROM and BIOS requirements table
 Remember: since Linux is a case sensitive system, please name BIOS files exactly according to this table.
 
-**This table is a work in progress:**
-
 | Manufacturer - Model | Validated set | BIOS | Playlist generator? | Additional information |
 |---|---|---|---|---|
 |2048   | Unknown | None | Unknown | - |
