@@ -114,7 +114,7 @@ RetroArch works on the Cubieboard2, Cubietruck and Banana Pi. However, the bad q
 
 **Cons:** Old kernel, difficult to maintain. Wifi and bluetooth will not work. The Mali blobs are leaked. Only 2 USB ports.
 
-**Conclusion:** Do not buy inferior Chinese products, use a RPi2.
+**Conclusion:** An inferior product to the RPi2. Not recommended.
 
 ### Hummingboard and Cubox-i
 
