@@ -16,6 +16,7 @@ Some libretro cores require a system or "BIOS" image to work. BIOSes must be pla
 
 ## ROM and BIOS requirements table
 **Remember: Linux is a case sensitive system. Please name BIOS files and ROM folders exactly according to this table.**
+
 The table uses the same "Manufacturer - Model" format that should be used as the folder name for the corresponding game ROMs for the system, as a subfolder within Lakka's primary `roms` folder. [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
 
 | Manufacturer - Model | Validated set | BIOS | Playlist generator? | Additional information |
