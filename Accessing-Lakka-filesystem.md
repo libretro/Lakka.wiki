@@ -28,7 +28,20 @@ There are three routes available to access Lakka over a network connection. In o
 ### Connecting the Lakka system to a router via a network patch cable
 Generally speaking, Lakka will be able to connect to any home or small business network through wired ethernet without any necessary configuration. Lakka will request an IP via DHCP and announces itself as "Lakka" via DNS on its host network.
 
-### Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
+### Network the Lakka system directly to a host PC
+#### Network Lakka to a Windows host
+*Note: This guide assumes that the host machine is running Windows 10 and has wifi access to a network with internet routing. It also assumes that the host has a wired Ethernet port and that an Ethernet patch cable is available. Variations on this scenario have not been tested yet, but readers are invited to edit this page with more comprehensive information.*
+1. Connect to the wifi network, if not already connected
+1. Open `Network and Internet` in the Settings console
+![Settings console](http://i.imgur.com/j9FCAd1.png)
+1. Select `Change adapter settings`
+![Change adapter settings](http://i.imgur.com/L5INQmS.png)
+
+
+#### Network Lakka to a Linux host 
+Coming soon.
+
+#### Network Lakka to a OS X host
 Coming soon.
 
 #### Connecting the Lakka system to a router via a wireless interface in the Lakka system
