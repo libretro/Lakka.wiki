@@ -1,6 +1,57 @@
-## Computers
+This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that Lakka has been made to transform a dedicated machine into a game console. The first section is composed of a table showing the level of support for each system.
 
-This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that Lakka has been made to transform a dedicated machine into a game console.
+Below the table are more detailed comments about the pros and cons of each system type in terms of Lakka and emulator core support.
+
+## Which systems are supported?
+
+This table shows which systems can be emulated on each of our supported hardware.
+
+|                 |RPi  |RPi2 |RPi3 |a10 |a20 |imx6 |C1 |XU3 |PC* |
+|-----------------|-----|-----|-----|----|----|-----|---|----|---|
+|2048             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|3DO              |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|Atari 2600       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Atari 7800       |-    |-    |A    |-   |-   |-    |-  |-   |A  |
+|Atari Jaguar     |?    |?    |?    |?   |?   |?    |?  |?   |A  |
+|Atari Lynx       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Cave Story       |B    |A    |A    |?   |A   |A    |A  |A   |A  |
+|Dinothawr        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Doom             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|FB Alpha         |C    |B    |A    |?   |B   |A    |A  |A   |A  |
+|FFmpeg           |D    |?    |?    |?   |?   |C    |C  |B   |B  |
+|Game Boy         |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Game Boy Advance |B    |A    |A    |?   |B   |A    |A  |A   |A  |
+|Game Boy Color   |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Game Gear        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Lutro            |?    |?    |A    |?   |?   |?    |?  |A   |A  |
+|Master System    |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Mega Drive       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|NES              |B    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Neo Geo Pocket   |-    |A    |A    |?   |A   |A    |A  |A   |A  |
+|Nintendo 64      |-    |C    |B    |?   |C   |C    |B  |A   |A  |
+|Nintendo DS      |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|PCEngine         |A    |A    |A    |?   |A   |A    |A  |A   |A  |
+|PCEngine CD      |B    |A    |A    |?   |A   |A    |A  |A   |A  |
+|PC-FX            |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|PlayStation      |-    |B    |A    |?   |A   |A    |A  |A   |A  |
+|PSP              |-    |C    |B    |-   |-   |C    |C  |B   |A  |
+|Quake            |?    |?    |?    |?   |?   |?    |?  |?   |?  |
+|Sega 32X         |?    |A    |A    |?   |?   |A    |A  |A   |A  |
+|Sega CD          |?    |?    |?    |?   |?   |?    |?  |A   |?  |
+|SuperNES         |C    |B    |B    |B   |B   |A    |A  |A   |A  |
+|Vectrex          |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Virtual Boy      |-    |-    |-    |?   |?   |?    |?  |?   |A  |
+|WonderSwan Color |-    |?    |A    |?   |?   |?    |?  |?   |A  |
+
+* Please note that the hardware of a PC can vary significantly, this impacts performance accordingly.Also note that Nintendo 64 currently fails on 32 bit PC.
+
+Meaning of grades:
+    
+    A = Most games are playable at full speed
+    B = Sometimes lag, or may need overclocking, or need a little frameskipping
+    C = Slow, but some games are playable, could be improved in the future
+    D = Very slow, but at least one game is playable
+    - = Not packaged, or will never be playable, or has a huge bug preventing playing
 
 ### Raspberry Pi
 
@@ -109,69 +160,9 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1 but Lakka ru
 
 **Conclusion:** If you are a N64 fan, and you have a 720p TV, and are not annoyed playing with a white background, it can be OK.
 
-## Which systems are supported?
-
-This table shows which systems can be emulated on each of our supported hardware.  
-Please note that the hardware of a PC can vary significantly, this impacts performance accordingly.
-
-|                 |RPi  |RPi2 |RPi3 |a10 |a20 |imx6 |C1 |XU3 |PC |
-|-----------------|-----|-----|-----|----|----|-----|---|----|---|
-|2048             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|3DO              |-    |-    |-    |-   |-   |-    |-  |-   |A  |
-|Atari 2600       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Atari 7800       |-    |-    |A    |-   |-   |-    |-  |-   |A  |
-|Atari Jaguar     |?    |?    |?    |?   |?   |?    |?  |?   |A  |
-|Atari Lynx       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Cave Story       |B    |A    |A    |?   |A   |A    |A  |A   |A  |
-|Dinothawr        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Doom             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|FB Alpha         |C    |B    |A    |?   |B   |A    |A  |A   |A  |
-|FFmpeg           |D    |?    |?    |?   |?   |C    |C  |B   |B  |
-|Game Boy         |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Game Boy Advance |B    |A    |A    |?   |B   |A    |A  |A   |A  |
-|Game Boy Color   |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Game Gear        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Lutro            |?    |?    |A    |?   |?   |?    |?  |A   |A  |
-|Master System    |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Mega Drive       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|NES              |B    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Neo Geo Pocket   |-    |A    |A    |?   |A   |A    |A  |A   |A  |
-|Nintendo 64      |-    |C    |B    |?   |C   |C    |B  |A   |A  |
-|Nintendo DS      |-    |-    |-    |-   |-   |-    |-  |-   |A  |
-|PCEngine         |A    |A    |A    |?   |A   |A    |A  |A   |A  |
-|PCEngine CD      |B    |A    |A    |?   |A   |A    |A  |A   |A  |
-|PC-FX            |-    |-    |-    |-   |-   |-    |-  |-   |A  |
-|PlayStation      |-    |B    |A    |?   |A   |A    |A  |A   |A  |
-|PSP              |-    |C    |B    |-   |-   |C    |C  |B   |A  |
-|Quake            |?    |?    |?    |?   |?   |?    |?  |?   |?  |
-|Sega 32X         |?    |A    |A    |?   |?   |A    |A  |A   |A  |
-|Sega CD          |?    |?    |?    |?   |?   |?    |?  |A   |?  |
-|SuperNES         |C    |B    |B    |B   |B   |A    |A  |A   |A  |
-|Vectrex          |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Virtual Boy      |-    |-    |-    |?   |?   |?    |?  |?   |A  |
-|WonderSwan Color |-    |?    |A    |?   |?   |?    |?  |?   |A  |
-
-Please note that Nintendo 64 fails on 32 bit PC for now.
-
-Meaning of grades:
-    
-    A = Most games are playable at full speed
-    B = Sometimes lag, or may need overclocking, or need a little frameskipping
-    C = Slow, but some games are playable, could be improved in the future
-    D = Very slow, but at least one game is playable
-    - = Not packaged, or will never be playable, or has a huge bug preventing playing
-
 ## Joypads
 
-All USB joypads can be configured with some efforts.
-
-The most common USB joypads are pre-configured. When plugged they will work automatically.
-
-Here is the list of auto-configured joypads so far:
-
-<https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
-
-Joypads with no central button can use a L3+R3 combo to trigger the menu.
+All USB joypads can be configured with some efforts. The most common USB joypads are pre-configured. When plugged they will work automatically. Here is the list of auto-configured joypads so far: <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>. Joypads with no central button can use a L3+R3 combo to trigger the menu.
 
 The best joypads to use with Lakka are:
 
