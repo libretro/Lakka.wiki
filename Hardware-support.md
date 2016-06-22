@@ -1,6 +1,6 @@
-This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that Lakka has been made to transform a dedicated machine into a game console. The first section is composed of a table showing the level of support for each system.
+This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that Lakka has been made to transform a dedicated machine into a game console.
 
-Below the table are more detailed comments about the pros and cons of each system type in terms of Lakka and emulator core support.
+The first section is composed of a table showing the level of support for each system. Below the table are more detailed comments about the pros and cons of each system type in terms of Lakka and emulator core support.
 
 ## Which systems are supported?
 
