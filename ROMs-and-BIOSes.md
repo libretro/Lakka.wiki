@@ -21,13 +21,21 @@ Remember: since Linux is a case sensitive system, please name BIOS files exactly
 
 | Manufacturer - Model | Validated set | BIOS | Playlist generator? | Additional information |
 |---|---|---|---|---|
+|2048   | Unknown | None | Unknown | - |
 | 3DO - 3DO | Unknown | panafz10.bin | Unknown | - |
+|Atari 2600   | Unknown | None | Unknown | - |
 | Atari - Atari 7800 | Unknown | ProSystem.dat & 7800 BIOS (U).rom | Unknown | - |
 | Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
-| Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | - |                                  |
+| Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | - | - |
+| Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | - |
+| Cave Story | Unknown | None | Unknown | - |
+| Dinothawr  | Unknown | None | Unknown | - |
+| FFmpeg  | N/A | None | No | - |
 | Final Burn Alpha | [FBA v0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
+| GCE - Vectrex |No-Intro 2016-01-03 | None | Yes | - |
 | Id Software - Doom | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
-| Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | |
+|Lutro  | Unknown | None | Unknown | - |
+| Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | - |
 | [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | None | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | None | Yes | - |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | None | Yes | - |
@@ -36,19 +44,26 @@ Remember: since Linux is a case sensitive system, please name BIOS files exactly
 | NEC - PC-FX | Unknown | pcfx.bios | Unknown | - |
 | NEC - PCE-CD | syscard3.pce | PCE-CD BIOS | Unknown | - |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Unknown | Yes | - |
+|Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | None | Yes | - |
+| Nintendo - Game Boy Advance | No Intro 2016-01-03 | gba_bios.bin | Yes | |
+| Nintendo - Game Boy Color | No Intro 2016-01-03 | None | Yes | - |
 | Nintendo - Nintendo 64 |No-Intro 2016-01-03 | None | Yes | - |
 | Nintendo - Nintendo Entertainment System | No-Intro 2016-01-03 | disksys.rom | Yes | |
-| Nintendo - Game Boy Advance | No Intro 2016-01-03 | gba_bios.bin | Yes | |
-| Nintendo - Super Nintendo Entertainment System | No-Intro 2016-01-03 | |
+| Nintendo - Super Nintendo Entertainment System | No-Intro 2016-01-03 | Yes | - |
+| Nintendo - Virtual Boy  | No-Intro 2016-01-03 | Yes | - |
+| Quake | Unknown | None | Unknown | - |
+| Sega - 32X |No-Intro 2016-01-03 | None | Yes | - |
+| Sega - Game Gear | No-Intro 2016-01-013 | None | Yes | - |
+| Sega - Master System - Mark III  | No-Intro 2016-01-013 | None | Yes | - |
+| Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | None | Yes | - |
+| Sega - MegaCD (Japan) | Unknown |  bios_CD_J.bin | Unknown | - |
+| Sega - SegaCD (US) | Unknown |  bios_CD_U.bin | Unknown | -|
+| Sega - MegaCD (Europe) | Unknown |  bios_CD_E.bin | Unknown | - |
+| Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
+| SNK - NeoGeo | Unknown | neogeo.zip | Unknown | Place neogeo.zip next to your NeoGeo ROMs |
+| SNK - NeoGeo Pocket | Unknown | Unknown| Unknown | - |
 | Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | |
 | Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | |
 | Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | |
 | Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
-|Sega - 32X |No-Intro 2016-01-03 | None | Yes | - |
-|Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | None | Yes | - |
-| Sega - MegaCD (Japan) | Unknown |  bios_CD_J.bin | Unknown | - |
-| Sega -SegaCD (US) | Unknown |  bios_CD_U.bin | Unknown | -|
-| Sega - MegaCD (Europe) | Unknown |  bios_CD_E.bin | Unknown | - |
-| Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
-| SNK - NeoGeo | Unknown | neogeo.zip | Unknown | Place neogeo.zip next to your NeoGeo ROMs |
