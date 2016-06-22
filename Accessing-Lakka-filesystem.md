@@ -42,6 +42,7 @@ Generally speaking, Lakka will be able to connect to any home or small business 
 1. Select the properties tab labeled `Sharing` (note: this tab only appears if there is another network interface available, such as the Ethernet interface this process requires). Check 'Allow other computers to connect through this computer's Internet connection.`
 ![Enabling internet sharing](http://i.imgur.com/mtnEXgH.png)
 1. Connect the Ethernet cable between the Lakka system and the Windows 10 host
+![ethernet cable ends](https://upload.wikimedia.org/wikipedia/commons/b/ba/Cat_5.jpg)
 1. After a moment, you should be able to access the Lakka system via Samba by typing `\\lakka\` in the address bar in Windows Explorer
 ![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)
 
@@ -84,19 +85,10 @@ This method consists of mounting the SD card or USB drive where Lakka is install
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
 ### Direct attached access on a Windows host
-Windows doesn't support reading or writing ext4 partitions natively. You need to use a driver or an external program to copy the files.
-
-This page talks about 3 ways to accomplish that <http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/>.
-
-We have not tested any of these yet.
+Windows doesn't support reading or writing ext4 partitions natively. You need to use a driver or an external program to copy the files. This page talks about 3 ways to accomplish that <http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/>. We have not tested any of these yet.
 
 ### Direct attached access on an OS X host
-Mac OS X does not allow users to mount ext4 partitions natively. So here you have two choices:
-
-* The paid [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/)
-* The free [OSXFuse](http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/)
-
-We have not tested any of these yet.
+Mac OS X does not allow users to mount ext4 partitions natively. [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/) is paid software. [OSXFuse](http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/) is free software. We have not tested either of these yet.
 
 ### Using an external USB drive
 Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu.
