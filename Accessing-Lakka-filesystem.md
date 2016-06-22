@@ -35,7 +35,7 @@ Generally speaking, Lakka will be able to connect to any home or small business 
 1. Connect to the wifi network, if not already connected
 1. Open `Network and Internet` in the Settings console
 ![Settings console](http://i.imgur.com/j9FCAd1.png)
-1. Select `Change adapter settings`
+1. Select `Change adapter options`
 ![Change adapter settings](http://i.imgur.com/L5INQmS.png)
 1. Right-click on the wireless adapter which was connected to an access point in the first step and select `Properties`. This step will likely require administrative access to proceed.
 ![Selecting the active wireless adapter](http://i.imgur.com/8MrV6UO.png)
