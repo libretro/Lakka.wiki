@@ -33,13 +33,13 @@ Generally speaking, Lakka will be able to connect to any home or small business 
 *Note: This guide assumes that the host machine is running Windows 10 and has wifi access to a network with internet routing. It also assumes that the host has a wired Ethernet port and that an Ethernet patch cable is available. Variations on this scenario have not been tested yet, but readers are invited to edit this page with more comprehensive information.*
 
 1. Connect to the wifi network, if not already connected
-1. Open `Network and Internet` in the Settings console
+1. Open `Network & Internet` in the Settings console
 ![Settings console](http://i.imgur.com/j9FCAd1.png)
 1. Select `Change adapter options`
 ![Change adapter settings](http://i.imgur.com/L5INQmS.png)
 1. Right-click on the wireless adapter which was connected to an access point in the first step and select `Properties`. This step will likely require administrative access to proceed.
 ![Selecting the active wireless adapter](http://i.imgur.com/8MrV6UO.png)
-1. Select the properties tab labeled `Sharing` (note: this tab only appears if there is another network interface available, such as the Ethernet interface this process requires). Check 'Allow other computers to connect to the internet through this computer's Internet connection.`
+1. Select the properties tab labeled `Sharing` (note: this tab only appears if there is another network interface available, such as the Ethernet interface this process requires). Check 'Allow other computers to connect through this computer's Internet connection.`
 ![Enabling internet sharing](http://i.imgur.com/mtnEXgH.png)
 1. Connect the Ethernet cable between the Lakka system and the Windows 10 host
 1. After a moment, you should be able to access the Lakka system via Samba by typing `\\lakka\` in the address bar in Windows Explorer
