@@ -3,9 +3,9 @@ It is necessary to access the Lakka filesystem in order to accomplish tasks such
      * Network access
      * Attaching the Lakka drive to a host system running Windows, Linux, or OS X
 
-Accessing the Lakka filesystem, for example to transfer [BIOS and ROM images](ROMs-and-BIOSes), occurs in two overall phases: 1) access and 2) file transfer.
+Accessing the Lakka filesystem, for example to transfer [BIOS and ROM images](ROMs-and-BIOSes), occurs in two overall phases: access and file transfer.
 
-Lakka can be configured to use ROMs that are stored on a NAS server instead. This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/) and is also only recommended for those comfortable working in a Linux shell environment.
+Lakka can also be configured to use [ROMs that are served from a NAS](Serving-ROMs-from-a-NAS) for users which are comfortable working in a Linux shell environment.
 
 ## Filesystem layout
 The editable portions of the Lakka system can be found in the following folders. Note that these the only folders which are made accessible via SAMBA -- accessing other areas of the filesystem requires a different approach.
@@ -97,39 +97,3 @@ Mac OS X does not allow users to mount ext4 partitions natively. [Paragon's ExtF
 Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu. Please note that installing Lakka itself to an external USB hard drive is also an option.
 
 If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
-
-## Serving your ROMs from a NAS
-This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/).
-
-#### Mounting a Windows/CIFS/Samba share
-
-1. Create the mount point folder: `mkdir /storage/roms/nas`
-1. Create a script called **autostart.sh**: `nano /storage/.config/autostart.sh`
-1. Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
-1. Add this content, replacing placeholders with your share and login information:
-
-         \#!/bin/sh  
-         (sleep 5;   
-         mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  
-         )&
-
-1. Make the script executable: `chmod +x /storage/.config/autostart.sh`
-1. Execute the script `/storage/.config/autostart.sh` then wait 5 seconds
-1. Check that the mount was successful: `mount | grep cifs`
-1. If the mount was successful, the volume will be mounted automatically from now on at boot.
-
-#### Mounting an NFS share
-1. Create the mount point folder: `mkdir /storage/roms/nas`
-1. Create a script called **autostart.sh**: `nano /storage/.config/autostart.sh`
-1. Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
-1. Add this content, replacing placeholders with your share and login information:
-
-         \#!/bin/sh  
-         (sleep 5;   
-         mount -t nfs <IP Address>:/roms /storage/roms/nas -o nolock; 
-         )&
-
-1. Make the script executable: `chmod +x /storage/.config/autostart.sh`
-1. Execute the script `/storage/.config/autostart.sh` then wait 5 seconds
-1. Check that the mount was successful: `mount | grep nfs`
-1. If the mount was successful, the volume will be mounted automatically from now on at boot.
