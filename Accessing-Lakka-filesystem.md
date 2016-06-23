@@ -26,7 +26,8 @@ There are three routes available to access Lakka over a network connection. In o
 * Connecting the Lakka system to a router via a wifi in the Lakka system ([only recommended for those comfortable in the Linux commandline environment](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/)).
 
 ### Connecting the Lakka system to a router via a network patch cable
-Generally speaking, Lakka will be able to connect to any home or small business network through wired ethernet without any necessary configuration. Lakka will request an IP via DHCP and announces itself as "Lakka" via DNS on its host network.
+Generally speaking, Lakka will be able to connect to any home or small business network through wired ethernet without any necessary configuration. Lakka will request an IP via DHCP and announces itself as "Lakka" via DNS on its host network. Lakka can then be accessed via Samba by typing `\\lakka\` in the address bar of Windows Explorer, OS X Finder, and many Linux file browsers.
+![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)
 
 ### Network the Lakka system directly to a host PC
 #### Network Lakka to a Windows host
@@ -55,7 +56,7 @@ Coming soon.
 Coming soon.
 
 #### Connecting the Lakka system to a router via a wireless interface in the Lakka system
-Coming soon. Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
+[Learn more about activating Lakka's wifi support.](http://www.lakka.tv/doc/Network-settings/) Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
 
 ## Transferring files via a network connection
 ### Transferring files via Samba
