@@ -21,10 +21,10 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 
 | Manufacturer - Model | Validated set | BIOS | Playlist generator? | Additional information |
 |---|---|---|---|---|
-|2048   | Unknown | None | Unknown | - |
+| 2048   | Unknown | None | Unknown | - |
 | 3DO - 3DO | Unknown | panafz10.bin | Unknown | - |
-|Atari 2600   | Unknown | None | Unknown | - |
-| Atari - Atari 7800 | Unknown | ProSystem.dat & 7800 BIOS (U).rom | Unknown | - |
+| Atari - Atari 2600 | Unknown | None | Unknown | - |
+| Atari - Atari 7800 | No-Intro 2016-01-03| ProSystem.dat & 7800 BIOS (U).rom | No* | * The playlist generator for Atari 7800 is malfunctioning as of 6/23/16 |
 | Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
 | Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | - | - |
 | Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | - |
