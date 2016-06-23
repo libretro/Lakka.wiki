@@ -1,10 +1,10 @@
 ## Wired
 
-Lakka uses DHCP, so if you plug an ethernet wire in your board, it should automatically connect.
+Lakka uses DHCP, so if you attach your Lakka system to a wired switch or router it should automatically connect to the network and become available at the address "lakka." [Read more about directly networking a Lakka system to a host PC running Windows, OS X, or Linux](Accessing-Lakka-filesystem#network-access) without a router in the middle.
 
 ## Wifi
 
-For now, the graphical interface of RetroArch does not allow to change the network settings, you will have to use the [command line interface](Accessing-Lakka-command-line-interface).
+RetroArch does not have a graphical interface to change the network settings, requiring the [command line interface](Accessing-Lakka-command-line-interface).
 
 Connecting to the network requires the *conmannctl* command.
 First enable the wifi interface:
