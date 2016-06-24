@@ -77,6 +77,4 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | MD5 sum: 8dd7d5296a650fac7319bce665a6a53c |
 | Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | MD5 sum: 490f666e1afb15b7362b406ed1cea246 - rename scph5001.bin |
 | Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | MD5 sum: 32736f17079d0b2b7024407c39bd3050 - rename scph7003.bin |
-| Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed 
-within the system folder 
-inside a subfolder called PPSSPP.|
+| Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
