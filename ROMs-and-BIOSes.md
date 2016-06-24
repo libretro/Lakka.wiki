@@ -12,7 +12,18 @@ Please note: ClrMamePro and ROMVault are powerful, but also somewhat complex and
 The latest versions of Lakka feature a ROM scanning system to produce the playlists Lakka horizontal menu. Each ROM that is in a folder being scanned by the playlist generator is checked against a database of checksums of ROMs that are known to be good copies. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
 
 # BIOS images
-Some libretro cores require a system or "BIOS" image to work. BIOSes must be placed in the **system** folder on your Lakka Box. To learnhow to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
+Some libretro cores require a system or "BIOS" image to work. BIOSes must be placed in the **system** folder on your Lakka Box. For information on how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
+
+## Checking BIOS MD5 Sums
+
+### Linux
+TODO
+
+### Windows
+TODO
+
+### Mac
+TODO
 
 ## ROM and BIOS requirements table
 **Remember: Linux is a case sensitive system. Please name BIOS files and ROM folders exactly according to this table.**
@@ -63,7 +74,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
 | SNK - NeoGeo | Unknown | neogeo.zip | Unknown | Place neogeo.zip next to your NeoGeo ROMs |
 | SNK - NeoGeo Pocket | Unknown | Unknown| Unknown | - |
-| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | |
-| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | |
-| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | |
+| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | MD5 sum: 8dd7d5296a650fac7319bce665a6a53c |
+| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | MD5 sum: 490f666e1afb15b7362b406ed1cea246 - rename scph5001.bin |
+| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | MD5 sum: 32736f17079d0b2b7024407c39bd3050 - rename scph7003.bin |
 | Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
