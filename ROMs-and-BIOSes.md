@@ -55,7 +55,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | NEC - PC-FX | Unknown | pcfx.bios | Unknown | - |
 | NEC - PCE-CD | syscard3.pce | PCE-CD BIOS | Unknown | - |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Unknown | Yes | - |
-|Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
+| Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | None | Yes | - |
 | Nintendo - Game Boy Advance | No Intro 2016-01-03 | gba_bios.bin | Yes | |
 | Nintendo - Game Boy Color | No Intro 2016-01-03 | None | Yes | - |
