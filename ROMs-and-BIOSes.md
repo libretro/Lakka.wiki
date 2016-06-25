@@ -43,7 +43,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Dinothawr  | Unknown | None | Unknown | - |
 | FFmpeg  | N/A | None | No | - |
 | Final Burn Alpha | [FBA v0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
-| GCE - Vectrex |No-Intro 2016-01-03 | None | Yes | - |
+| GCE - Vectrex | No-Intro 2016-01-03 | None | Yes | - |
 | Id Software - Doom | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
 |Lutro  | Unknown | None | Unknown | - |
 | Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | - |
@@ -64,7 +64,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Nintendo - Super Nintendo Entertainment System | No-Intro 2016-01-03 | Yes | - |
 | Nintendo - Virtual Boy  | No-Intro 2016-01-03 | Yes | - |
 | Quake | Unknown | None | Unknown | - |
-| Sega - 32X |No-Intro 2016-01-03 | None | Yes | - |
+| Sega - 32X | No-Intro 2016-01-03 | None | Yes | - |
 | Sega - Game Gear | No-Intro 2016-01-013 | None | Yes | - |
 | Sega - Master System - Mark III  | No-Intro 2016-01-013 | None | Yes | - |
 | Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | None | Yes | - |
@@ -72,8 +72,8 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Sega - SegaCD (US) | Unknown |  bios_CD_U.bin | Unknown | -|
 | Sega - MegaCD (Europe) | Unknown |  bios_CD_E.bin | Unknown | - |
 | Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
-| SNK - NeoGeo | Unknown | neogeo.zip | Unknown | Place neogeo.zip next to your NeoGeo ROMs |
-| SNK - NeoGeo Pocket | Unknown | Unknown| Unknown | - |
+| SNK - Neo Geo Pocket | No-Intro 2016-01-013 | None | Yes | - |
+| SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| None | Yes | - |
 | Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | MD5sum: `8dd7d5296a650fac7319bce665a6a53c` |
 | Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | MD5sum: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
 | Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | MD5sum: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
