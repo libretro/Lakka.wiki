@@ -37,7 +37,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Atari - Atari 2600 | Unknown | None | Unknown | - |
 | Atari - Atari 7800 | No-Intro 2016-01-03| ProSystem.dat & 7800 BIOS (U).rom | No* | * The playlist generator for Atari 7800 is malfunctioning as of 6/23/16 |
 | Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
-| Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | - | - |
+| Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | - | BIOS MD5sum: `fcd403db69f54290b51035d82f835e7b` |
 | Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | - |
 | Cave Story | Unknown | None | Unknown | - |
 | Dinothawr  | Unknown | None | Unknown | - |
@@ -73,9 +73,9 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Sega - MegaCD (Europe) | Unknown |  bios_CD_E.bin | Unknown | - |
 | Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | None | Yes | - |
-| SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| None | Yes | - |
-| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | MD5sum: `8dd7d5296a650fac7319bce665a6a53c` |
-| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | MD5sum: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
-| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | MD5sum: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
+| SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| None | Yes | - | 
+| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | BIOS MD5sum: `8dd7d5296a650fac7319bce665a6a53c` |
+| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | BIOS MD5sum: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
+| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | BIOS MD5sum: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
 | Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
 
