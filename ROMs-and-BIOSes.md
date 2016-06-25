@@ -22,11 +22,11 @@ Checking an MD5 checksum in Windows 10 is fairly straightforward, as Windows has
 
 | Action | Screenshot |
 |:---|:---|
-| 1. Select the BIOS file you would like to verify in Windows Explorer. This example uses a file which claims to be an Atari Lynx BIOS. | ![select the bios file in question](http://i.imgur.com/f1w2aBS.png) **[Click to enlarge](http://i.imgur.com/f1w2aBS.png)** |
-| 2. Right-click and then select `Properties`. Generally this option appears at the bottom of the right-click context menu. | ![right-click menu in Windows 10](http://i.imgur.com/6hsEVMx.png) **[Click to enlarge](http://i.imgur.com/6hsEVMx.png)**|
-| 3. Select the `Checksums` tab and locate the MD5 checksum. In this case the checksum of `fcd403db69f54290b51035d82f835e7b` is a match. | ![Windows 10 checksum calcuation](http://i.imgur.com/t0RnhGU.png) **[Click to enlarge](http://i.imgur.com/t0RnhGU.png)**|
-| 4. Rename the BIOS file to match the table below, being sure to match the case. Sometimes Windows makes it difficult to see or change the file extension -- be sure that the extension is also correct. | ![renaming BIOS to match the table](http://i.imgur.com/mHKriov.png) **[Click to enlarge](http://i.imgur.com/mHKriov.png)**|
-| 5. Transfer the BIOS image into the Lakka `system` folder so it can be used to load the corresponding libretro emulator core. | ![copy BIOS images to the system folder](http://i.imgur.com/DOBSwZA.png) **[Click to enlarge](http://i.imgur.com/DOBSwZA.png)**|
+| 1. Select the BIOS file you would like to verify in Windows Explorer. This example uses a file which claims to be an Atari Lynx BIOS. | [![Select the BIOS file in question](http://i.imgur.com/f1w2aBS.png)](http://i.imgur.com/f1w2aBS.png) |
+| 2. Right-click and then select `Properties`. Generally this option appears at the bottom of the right-click context menu. | [![Right-click context menu in Windows 10 explorer](http://i.imgur.com/6hsEVMx.png)](http://i.imgur.com/6hsEVMx.png) |
+| 3. Select the `Checksums` tab and locate the MD5 checksum. In this case the checksum of `fcd403db69f54290b51035d82f835e7b` is a match. | [![Windows 10 checksum calcuation](http://i.imgur.com/t0RnhGU.png)] (http://i.imgur.com/t0RnhGU.png) |
+| 4. Rename the BIOS file to match the table below, being sure to match the case. Sometimes Windows makes it difficult to see or change the file extension -- be sure that the extension is also correct. | [![renaming BIOS to match the table](http://i.imgur.com/mHKriov.png)](http://i.imgur.com/mHKriov.png)|
+| 5. Transfer the BIOS image into the Lakka `system` folder so it can be used to load the corresponding libretro emulator core. | [![copy BIOS images to the system folder](http://i.imgur.com/DOBSwZA.png)](http://i.imgur.com/DOBSwZA.png) |
 
 
 ### Linux
