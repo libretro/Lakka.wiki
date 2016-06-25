@@ -14,7 +14,7 @@ The latest versions of Lakka feature a ROM scanning system to produce the playli
 # BIOS images
 Some libretro cores require a system or "BIOS" image to work. BIOSes must be placed in the **system** folder on your Lakka Box. For information on how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
 
-## Verifying BIOS MD5 Sums
+## Verifying BIOS MD5 checksums
 In order to ensure that you are using the correct BIOS file for a given system, we recommend verifying the MD5 checksum of a BIOS image against the official MD5 checksums listed in the directory below.
 
 ### Windows 10
@@ -27,7 +27,6 @@ Checking an MD5 checksum in Windows 10 is fairly straightforward, as Windows has
 | 3. Select the `Checksums` tab and locate the MD5 checksum. In this case the checksum of `fcd403db69f54290b51035d82f835e7b` is a match. | [![Windows 10 checksum calcuation](http://i.imgur.com/t0RnhGU.png)] (http://i.imgur.com/t0RnhGU.png) |
 | 4. Rename the BIOS file to match the table below, being sure to match the case. Sometimes Windows makes it difficult to see or change the file extension -- be sure that the extension is also correct. | [![renaming BIOS to match the table](http://i.imgur.com/mHKriov.png)](http://i.imgur.com/mHKriov.png)|
 | 5. Transfer the BIOS image into the Lakka `system` folder so it can be used to load the corresponding libretro emulator core. | [![copy BIOS images to the system folder](http://i.imgur.com/DOBSwZA.png)](http://i.imgur.com/DOBSwZA.png) |
-
 
 ### Linux
 TODO
@@ -52,7 +51,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Cave Story | Unknown | None | Unknown | - |
 | Dinothawr  | Unknown | None | Unknown | - |
 | FFmpeg  | N/A | None | No | - |
-| Final Burn Alpha | [FBA v0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
+| Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
 | GCE - Vectrex | No-Intro 2016-01-03 | None | Yes | - |
 | Id Software - Doom | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
 |Lutro  | Unknown | None | Unknown | - |
