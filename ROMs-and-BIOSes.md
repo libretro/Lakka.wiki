@@ -54,7 +54,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | FFmpeg  | N/A | No | - |
 | Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | - |
 | GCE - Vectrex | No-Intro 2016-01-03 | Yes | - |
-| Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` Store prboom.wad next to the Doom WADs |
+| Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 |Lutro  | Unknown | Unknown | - |
 | Magnavox - Odyssey2 | No-Intro 2016-01-03 | Yes | BIOS name: `o2rom.bin` MD5: `562d5ebf9e030a40d6fabfc2f33139fd`|
 | [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
