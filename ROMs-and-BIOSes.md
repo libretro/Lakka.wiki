@@ -53,6 +53,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Cave Story | Unknown | None | Unknown | - |
 | Commodore - Amiga | No-Intro 2016-01-03 | Yes | - |
 | Dinothawr  | Unknown | None | Unknown | - |
+| DOS | N/A | None | No | DOSBox libretro core |
 | FFmpeg  | N/A | None | No | - |
 | Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
 | GCE - Vectrex | No-Intro 2016-01-03 | None | Yes | - |
