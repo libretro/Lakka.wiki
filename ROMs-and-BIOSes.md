@@ -64,7 +64,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | syscard.pce| Yes | - |
 | NEC - Super Grafx |No-Intro 2016-01-03 | Unknown | Yes | - |
 | NEC - PC-FX | Unknown | pcfx.bios | Unknown | - |
-| NEC - TurboGrafx-CD / PC Engine-CD | Unknown  | syscard3.pce | Unknown | - |
+| NEC - TurboGrafx-CD / PC Engine-CD | Unknown  | syscard3.pce | Unknown | BIOS MD5sum: `ff1a674273fe3540ccef576376407d1d` |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Unknown | Yes | - |
 | Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | None | Yes | - |
