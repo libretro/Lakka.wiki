@@ -12,7 +12,7 @@ Please note: ClrMamePro and ROMVault are powerful, but also somewhat complex and
 The latest versions of Lakka feature a ROM scanning system to produce the playlists Lakka horizontal menu. Each ROM that is in a folder being scanned by the playlist generator is checked against a database of checksums of ROMs that are known to be good copies. [Read more about the playlist file format](http://www.lakka.tv/doc/Playlists/).
 
 # BIOS images
-Some libretro cores require a system or "BIOS" image to work. BIOSes must be placed in the **system** folder on your Lakka Box. For information on how to access the Lakka filesystem, check [this link](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/).
+Some libretro cores require a system or "BIOS" image to work. [BIOS images must be placed in the **system** folder of your Lakka installation](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). The "BIOS and other notes" column [in the table below](ROMs-and-BIOSes#rom-and-bios-requirements-table) includes information about how to configure systems which require BIOS images for emulation.
 
 ## Verifying BIOS MD5 checksums
 In order to ensure that you are using the correct BIOS file for a given system, we recommend verifying the MD5 checksum of a BIOS image against the official MD5 checksums listed in the directory below.
@@ -35,9 +35,7 @@ TODO
 TODO
 
 ## ROM and BIOS requirements table
-**Remember: Linux is a case sensitive system. Please name BIOS files and ROM folders exactly according to this table.**
-
-The table uses the same "Manufacturer - Model" format that should be used as the folder name for the corresponding game ROMs for the system, as a subfolder within Lakka's primary `roms` folder. [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
+**Remember: Linux is a case sensitive system. Please name BIOS files and ROM folders exactly according to this table.** [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
 
 | System | Validated DAT | Playlist support | Bios and other notes |
 |---|---|---|---|---|
@@ -52,7 +50,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Cave Story | Unknown | Unknown | - |
 | Dinothawr  | Unknown | Unknown | - |
 | FFmpeg  | N/A | No | - |
-| Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | - |
+| Final Burn Alpha 0.2.97.38 | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | - |
 | GCE - Vectrex | No-Intro 2016-01-03 | Yes | - |
 | Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 |Lutro  | Unknown | Unknown | - |
