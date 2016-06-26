@@ -39,53 +39,53 @@ TODO
 
 The table uses the same "Manufacturer - Model" format that should be used as the folder name for the corresponding game ROMs for the system, as a subfolder within Lakka's primary `roms` folder. [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
 
-| System | Validated DAT | BIOS | Playlist support | Notes |
+| System | Validated DAT | Playlist support | Bios and other notes |
 |---|---|---|---|---|
-| 2048   | Unknown | None | Unknown | - |
-| 3DO - 3DO | Unknown | panafz10.bin | Unknown | - |
-| Atari - Atari 2600 | Unknown | None | Unknown | - |
+| 2048   | Unknown | Unknown | - |
+| 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: Unknown |
+| Atari - Atari 2600 | None | Unknown | - |
 | Atari - Atari 7800 | No-Intro 2016-01-03| None | Yes | - |
-| Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
-| Atari - Lynx | No-Intro 2016-01-03 | None | Yes | - |
+| Atari - Jaguar |No-Intro 2016-01-03 | Yes | - |
+| Atari - Lynx | No-Intro 2016-01-03 | Yes | - |
 | Bandai - WonderSwan | No-Intro 2016-01-03 | Yes | - |
 | Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | - |
-| Cave Story | Unknown | None | Unknown | - |
-| Dinothawr  | Unknown | None | Unknown | - |
-| FFmpeg  | N/A | None | No | - |
-| Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
-| GCE - Vectrex | No-Intro 2016-01-03 | None | Yes | - |
-| Id Software - Doom | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
-|Lutro  | Unknown | None | Unknown | - |
-| Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | BIOS MD5sum: `562d5ebf9e030a40d6fabfc2f33139fd`|
-| [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | None | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
-| Microsoft - MSX | No-Intro 2016-01-03 | None | Yes | - |
-| Microsoft - MSX 2 | No-Intro 2016-01-03 | None | Yes | - |
-| NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | None | Yes | - |
-| NEC - Super Grafx |No-Intro 2016-01-03 | None | Yes | - |
-| NEC - PC-FX | Unknown | pcfx.bios | Unknown | - |
-| Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Unknown | Yes | - |
-| Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
-| Nintendo - Game Boy |No-Intro 2016-01-03 | None | Yes | - |
-| Nintendo - Game Boy Advance | No Intro 2016-01-03 | gba_bios.bin | Yes | |
-| Nintendo - Game Boy Color | No Intro 2016-01-03 | None | Yes | - |
-| Nintendo - Nintendo 64 |No-Intro 2016-01-03 | None | Yes | - |
-| Nintendo - Nintendo Entertainment System | No-Intro 2016-01-03 | disksys.rom | Yes | |
+| Cave Story | Unknown | Unknown | - |
+| Dinothawr  | Unknown | Unknown | - |
+| FFmpeg  | N/A | No | - |
+| Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | - |
+| GCE - Vectrex | No-Intro 2016-01-03 | Yes | - |
+| Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` Store prboom.wad next to the Doom WADs |
+|Lutro  | Unknown | Unknown | - |
+| Magnavox - Odyssey2 | No-Intro 2016-01-03 | Yes | BIOS name: `o2rom.bin` MD5: `562d5ebf9e030a40d6fabfc2f33139fd`|
+| [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
+| Microsoft - MSX | No-Intro 2016-01-03 | Yes | - |
+| Microsoft - MSX 2 | No-Intro 2016-01-03 | Yes | - |
+| NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | Yes | - |
+| NEC - Super Grafx |No-Intro 2016-01-03 | Yes | - |
+| NEC - PC-FX | Unknown | Unknown | BIOS name: `pcfx.bios` MD5: unknown |
+| Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Yes | - |
+| Nintendo - Nintendo DS |No-Intro 2016-01-03 | Yes | - |      
+| Nintendo - Game Boy |No-Intro 2016-01-03 | Yes | - |
+| Nintendo - Game Boy Advance | No Intro 2016-01-03 | Yes | BIOS name: `gba_bios.bin` MD5: unknown|
+| Nintendo - Game Boy Color | No Intro 2016-01-03 | Yes | - |
+| Nintendo - Nintendo 64 |No-Intro 2016-01-03 | Yes | - |
+| Nintendo - Nintendo Entertainment System | No-Intro 2016-01-03 | Yes | BIOS name: `disksys.rom` MD5: unknown |
 | Nintendo - Super Nintendo Entertainment System | No-Intro 2016-01-03 | Yes | - |
 | Nintendo - Virtual Boy  | No-Intro 2016-01-03 | Yes | - |
-| Quake | Unknown | None | Unknown | - |
-| Phillips - Videopac+ | No-Intro 2016-01-03? | o2rom.bin? | Yes | Same as Magnavox Oddessy2? |
-| Sega - 32X | No-Intro 2016-01-03 | None | Yes | - |
-| Sega - Game Gear | No-Intro 2016-01-013 | None | Yes | - |
-| Sega - Master System - Mark III  | No-Intro 2016-01-013 | None | Yes | - |
-| Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | None | Yes | - |
-| Sega - MegaCD (Japan) | Unknown |  bios_CD_J.bin | Unknown | - |
-| Sega - SegaCD (US) | Unknown |  bios_CD_U.bin | Unknown | -|
-| Sega - MegaCD (Europe) | Unknown |  bios_CD_E.bin | Unknown | - |
-| Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
+| Quake | Unknown | Unknown | - |
+| Phillips - Videopac+ | No-Intro 2016-01-03? | Yes | o2rom.bin? Same as Magnavox Oddessy2? |
+| Sega - 32X | No-Intro 2016-01-03 | Yes | - |
+| Sega - Game Gear | No-Intro 2016-01-013 | Yes | - |
+| Sega - Master System - Mark III  | No-Intro 2016-01-013 | Yes | - |
+| Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | Yes | - |
+| Sega - MegaCD (Japan) | Unknown |  Unknown | BIOS name: `bios_CD_J.bin` MD5: unknown |
+| Sega - SegaCD (US) | Unknown | Unknown | BIOS name: `bios_CD_U.bin` MD5: unknown |
+| Sega - MegaCD (Europe) | Unknown |  Unknown | BIOS name: `bios_CD_E.bin` MD5: unknown |
+| Sega - Saturn | Unknown | Unknown | BIOS name: `saturn_bios.bin` MD5: unknown |
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | None | Yes | - |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| None | Yes | - | 
-| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | BIOS MD5sum: `8dd7d5296a650fac7319bce665a6a53c` |
-| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | BIOS MD5sum: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
-| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | BIOS MD5sum: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
-| Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
+| Sony - PlayStation (Japan) | Unknown | Unknown | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
+| Sony - PlayStation (US) | Unknown | Unknown | BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
+| Sony - PlayStation (Europe) | Unknown | Unknown | BIOS name: `scph5502.bin` MD5: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
+| Sony - PlayStation Portable | Unknown | Unknown | BIOS name: `ppge_atlas.zim` MD5: unknown [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
 
