@@ -56,7 +56,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | GCE - Vectrex | No-Intro 2016-01-03 | None | Yes | - |
 | Id Software - Doom | Unknown | prboom.wad | Unknown | Store prboom.wad next to your Doom WADs    |
 |Lutro  | Unknown | None | Unknown | - |
-| Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | - |
+| Magnavox - Odyssey2 | No-Intro 2016-01-03 | o2rom.bin | Yes | BIOS MD5sum: `562d5ebf9e030a40d6fabfc2f33139fd`|
 | [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | None | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | None | Yes | - |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | None | Yes | - |
@@ -85,8 +85,8 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | None | Yes | - |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| None | Yes | - | 
-| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | BIOS MD5sum: **8dd7d5296a650fac7319bce665a6a53c** |
-| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | BIOS MD5sum: **490f666e1afb15b7362b406ed1cea246** - rename from scph5001.bin |
-| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | BIOS MD5sum: **32736f17079d0b2b7024407c39bd3050** rename from scph7003.bin |
+| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | BIOS MD5sum: `8dd7d5296a650fac7319bce665a6a53c` |
+| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | BIOS MD5sum: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
+| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | BIOS MD5sum: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
 | Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
 
