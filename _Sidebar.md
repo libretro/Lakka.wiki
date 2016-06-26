@@ -36,6 +36,7 @@
  * [Recording and streaming]
  * [Shaders](Shaders)
  * [Achievements](Achievements)
+ * [Serving ROMs from a NAS](Serving-ROMs-from-a-NAS)
 
 ## Hardware specific tips
 
