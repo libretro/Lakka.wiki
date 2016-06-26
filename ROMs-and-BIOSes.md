@@ -44,14 +44,13 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | 2048   | Unknown | None | Unknown | - |
 | 3DO - 3DO | Unknown | panafz10.bin | Unknown | - |
 | Atari - Atari 2600 | Unknown | None | Unknown | - |
-| Atari - Atari 7800 | No-Intro 2016-01-03| ProSystem.dat & 7800 BIOS (U).rom | No* | * The playlist generator for Atari 7800 is malfunctioning as of 6/23/16 |
+| Atari - Atari 7800 | No-Intro 2016-01-03| None | Yes | - |
 | Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
-| Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | BIOS MD5sum: `fcd403db69f54290b51035d82f835e7b` |
+| Atari - Lynx | No-Intro 2016-01-03 | None | Yes | - |
 | Bandai - WonderSwan | No-Intro 2016-01-03 | Yes | - |
 | Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | - |
 | Cave Story | Unknown | None | Unknown | - |
 | Dinothawr  | Unknown | None | Unknown | - |
-| DOS | N/A | None | No | DOSBox libretro core |
 | FFmpeg  | N/A | None | No | - |
 | Final Burn Alpha | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | None | Yes | - |
 | GCE - Vectrex | No-Intro 2016-01-03 | None | Yes | - |
