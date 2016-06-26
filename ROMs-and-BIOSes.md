@@ -77,6 +77,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Nintendo - Super Nintendo Entertainment System | No-Intro 2016-01-03 | Yes | - |
 | Nintendo - Virtual Boy  | No-Intro 2016-01-03 | Yes | - |
 | Quake | Unknown | None | Unknown | - |
+| Phillips - Videopac+ | No-Intro 2016-01-03 | o2rom.bin? | Yes | Same as Magnavox Oddessy2? |
 | Sega - 32X | No-Intro 2016-01-03 | None | Yes | - |
 | Sega - Game Gear | No-Intro 2016-01-013 | None | Yes | - |
 | Sega - Master System - Mark III  | No-Intro 2016-01-013 | None | Yes | - |
