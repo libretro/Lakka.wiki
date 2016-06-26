@@ -61,7 +61,7 @@ TODO
 | NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | Yes | N/A |
 | NEC - Super Grafx |No-Intro 2016-01-03 | Yes | N/A |
 | NEC - PC-FX | Unknown | Unknown | BIOS name: `pcfx.bios` MD5: unknown |
-| Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Yes | BIOS name: `disksys.rom` `MD5: ca30b50f880eb660a320674ed365ef7a` |
+| Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Yes | BIOS name: `disksys.rom` MD5: `ca30b50f880eb660a320674ed365ef7a` |
 | Nintendo - Nintendo DS |No-Intro 2016-01-03 | Yes | N/A |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | Yes | N/A |
 | Nintendo - Game Boy Advance | No Intro 2016-01-03 | Yes | BIOS name: `gba_bios.bin` MD5: unknown|
