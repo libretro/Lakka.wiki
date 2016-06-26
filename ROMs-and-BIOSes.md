@@ -63,7 +63,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | syscard.pce| Yes | - |
 | NEC - Super Grafx |No-Intro 2016-01-03 | Unknown | Yes | - |
 | NEC - PC-FX | Unknown | pcfx.bios | Unknown | - |
-| NEC - TurboGrafx-CD / PC Engine-CD | Unknown  | syscard3.pce | Unknown | BIOS MD5sum: `ff1a674273fe3540ccef576376407d1d` |
+| NEC - TurboGrafx-CD / PC Engine-CD | Unknown  | syscard3.pce | Unknown | BIOS MD5sum: **ff1a674273fe3540ccef576376407d1d** |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Unknown | Yes | - |
 | Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | None | Yes | - |
@@ -85,8 +85,8 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Sega - Saturn | Unknown | saturn_bios.bin | Unknown | - |
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | None | Yes | - |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| None | Yes | - | 
-| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | BIOS MD5sum: `8dd7d5296a650fac7319bce665a6a53c` |
-| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | BIOS MD5sum: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
-| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | BIOS MD5sum: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
+| Sony - PlayStation (Japan) | Unknown | scph5500.bin | Unknown | BIOS MD5sum: **8dd7d5296a650fac7319bce665a6a53c** |
+| Sony - PlayStation (US) | Unknown | scph5501.bin | Unknown | BIOS MD5sum: **490f666e1afb15b7362b406ed1cea246** - rename from scph5001.bin |
+| Sony - PlayStation (Europe) | Unknown | scph5502.bin | Unknown | BIOS MD5sum: **32736f17079d0b2b7024407c39bd3050** rename from scph7003.bin |
 | Sony - PlayStation Portable | Unknown | [ppge_altas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) | Unknown | [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
 
