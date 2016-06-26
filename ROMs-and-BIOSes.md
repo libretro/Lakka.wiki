@@ -61,10 +61,10 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | None | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | None | Yes | - |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | None | Yes | - |
-| NEC - PC Engine - TurboGrafx 16 |No-Intro 2016-01-03 | syscard.pce| Yes | - |
+| NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | syscard.pce| Yes | - |
 | NEC - Super Grafx |No-Intro 2016-01-03 | Unknown | Yes | - |
 | NEC - PC-FX | Unknown | pcfx.bios | Unknown | - |
-| NEC - PCE-CD | syscard3.pce | PCE-CD BIOS | Unknown | - |
+| NEC - TurboGrafx-CD / PC Engine-CD | Unknown  | syscard3.pce | Unknown | - |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Unknown | Yes | - |
 | Nintendo - Nintendo DS |No-Intro 2016-01-03 | None | Yes | - |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | None | Yes | - |
