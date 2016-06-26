@@ -48,6 +48,7 @@ The table uses the same "Manufacturer - Model" format that should be used as the
 | Atari - Jaguar |No-Intro 2016-01-03 | None | Yes | - |
 | Atari - Lynx | No-Intro 2016-01-03 | lynxboot.img | Yes | BIOS MD5sum: `fcd403db69f54290b51035d82f835e7b` |
 | Atari - Atari ST | No-Intro 2016-01-03 | None | Yes | - |
+| Bandai - WonderSwan | No-Intro 2016-01-03 | Yes | - |
 | Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | - |
 | Cave Story | Unknown | None | Unknown | - |
 | Dinothawr  | Unknown | None | Unknown | - |
