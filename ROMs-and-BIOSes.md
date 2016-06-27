@@ -41,7 +41,7 @@ TODO
 |---|---|---|---|---|
 | 2048   | Unknown | Unknown | N/A |
 | 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: Unknown |
-| Atari - 2600 | None | Unknown | N/A |
+| Atari - 2600 | None | Unknown | The Atarimania "Atari 2600 VCS ROM Collection" has been shown to work well with this emulator, although there is currently no automatic playlist support in Lakka. |
 | Atari - 7800 | No-Intro 2016-01-03| Yes | N/A |
 | Atari - Jaguar |No-Intro 2016-01-03 | Yes | N/A |
 | Atari - Lynx | No-Intro 2016-01-03 | Yes | N/A |
