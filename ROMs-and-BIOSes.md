@@ -41,8 +41,8 @@ TODO
 |---|---|---|---|---|
 | 2048   | Unknown | Unknown | N/A |
 | 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: Unknown |
-| Atari - Atari 2600 | None | Unknown | N/A |
-| Atari - Atari 7800 | No-Intro 2016-01-03| Yes | N/A |
+| Atari - 2600 | None | Unknown | N/A |
+| Atari - 7800 | No-Intro 2016-01-03| Yes | N/A |
 | Atari - Jaguar |No-Intro 2016-01-03 | Yes | N/A |
 | Atari - Lynx | No-Intro 2016-01-03 | Yes | N/A |
 | Bandai - WonderSwan | No-Intro 2016-01-03 | Yes | N/A |
@@ -50,7 +50,7 @@ TODO
 | Cave Story | Unknown | Unknown | N/A |
 | Dinothawr  | Unknown | Unknown | N/A |
 | FFmpeg  | N/A | No | N/A |
-| Final Burn Alpha 0.2.97.38 | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | N/A |
+| Final Burn Alpha 0.2.97.38 | [FB Alpha 0.2.97.38](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | Copy the `roms` folder from the FB Alpha ROM set to the Lakka `roms` folder. Rename this new FB Alpha folder `FB Alpha 0.2.97.38` |
 | GCE - Vectrex | No-Intro 2016-01-03 | Yes | N/A |
 | Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 |Lutro  | Unknown | Unknown | N/A |
