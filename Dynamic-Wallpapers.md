@@ -16,7 +16,7 @@ Currently, three wallpaper themes are provided in the default installation of La
 
 1. From within Lakka's wallpaper directory configuration menu, navigate to the `tmp` folder, then navigate to `assets`, followed by `wallpapers`.
 1. Select the theme you would like to use, for example `bichromatic pads`, by entering the corresponding folder.
-1. Enter the subfolder labelled for its image resolution, for example `1440x90`.
+1. Enter the subfolder labelled for its image resolution, for example `1440x900`.
 1. Select `<Use this directory>`
 1. Save your current RetroArch configuration
 1. Quit RetroArch to initiate RetroArch reloading the configuration file
