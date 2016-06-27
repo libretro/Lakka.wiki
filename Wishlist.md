@@ -9,7 +9,7 @@ Important:
  * Wireless XBOX360 controller
  * <strike>XBOX One Controller</strike>
  * Steam Controller
- * <strike8bitdo zero</strike>
+ * <strike>8bitdo zero</strike>
 
 Less important:
 
