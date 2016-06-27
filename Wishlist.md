@@ -4,12 +4,12 @@ Important:
 
  * <strike>Raspberry Pi 3</strike>
  * SolidRun Hummingboard (Mine is broken)
- * DualShock 4 from Sony
+ * <strike>DualShock 4 from Sony</strike>
  * An ATI graphic card
  * Wireless XBOX360 controller
- * XBOX One Controller
+ * <strike>XBOX One Controller</strike>
  * Steam Controller
- * 8bitdo zero
+ * <strike8bitdo zero</strike>
 
 Less important:
 
