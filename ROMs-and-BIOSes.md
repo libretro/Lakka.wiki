@@ -37,7 +37,7 @@ TODO
 ## ROM and BIOS requirements table
 **Remember: Linux is a case sensitive system. Please name BIOS files and ROM folders exactly according to this table.** [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
 
-| System | Validated DAT | Playlist support | Bios and other notes |
+| System | Validated DAT | Playlist support | BIOS and other notes |
 |---|---|---|---|---|
 | 2048   | Unknown | Unknown | N/A |
 | 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: Unknown |
@@ -79,7 +79,7 @@ TODO
 | Sega - MegaCD (Japan) | Unknown |  Unknown | BIOS name: `bios_CD_J.bin` MD5: unknown |
 | Sega - SegaCD (US) | Unknown | Unknown | BIOS name: `bios_CD_U.bin` MD5: unknown |
 | Sega - MegaCD (Europe) | Unknown |  Unknown | BIOS name: `bios_CD_E.bin` MD5: unknown |
-| Sega - Saturn | Unknown | Unknown | BIOS name: `saturn_bios.bin` MD5: unknown |
+| Sega - Saturn | Unknown | No | N/A |
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | Yes | N/A |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| Yes | N/A | 
 | Sony - PlayStation (Japan) | Unknown | Unknown | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
