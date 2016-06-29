@@ -20,11 +20,11 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | System | Validated DAT | Playlist support | BIOS and other notes |
 |---|---|---|---|---|
 | 2048   | Unknown | Unknown | N/A |
-| 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: Unknown |
+| 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: `unknown`|
 | Atari - 2600 | None | Unknown | The Atarimania "Atari 2600 VCS ROM Collection" has been shown to work well with this emulator, although there is currently no automatic playlist support in Lakka. |
 | Atari - 7800 | No-Intro 2016-01-03| Yes | N/A |
 | Atari - Jaguar |No-Intro 2016-01-03 | Yes | N/A |
-| Atari - Lynx | No-Intro 2016-01-03 | Yes | N/A |
+| Atari - Lynx | No-Intro 2016-01-03 | Yes | BIOS name: `lynxboot.img` MD5:`FCD403DB69F54290B51035D82F835E7B` |
 | Bandai - WonderSwan | No-Intro 2016-01-03 | Yes | N/A |
 | Bandai - WonderSwan Color | No-Intro 2016-01-03 | Yes | N/A |
 | Cave Story | Unknown | Unknown | N/A |
@@ -60,10 +60,10 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Sega - SegaCD (US) | Unknown | Unknown | BIOS name: `bios_CD_U.bin` MD5: unknown |
 | Sega - MegaCD (Europe) | Unknown |  Unknown | BIOS name: `bios_CD_E.bin` MD5: unknown |
 | Sega - Saturn | Unknown | No | N/A |
+| Sony - PlayStation (Japan) | Unknown | Unknown | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
+| Sony - PlayStation (US) | Unknown | Unknown | BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` |
+| Sony - PlayStation (Europe) | Unknown | Unknown | BIOS name: `scph5502.bin` MD5: `32736f17079d0b2b7024407c39bd3050` - rename from scph7003.bin |
+| Sony - PlayStation Portable | Unknown | Unknown | BIOS name: `ppge_atlas.zim` MD5: `unknown` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP.|
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | Yes | N/A |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| Yes | N/A | 
-| Sony - PlayStation (Japan) | Unknown | Unknown | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
-| Sony - PlayStation (US) | Unknown | Unknown | BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
-| Sony - PlayStation (Europe) | Unknown | Unknown | BIOS name: `scph5502.bin` MD5: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
-| Sony - PlayStation Portable | Unknown | Unknown | BIOS name: `ppge_atlas.zim` MD5: unknown ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP.|
 
