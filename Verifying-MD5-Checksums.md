@@ -1,5 +1,5 @@
 ## Verifying BIOS MD5 checksums
-In order to ensure that you are using the correct BIOS file for a given system, we recommend verifying the MD5 checksum of a BIOS image against [the official MD5 checksums listed in the ROMs and BIOSes table](ROMs-and-BIOSes#ROM and BIOS requirements table).
+In order to ensure that you are using the correct BIOS file for a given system, we recommend verifying the MD5 checksum of a BIOS image against [the official MD5 checksums listed in the ROMs and BIOSes table](ROMs-and-BIOSes#rom-and-bios-requirements-table).
 
 ### Windows 10
 Checking an MD5 checksum in Windows 10 is fairly straightforward, as Windows has integrated a checksum tool into its file property dialog.
