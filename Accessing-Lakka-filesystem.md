@@ -34,7 +34,7 @@ Generally speaking, Lakka will be able to connect to any home or small business 
 | If the Lakka system is connected to the local network via a wired Ethernet cable, Lakka can usually be accessed via Samba simply by typing `\\lakka\` in the address bar of Windows Explorer, OS X Finder, and many Linux file browsers. **If this is the case for your installation, proceed to [transferring files via a network connection](Accessing-Lakka-filesystem#transferring-files-via-a-network-connection)** | [![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)](http://i.imgur.com/kYaammP.png) |
 
 ### Network the Lakka system directly to a host PC
-#### Network Lakka to a Windows 10 host
+#### Network Lakka to a Windows 10 host with internet connectivity
 *Note: This guide assumes that the host machine has a wifi connection to a network with internet access. It also assumes that the host machine has a wired Ethernet port and that an Ethernet patch cable is available to connect the Windows host to the Lakka system.*
 
 | Action | Screenshot |
