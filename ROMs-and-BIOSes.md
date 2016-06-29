@@ -55,7 +55,7 @@ TODO
 | Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 |Lutro  | Unknown | Unknown | N/A |
 | Magnavox - Odyssey2 | No-Intro 2016-01-03 | Yes | BIOS name: `o2rom.bin` MD5: `562d5ebf9e030a40d6fabfc2f33139fd`|
-| [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | [Progetto-SNAPS MAME 0.78](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
+| [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | Progetto-SNAPS MAME 0.78 | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | Yes | N/A |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | Yes | N/A |
 | NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | Yes | N/A |
@@ -85,5 +85,5 @@ TODO
 | Sony - PlayStation (Japan) | Unknown | Unknown | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
 | Sony - PlayStation (US) | Unknown | Unknown | BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` - rename from scph5001.bin |
 | Sony - PlayStation (Europe) | Unknown | Unknown | BIOS name: `scph5502.bin` MD5: `32736f17079d0b2b7024407c39bd3050` rename from scph7003.bin |
-| Sony - PlayStation Portable | Unknown | Unknown | BIOS name: `ppge_atlas.zim` MD5: unknown [ppge_atlas.zim](https://github.com/lakkatv/libretro-ppsspp/blob/master/assets/ppge_atlas.zim) must be placed within the system folder inside a subfolder called PPSSPP.|
+| Sony - PlayStation Portable | Unknown | Unknown | BIOS name: `ppge_atlas.zim` MD5: unknown ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP.|
 
