@@ -38,13 +38,13 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | Progetto-SNAPS MAME 0.78 | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | Yes | N/A |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | Yes | N/A |
-| NEC - PC Engine - TurboGrafx 16 | No-Intro 2016-01-03 | Yes | N/A |
-| NEC - Super Grafx |No-Intro 2016-01-03 | Yes | N/A |
+| NEC - TurboGrafx 16 (PC-Engine) | No-Intro 2016-01-03 | Yes | Bios name:`syscard3.pce` MD5:`0754f903b52e3b3342202bdafb13efa5` |
+| NEC - SuperGrafx |No-Intro 2016-01-03 | Yes | N/A |
 | NEC - PC-FX | Unknown | Unknown | BIOS name: `pcfx.bios` MD5: unknown |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Yes | BIOS name: `disksys.rom` MD5: `ca30b50f880eb660a320674ed365ef7a` |
 | Nintendo - Nintendo DS |No-Intro 2016-01-03 | Yes | N/A |      
 | Nintendo - Game Boy |No-Intro 2016-01-03 | Yes | N/A |
-| Nintendo - Game Boy Advance | No Intro 2016-01-03 | Yes | N/A |
+| Nintendo - Game Boy Advance | No Intro 2016-01-03 | Yes | BIOS name:`gba_bios.bin` MD5:`a860e8c0b6d573d191e4ec7db1b1e4f6`|
 | Nintendo - Game Boy Color | No Intro 2016-01-03 | Yes | N/A |
 | Nintendo - Nintendo 64 |No-Intro 2016-01-03 | Yes | N/A |
 | Nintendo - Nintendo Entertainment System | No-Intro 2016-01-03 | Yes | N/A |
