@@ -35,7 +35,7 @@ TODO
 TODO
 
 ## ROM and BIOS requirements table
-**Remember: Linux is a case sensitive system. Please name BIOS files and ROM folders exactly according to this table.** [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
+**Remember: Linux is a case sensitive system. Please name BIOS files exactly according to this table.** [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
 
 | System | Validated DAT | Playlist support | BIOS and other notes |
 |---|---|---|---|---|
