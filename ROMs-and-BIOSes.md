@@ -55,10 +55,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Sega - 32X | No-Intro 2016-01-03 | Yes | N/A |
 | Sega - Game Gear | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Master System - Mark III  | No-Intro 2016-01-013 | Yes | N/A |
-| Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | Yes | N/A |
-| Sega - MegaCD (Japan) | Unknown |  Unknown | BIOS name: `bios_CD_J.bin` MD5: unknown |
-| Sega - SegaCD (US) | Unknown | Unknown | BIOS name: `bios_CD_U.bin` MD5: unknown |
-| Sega - MegaCD (Europe) | Unknown |  Unknown | BIOS name: `bios_CD_E.bin` MD5: unknown |
+| Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | Yes | BIOS files are needed for ROMs which use the system's expansion CD-ROM drive<ul><li>MegaCD Japan BIOS name:`bios_CD_J.bin` MD5:`2efd74e3232ff260e371b99f84024f7f` <li>SegaCD US BIOS name:`bios_CD_U.bin` MD5:`278a9397d192149e84e820ac621a8edd` <li>MegaCD Europe BIOS name:`bios_CD_E.bin` MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
 | Sega - Saturn | Unknown | No | N/A |
 | Sony - PlayStation (Japan) | Unknown | Unknown | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
 | Sony - PlayStation (US) | Unknown | Unknown | BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` |
