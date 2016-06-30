@@ -3,30 +3,29 @@ It is necessary to access the Lakka filesystem in order to accomplish tasks such
  * Network access
  * Attaching the Lakka drive to a host system running Windows, Linux, or OS X
 
-Lakka can also be configured to use [ROMs that are served from a NAS](Serving-ROMs-from-a-NAS) for users which are comfortable working in a Linux shell environment.
+Lakka can also be configured to use [ROMs that are served from a NAS](Serving-ROMs-from-a-NAS) for users who are comfortable working in a Linux shell environment.
 
 ## Filesystem layout
 The editable portions of the Lakka system can be found in the following folders. Note that these the only folders which are made accessible via SAMBA -- accessing other areas of the filesystem requires a different approach.
 
- * **roms** - to store content like ROMs, films, music
- * **savefiles** - RetroArch will save here the state of the games
- * **savestates** - RetroArch will save here the quicksave states
- * **screenshots** - RetroArch will save here the screenshots
- * **shaders** - Unused yet, to store shaders
+ * **roms** - ROMs, films, music, and other content
+ * **savefiles**
+ * **savestates** - 'quicksave' states, as opposed to savefiles
+ * **screenshots**
+ * **shaders** - (unused at this time)
  * **system** - to store BIOSes
- * **update** - put your update files here, to update the system
- * **playlists** - to edit the lists of games
- * **joypad** - to store your personnal joypad autoconfiguration profiles
- * **thumbnails** - RetroArch will read images in this directory and display them in the menu
+ * **update** - copy update files here to update Lakka
+ * **playlists**
+ * **joypad** - joypad autoconfiguration profiles which are specific to your Lakka system
+ * **thumbnails**
 
 ## Network access options
 There are three routes available to access Lakka over a network connection. In order of complexity:
-* Connecting the Lakka system to a router via a network patch cable
-* Connecting the Lakka system directly to a workstation running Windows, Linux, or OS X
+* Connecting the Lakka system to a router via network patch cable
+* Connecting the Lakka system directly via network patch cable to a PC running Windows, Linux, or OS X
 * Connecting the Lakka system to a router via a wifi in the Lakka system ([only recommended for those comfortable in the Linux commandline environment](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/)).
 
 ### Connecting the Lakka system to a router via a network patch cable
-
 Generally speaking, Lakka will be able to connect to any home or small business network through wired ethernet without any necessary configuration. Lakka will request an IP via DHCP and announces itself as "Lakka" via DNS on its host network. 
 
 | Note | Screenshot |
