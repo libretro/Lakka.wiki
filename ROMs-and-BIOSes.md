@@ -35,7 +35,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 |Lutro  | Unknown | Unknown | N/A |
 | Magnavox - Odyssey2 | No-Intro 2016-01-03 | Yes | BIOS name: `o2rom.bin` MD5: `562d5ebf9e030a40d6fabfc2f33139fd`|
-| [MAME 2003](https://archive.org/details/MAME0.78-MAME2003-ROMs-CHDs-Samples) | Progetto-SNAPS MAME 0.78 | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
+| MAME 2003 | [Progetto-SNAPS MAME 0.78](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing) | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | Yes | N/A |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | Yes | N/A |
 | NEC - TurboGrafx 16 (PC-Engine) | No-Intro 2016-01-03 | Yes | Bios name:`syscard3.pce` MD5:`0754f903b52e3b3342202bdafb13efa5` |
