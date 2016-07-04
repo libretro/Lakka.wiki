@@ -29,17 +29,7 @@
 * [Dynamic Wallpapers](Dynamic-Wallpapers)
 * [XMB Themes](XMB-Themes)
 
-## Advanced usage
-
- * [Multitaps](Multitaps)
- * [Rewind](Rewind)
- * [Netplay](Netplay)
- * [Recording and streaming]
- * [Shaders](Shaders)
- * [Achievements](Achievements)
- * [Serving ROMs from a NAS](Serving-ROMs-from-a-NAS)
-
-## Hardware specific tips
+## Hardware tips
 
  * [PC](PC)
  * [Raspberry Pi](Raspberry-Pi)
@@ -48,10 +38,20 @@
  * [WeTek Play](WeTek-Play)
  * [WeTek Core](WeTek-Core)
 
-## System specific tips
+## Emulator tips
 
  * [Nintendo 64](Nintendo-64)
  * [PlayStation](PlayStation)
+
+## Advanced usage
+
+ * [Multitaps](Multitaps)
+ * [Rewind](Rewind)
+ * [Netplay](Netplay)
+ * Recording and streaming (todo)
+ * [Shaders](Shaders)
+ * [Achievements](Achievements)
+ * [Serving ROMs from a NAS](Serving-ROMs-from-a-NAS)
 
 ## Contributing
 
@@ -59,9 +59,9 @@
 * [Contributing your joypad config](Contributing-your-joypad-config)
 * [Compiling Lakka](Compiling-Lakka)
 * [Packaging a libretro core for Lakka](Packaging-a-libretro-core-for-Lakka)
-* [Updating an existing package]
-* [Keeping Lakka up to date with upstream OpenELEC master]
-* [Porting Lakka to a new device]
+* Updating an existing package (todo)
+* Keeping Lakka up to date with upstream OpenELEC master (todo)
+* Porting Lakka to a new device (todo)
 * [Donating hardware](Wishlist)
 
 ## Support
