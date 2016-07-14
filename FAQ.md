@@ -49,7 +49,7 @@ Read this: [Upgrading Lakka](Upgrading-Lakka)
 
 ### What are all the menu items for?
 
-There is a documentation for RGUI here: <https://github.com/libretro/RetroArch/wiki/RGUI>  
+There is a [documentation](https://github.com/libretro/RetroArch/wiki/RGUI) for RGUI :  
 You can also press *select* over an item to get a description of what it does.
 
 ### How do I use the jack audio output on RPi?
@@ -74,8 +74,7 @@ Yes, find the IP of your box in the Network Informations. SSH is enabled by defa
 
 All keyboards should work fine, if yours is not working, please tell us which model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypads first.
 
-A list of supported joypad is here: https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev
-Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
+A [list](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev) of supported joypad is available. Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
 
 ### How do I debug RetroArch?
 
@@ -110,7 +109,7 @@ Or manually set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
 ### How do I develop games for Lakka?
 
-Take a look at there <https://github.com/libretro/libretro-lutro> and there <https://github.com/libretro/lutro-game-of-life> and there <https://github.com/libretro/lutro-platformer>.
+Take a look at [libretro-lutro](https://github.com/libretro/libretro-lutro), [lutro game of life](https://github.com/libretro/lutro-game-of-life) and [lutro platformer](https://github.com/libretro/lutro-platformer).
 
 ### I get no inputs on my Cubietruck
 
@@ -130,4 +129,4 @@ Your hard drive must have a MBR partition table, and at least one partition (it 
 
 ### When booting Lakka on my PC, I get stuck at the flower screen
 
-Probably a graphic card issue. Register on github and report the bug.
+Probably a graphic card [issue](https://github.com/libretro/Lakka/issues). Register on github and report the bug.
