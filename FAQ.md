@@ -13,7 +13,7 @@ Not yet. Supporting virtualization would mean having an X server with some speci
 
 ### What hardware is the best for Lakka?
 
-A small PC with an Intel graphic card will emulate most systems at full speed. The Odroid-XU4 is also very capable for a smaller price. The Raspberry Pi 3 is a decent choice too. It depends on how you want to use Lakka. See other supported hardware [here](Hardware-support).
+A small PC with an Intel graphic card will emulate most systems at full speed. The Odroid-XU4 is also very capable for a smaller price. The Raspberry Pi 3 is a decent choice too. It depends on how you want to use Lakka. See other [supported hardware](Hardware-support).
 
 ### How to navigate with a keyboard?
 
@@ -37,7 +37,7 @@ Wireless XBOX 360 controllers are supported, but they require a proprietary dong
 
 ### None of my GBA/NES/PS1 games works
 
-You need to put the BIOS in the system directory. Bios names are listed [here](ROMs-and-BIOSes).
+You need to put the [BIOS](ROMs-and-BIOSes) in the system directory.
 
 ### I have the 3 PS1 bios, but my PS1 games are still not launching (on PC)
 
@@ -45,7 +45,7 @@ You need to use bin+cue, check that the content of the cue file matches the bin 
 
 ### How do I upgrade Lakka?
 
-Read this: [Upgrading Lakka](Upgrading-Lakka)
+Read the documentation about [Upgrading Lakka](Upgrading-Lakka).
 
 ### What are all the menu items for?
 
