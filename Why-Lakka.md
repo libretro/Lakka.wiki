@@ -9,7 +9,7 @@ RetroPie uses [EmulationStation](https://github.com/Aloshi/EmulationStation) as 
  * Better integration with the frontend: you can pause your game to use savestates, take screenshots, or switch PlayStation CDs and then go back to your game
  * Less code, and no effort on duplication
 
-[Learn more about the systems that Lakka supports](http://www.lakka.tv/doc/ROMs-and-BIOSes/).
+[Learn more about the systems that Lakka supports](Hardware-support#which-systems-are-supported).
 
 #### Built on OpenELEC
 Lakka is based on OpenELEC, which provides a number of advantages:
