@@ -78,7 +78,7 @@ A [list](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/ude
 
 ### How do I debug RetroArch?
 
-Login using SSH, and stop retroarch.service:
+Login using [SSH](Accessing-Lakka-command-line-interface#ssh), and stop retroarch.service:
 
     $ systemctl stop retroarch
 
