@@ -11,13 +11,18 @@ The open-source **HashCheck Shell Extension** featured in these screenshots make
 | 3. Select the `Checksums` tab and locate the MD5 checksum. In this case the checksum of `562d5ebf9e030a40d6fabfc2f33139fd` is a match. | [![Windows 10 checksum calcuation](http://i.imgur.com/fu0XwXO.png)](http://i.imgur.com/fu0XwXO.png) |
 | 4. Rename the BIOS file to match the table below, being sure to match the case. Sometimes Windows makes it difficult to see or change the file extension -- be sure that the extension is also correct. | [![renaming BIOS to match the table](http://i.imgur.com/BMlMxR0.png)](http://i.imgur.com/BMlMxR0.png)|
 | 5. Transfer the BIOS image into the Lakka `system` folder so it can be used to load the corresponding libretro emulator core. | [![copy BIOS images to the system folder](http://i.imgur.com/DOBSwZA.png)](http://i.imgur.com/DOBSwZA.png) |
+### Windows
+Please try to use [md5summer](http://md5summer.org).
 
 ### Linux
 md5sum should be available by default otherwise install coreutils package.
-Open a Terminal and type
-`$ md5sum XXXX` where XXX is the name of your BIOS.
+1. Open a Terminal
+2. Type `md5sum XXXX` where XXX is the name of your BIOS.
 
 ### Mac
-Open a Terminal and type
-`md5`
-Drag and drop your file to the terminal then press `Enter`.
+1. Open a Terminal
+2. Type `md5`
+3. Drag and drop your file to the terminal then press `Enter`.
+
+###Online
+You can do it [online](https://lmddgtfy.net/?q=md5%20online) also.
