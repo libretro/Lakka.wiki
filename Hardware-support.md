@@ -162,7 +162,7 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1 but Lakka ru
 
 ## Joypads
 
-All USB joypads can be configured with some efforts. The most common USB joypads are pre-configured. When plugged they will work automatically. Here is the list of auto-configured joypads so far: <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>. Joypads with no central button can use a L3+R3 combo to trigger the menu.
+All USB joypads can be configured with some efforts. The most common USB joypads are pre-configured. When plugged they will work automatically. Here is [the list of auto-configured joypads](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev) so far. Joypads with no central button can use a L3+R3 combo to trigger the menu.
 
 The best joypads to use with Lakka are:
 
