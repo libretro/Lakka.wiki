@@ -1,6 +1,6 @@
 ## Joypad auto configuration
 
-When you plug a joypad to your Lakka box, RetroArch will try to match its `vid:pid` pair or its name to one of the config files stored in `/etc/retroarch-joypad-autoconfig`. Those config files are maintained in this git repository: <https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev>
+When you plug a joypad to your Lakka box, RetroArch will try to match its `vid:pid` pair or its name to one of the config files stored in `/etc/retroarch-joypad-autoconfig`. Those config files are maintained in this [git repository](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev).
 
 When there is an configuration already available from this repository, you should see a yellow message with the name of your joypad appearing on the bottom part of the screen when Lakka starts and at certain other times during operation, depending on your Lakka settings.
 
