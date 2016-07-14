@@ -8,7 +8,7 @@ If the CUE is missing, you can create it like this:
       TRACK 01 MODE2/2352
         INDEX 01 00:00:00
 
-We recommand CD images from http://redump.org/
+We recommand CD images from [Redump](http://redump.org).
 
 ## BIOSes
 
