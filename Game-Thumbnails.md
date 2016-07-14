@@ -10,7 +10,7 @@ There are 3 types of thumbnails:
 
 Images must use the PNG format and must placed in the Thumbnails directory: `/storage/thumbnails`. Thumbnails should follow this naming convention: `/storage/thumbnails/Playlist_Name/Game_Name.png`
 
-Lakka provides packs of thumbnails suitable for use with many emulated systems here: <http://thumbnailpacks.libretro.com/>. You can download those packs, and extract them directly in your Thumbnails directory. The built-in thumbnails updater also lets users download the thumbnail packs directly from the Lakka interface.
+Lakka provides packs of [thumbnails](http://thumbnailpacks.libretro.com) suitable for use with many emulated systems. You can download those packs, and extract them directly in your Thumbnails directory. The built-in thumbnails updater also lets users download the thumbnail packs directly from the Lakka interface.
 
 Once your Thumbnail files are in place, go to `Menu Settings`, and change the `Thumbnails` option to reflect the type of thumbnail you prefer to display.
 
