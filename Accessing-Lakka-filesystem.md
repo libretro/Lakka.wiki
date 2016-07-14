@@ -86,7 +86,7 @@ This method consists of mounting the SD card, flash drive, or hard drive where L
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
 ### Direct drive access on a Windows host
-Windows doesn't support reading or writing ext4 partitions natively. You need to use a driver or an external program to copy the files. This page talks about 3 ways to accomplish that <http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/>. We have not tested any of these yet.
+Windows doesn't support reading or writing ext4 partitions natively. You need to use a driver or an external program to copy the files. This [page](http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows) talks about 3 ways to accomplish it. We have not tested any of these yet.
 
 ### Direct drive access on an OS X host
 Mac OS X does not allow users to mount ext4 partitions natively. [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/) is paid software. [OSXFuse](http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/) is free software. We have not tested either of these yet.
