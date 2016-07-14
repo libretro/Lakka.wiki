@@ -13,7 +13,11 @@ The open-source **HashCheck Shell Extension** featured in these screenshots make
 | 5. Transfer the BIOS image into the Lakka `system` folder so it can be used to load the corresponding libretro emulator core. | [![copy BIOS images to the system folder](http://i.imgur.com/DOBSwZA.png)](http://i.imgur.com/DOBSwZA.png) |
 
 ### Linux
-TODO
+md5sum should be available by default otherwise install coreutils package.
+Open a Terminal and type
+`$ md5sum XXXX` where XXX is the name of your BIOS.
 
 ### Mac
-TODO
+Open a Terminal and type
+`md5`
+Drag and drop your file to the terminal then press `Enter`.
