@@ -16,6 +16,7 @@ Please try to use [md5summer](http://md5summer.org).
 
 ### Linux
 md5sum should be available by default otherwise install coreutils package.
+
 1. Open a Terminal
 2. Type `md5sum XXXX` where XXX is the name of your BIOS.
 
