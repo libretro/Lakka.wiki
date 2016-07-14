@@ -45,7 +45,7 @@ You need to use bin+cue, check that the content of the cue file matches the bin 
 
 ### How do I upgrade Lakka?
 
-Read the documentation about [Upgrading Lakka](Upgrading-Lakka).
+Please read the documentation about [Upgrading Lakka](Upgrading-Lakka).
 
 ### What are all the menu items for?
 
@@ -64,11 +64,11 @@ These devices have more than one alsa cards. The distribution sets the HDMI card
 
 ### How do I configure network and Wifi?
 
-Read the [documentation](Network-settings)
+Please read the [documentation](Network-settings#wifi).
 
 ### Is it possible to access the OS with SSH?
 
-Yes, find the IP of your box in the Network Informations. SSH is enabled by default on most images, if not you can enable it in the Service Settings. Credentials are root:root.
+Yes, find the [IP of your box](Finding-the-IP-of-your-Lakka-box) in the Network Informations. SSH is enabled by default on most images, if not you can enable it in the Service Settings. Credentials are `root:root`.
 
 ### How good (or bad) is the support for known joypads, keyboards?
 
