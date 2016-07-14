@@ -85,7 +85,7 @@ Login using SSH, and stop retroarch.service:
 
 Launch retroarch manually:
 
-    $ retroarch --menu --verbose >> log.txt 2>&1
+    $ LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1
 
 And you'll get the log in log.txt file.
 
