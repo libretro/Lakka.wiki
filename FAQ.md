@@ -87,7 +87,7 @@ Launch retroarch manually:
 
     $ LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1
 
-And you'll get the log in log.txt file.
+And you'll [get](Accessing-Lakka-filesystem#file-transfer-via-scp) the log in log.txt file.
 
 ### How do I overclock Raspberry Pi CPU?
 
