@@ -3,27 +3,27 @@
 When we started the project, it was working only on RPi and we were looking for a berry name.
 The word Lakka means cloudberry in Finnish. The logo of the project is not a flower but a Lakka berry.
 
-### Do you support installation though CD or DVD?
+### Do you support installation through CD or DVD?
 
-Not yet. For now, we provide only USB images. However, some users managed to setup Lakka on PC without USB boot support using [Plop](https://www.plop.at/en/bootmanagers.html).
+Not yet. For now we only provide USB images. However, some users managed to set up Lakka on PC without USB boot support using [Plop](https://www.plop.at/en/bootmanagers.html).
 
-### Do you support Virtualization?
+### Do you support Virtualisation?
 
-Not yet. Supporting virtualization would mean having an X server with some special video drivers, and it's not yet the case. You can still setup RetroArch as a software on your current OS.
+Not yet. Supporting virtualisation means having an X server with some special video drivers, and it is not yet the case. You can still set up RetroArch as a software on your current OS.
 
-### What hardware is the best for Lakka?
+### Which hardware is the best for Lakka?
 
-A small PC with an Intel graphic card will emulate most systems at full speed. The Odroid-XU4 is also very capable for a smaller price. The Raspberry Pi 3 is a decent choice too. It depends on how you want to use Lakka. See other [supported hardware](Hardware-support).
+A small PC with an Intel graphics card will emulate most systems at full speed. The Odroid-XU4 is also very capable for a smaller price. The Raspberry Pi 3 is a decent choice, too. It depends on how you want to use Lakka. See other [supported hardware](Hardware-support).
 
-### How to navigate with a keyboard?
+### How do you navigate with a keyboard?
 
 Use the directional arrows, and X and W keys.
 
-### My controller is not working
+### My controller is not working. How come?
 
-Read the documentation about [inputs](Input-settings), then if you still don't get how to configure your controller, join our IRC chan or our forum. Someone will help you.
+Read the documentation about [inputs](Input-settings), then, if you still do not get how to configure your controller, join our IRC channel or our forum. Someone will help you.
 
-### I use wired PS3 controller, but pressing buttons does nothing
+### I use wired PS3 controller, but pressing buttons does nothing.
 
 You have to push the central button once and it should start working.
 
@@ -33,13 +33,13 @@ Yes, if your DS3 is an official Sony controller. Just plug it once, and it shoul
 
 ### Do you support XBOX 360 wireless controllers?
 
-Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some Chinese clones, but not yet all of them.
+Wireless XBOX 360 controllers are supported, but they require a proprietary dongle. You cannot use the USB wire with your wireless controller. If you plan to buy a dongle, choose an official one. We do support some Chinese clones, but not all of them, yet.
 
-### None of my GBA/NES/PS1 games works
+### None of my GBA/NES/PS1 games work. Why?
 
 You need to put the [BIOS](ROMs-and-BIOSes) in the system directory.
 
-### I have the 3 PS1 bios, but my PS1 games are still not launching (on PC)
+### I have the 3 PS1 bios, but my PS1 games are still not launching (on PC). Why?
 
 You need to use bin+cue, check that the content of the cue file matches the bin name.
 
@@ -49,12 +49,12 @@ Please read the documentation about [Upgrading Lakka](Upgrading-Lakka).
 
 ### What are all the menu items for?
 
-There is a [documentation](https://github.com/libretro/RetroArch/wiki/RGUI) for RGUI :  
+There is an explanation in the RGUI [documentation](https://github.com/libretro/RetroArch/wiki/RGUI). 
 You can also press *select* over an item to get a description of what it does.
 
 ### How do I use the jack audio output on RPi?
 
-Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you're using a real HDMI wire and TV, you can plug your headphones on the TV. However, there may be a way to use configure the RPi to force Jack audio output in the config.txt file on the System partition.
+Jack audio output should work out of the box as long as you use an HDMI2DVI converter. If you are using a real HDMI wire and TV, you can plug your headphones in the TV. However, there might be a way to configure the RPi to force jack audio output in the config.txt file on the System partition.
 
 ### How do I use the jack audio output on Cubieboard, Banana Pi, Cuboxi, Hummingboard...?
 
@@ -68,13 +68,13 @@ Please read the [documentation](Network-settings#wifi).
 
 ### Is it possible to access the OS with SSH?
 
-Yes, find the [IP of your box](Finding-the-IP-of-your-Lakka-box) in the Network Informations. SSH is enabled by default on most images, if not you can enable it in the Service Settings. Credentials are `root:root`.
+Yes, find the [IP of your box](Finding-the-IP-of-your-Lakka-box) in the Network Information. SSH is enabled by default on most images, if not, you can enable it in the Service Settings. Credentials are `root:root`.
 
 ### How good (or bad) is the support for known joypads, keyboards?
 
-All keyboards should work fine, if yours is not working, please tell us which model it is and we'll try to investigate. However, the issue will have a low priority as our team is small and we support joypads first.
+All keyboards should work fine but if yours is not working, please tell us which model it is and we will try to investigate. However, the issue will have a low priority as our team is small and we support joypads first.
 
-A [list](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev) of supported joypad is available. Joypads with no input_menu_toggle_btn lacks an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
+A [list](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/udev) of supported joypads is available. Joypads with no input_menu_toggle_btn lack an important button and can not be used as primary joypads. For now, the only primary joypads supported are wired XBOX360 and PS3. Most other pads have 15 buttons only, and the RETROPAD abstraction needs 16.
 
 ### How do I debug RetroArch?
 
@@ -86,22 +86,22 @@ Launch retroarch manually:
 
     $ LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1
 
-And you'll [get](Accessing-Lakka-filesystem#file-transfer-via-scp) the log in log.txt file.
+And you will [get](Accessing-Lakka-filesystem#file-transfer-via-scp) the log in log.txt file.
 
 ### How do I overclock Raspberry Pi CPU?
 
-Plug your SD card into your computer, in the System partition (FAT32) you'll find a config.txt file where you can uncomment some lines to enable overclocking.
+Plug your SD card into your computer, in the System partition (FAT32) you will find a config.txt file where you can uncomment some lines to enable overclocking.
 
 ### I use Raspberry Pi on a TV connected by HDMI, and get no audio.
 
 This can happen on some TVs. 
 Mount your SD card and check that *hdmi_drive=2* is in config.txt and uncommented. This will force the sound to be sent over HDMI no matter what the TV says.
 
-### I use Raspberry Pi with a HDMI to DVI adapter, why does it not boot?
+### I use Raspberry Pi with an HDMI to DVI adapter, why does it not boot?
 
 Mount your SD card and remove or comment *hdmi_drive=2* in config.txt.
 
-### When I Use Raspberry Pi on some particular TV, everything is slow, Why?
+### When I Use Raspberry Pi on some particular TV, everything is slow, why?
 
 In Settings -> Video Settings, disable VSync.
 
@@ -111,22 +111,22 @@ Or manually set *vsync = "false"* in /storage/.config/retroarch/retroarch.cfg
 
 Take a look at [libretro-lutro](https://github.com/libretro/libretro-lutro), [lutro game of life](https://github.com/libretro/lutro-game-of-life) and [lutro platformer](https://github.com/libretro/lutro-platformer).
 
-### I get no inputs on my Cubietruck
+### I get no inputs on my Cubietruck.
 
 Do not use the USB OTG to power your Cubietruck, use the barrel instead.
 
-### FBA or another core's sound is laggy on my BananaPi/Cubieboard2/Cubietruck
+### FBA or another core's sound is laggy on my BananaPi/Cubieboard2/Cubietruck.
 
-Remove `EDID:` from your uEnv.txt and set your exact resolution, to force 60FPS. You can alternatively disable vsync.
+Remove `EDID:` from your uEnv.txt and set your exact resolution to force 60 FPS. You can alternatively disable vsync.
 
 ### Do you support dual booting?
 
-Some boards like the RPi provide some tools to dual boot Lakka with other distro. We try to support NOOBS and Berryboot, but it's not the priority right now. Lakka is meant to be installed on a dedicated machine.
+Some boards like the RPi provide some tools to dual boot Lakka with other distros. We try to support NOOBS and Berryboot, but dual booting is not the priority right now. Lakka is meant to be installed on a dedicated machine.
 
-### Trying to setup Lakka for PC, my hard drive is not listed by the installer
+### Trying to setup Lakka for PC, my hard drive is not listed by the installer.
 
-Your hard drive must have a MBR partition table, and at least one partition (it will be erased).
+Your hard drive must have an MBR partition table, and at least one partition (it will be erased).
 
-### When booting Lakka on my PC, I get stuck at the flower screen
+### When booting Lakka on my PC, I get stuck at the flower screen.
 
-Probably a graphic card [issue](https://github.com/libretro/Lakka/issues). Register on github and report the bug.
+Probably a graphics card [issue](https://github.com/libretro/Lakka/issues). Register on github and report the bug.
