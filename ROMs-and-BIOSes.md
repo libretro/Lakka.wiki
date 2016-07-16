@@ -1,8 +1,21 @@
-####In general, two types of files must be added to a Lakka installation: ROMs and BIOS images.\*
-* Game ROMs must be placed in subfolders within the **roms** folder. Generally, ROMs should be zipped except CD images. Lakka's emulators prefer the format **BIN+CUE** for CD images.
-* Game system images (BIOS images) must be placed in the **system** folder.
+# Introduction to ROMs and BIOSes
+In general, two types of files must be copied to the Lakka system in order for RetroArch emulate a game or other software: ROMs and BIOS images. Note that some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image.
 
-\*Some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image.
+### ROM storage and organization
+Game ROMs must be placed in subfolders within the `roms` folder. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images.
+
+Many users sort their ROMs into subfolders named after the system which the ROMs belong to. This results in a subfolder system such as this:
+
+    roms/
+         Atari - 2600/
+              Individual Atari 2600 ROM1.zip
+         Sega - 32X/
+              Individual Sega 32X ROM1.zip
+              Individual Sega 32X ROM.zip
+     etc.
+     etc.
+### BIOS storage and organization
+Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below.
 
 # ROM scanning and playlist generation
 Lakka incorporates a ROM scanning system to produce the playlists in Lakka's horizontal menu. Each ROM stored in a folder being scanned by the playlist generator is checked against a database of ROMs that are known to be good copies. If you would like to generate playlists without the aid of the generator, or generate playlists for systems that do not have generator support yet, [the playlist file format has been documented](Playlists).
