@@ -4,7 +4,7 @@ In general, two types of files must be copied to the Lakka system in order for R
 ### ROM storage and organization
 Game ROMs must be placed in subfolders within the `roms` folder. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images.
 
-Many users sort their ROMs into subfolders named after the system which the ROMs belong to. This results in a subfolder system such as this:
+Many users sort their ROMs into subfolders named after the system which the ROMs belong to. This results in a subfolder system such as:
 
     roms/
          Atari - 2600/
