@@ -86,7 +86,15 @@ This method consists of mounting the SD card, flash drive, or hard drive where L
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
 ### Direct drive access on a Windows host
-Windows doesn't support reading or writing ext4 partitions natively. You need to use a driver or an external program to copy the files. This [page](http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows) talks about 3 ways to accomplish it. We have not tested any of these yet.
+Accessing `ext4` partitions from windows is not supported natively but there are some workarounds available:
+
+1. Use a 3rd party software/driver to access the partitions (This [web article](http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/) has some more information on this topic).
+2. Use a complicated Linux Virtual Machine setup.
+3. Dual boot Linux alongside your Windows OS.
+
+The easiest option would be to use a 3rd party software/driver but they don't support all the features/requirements which `ext4` file system require. Its not recommended as they can corrupt the file systems.
+
+The safest option would be to use Linux itself... Although, it does not qualify its place in this section, its the most safe/secure way to access your lakka data partition. Many tutorials are available on the web on "[How to dual boot windows and linux](https://lmddgtfy.net/?q=How%20to%20dual%20boot%20windows%20and%20linux)"
 
 ### Direct drive access on an OS X host
 Mac OS X does not allow users to mount ext4 partitions natively. [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/) is paid software. [OSXFuse](http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/) is free software. We have not tested either of these yet.
