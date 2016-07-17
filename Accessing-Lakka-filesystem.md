@@ -82,7 +82,7 @@ Download the free software [FileZilla](https://filezilla-project.org) or [WinSCP
 ## Direct drive access
 This method consists of mounting the SD card, flash drive, or hard drive where Lakka is installed on a host workstation running Windows, Linux, or OS X. It is not convenient if you have installed Lakka on a device with internal storage, since you would have to connect the drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time.
 
-#### Direct drive access on a Linux host
+### Direct drive access on a Linux host
 If you're on Linux, you can mount the second partition of your SD card/USB pendrive, and access the files on this partition. This way, you don't need network connection, and you can access all files on your drive, including RetroArch configuration files located in `.config/retroarch/`.
 
 ### Direct drive access on a Windows host
