@@ -58,7 +58,7 @@ Coming soon.
 
 ## Transferring files via a network connection
 ### File transfer via Samba
-Sambais a service running on Lakka which allows other systems on the local network to add and remove files from Lakka via the CIFS/SMB protocol.  Only some folders are accessible via Samba.
+Samba is a service running on Lakka which allows other systems on the local network to add and remove files from Lakka via the CIFS/SMB protocol.  Only some folders are accessible via Samba.
 
 | Note | Screenshot |
 |:---|:---|
@@ -77,7 +77,7 @@ In a terminal, copy the files over network using the scp command:
     scp -r bios/* root@ip-of-your-lakka:system/
 
 #### SCP on Windows hosts
-Download the free software [FileZilla](https://filezilla-project.org), and connect to Lakka using the SCP protocol (port 22). FileZilla will expose the directories of Lakka, you can transfer files by dragging and dropping.
+Download the free software [FileZilla](https://filezilla-project.org) or [WinSCP](https://winscp.net), and connect to Lakka using the SCP protocol (port 22). They will expose the directories of Lakka, you can transfer files by dragging and dropping.
 
 ## Direct drive access
 This method consists of mounting the SD card, flash drive, or hard drive where Lakka is installed on a host workstation running Windows, Linux, or OS X. It is not convenient if you have installed Lakka on a device with internal storage, since you would have to connect the drive to another PC. But it works well for ARM boards, where the storage media is an SD card most of the time.
