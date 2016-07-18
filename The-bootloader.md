@@ -9,7 +9,7 @@ The booloader configuration file is generally present on the first partition of 
 
   * **On RPi1 and RPi2** - file name: cmdline.txt
   * **On a10** - file name: uEnv.txt
-  * **On a20 Cubieboard2** - file name: uEnv.cb2 uEnv.ct for the Cubietruck
+  * **On a20 Cubieboard2** - file name: uEnv.cb2
   * **On a20 Cubietruck** - file name: uEnv.ct 
   * **On Bananapi** - file name: uEnv.txt
   * **On imx6** - file name: uEnv.txt

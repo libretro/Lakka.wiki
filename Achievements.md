@@ -17,7 +17,7 @@ First, you will need to head on over to [RetroAchievements.org](http://retroachi
 
 ## Alternate way - Editing **retroarch.cfg**
 
-1.	Access Lakka shares - http://www.lakka.tv/get/windows/rpi/install/first-boot/games/ 
+1.	Access [Lakka shares](http://www.lakka.tv/get/windows/rpi/install/first-boot/games)
 2.	Navigate to **Config Folder -> retroarch-> retroarch.cfg**
 3.	Right-Click **retroarch.cfg**, and open the file with (Windows Users Notepad or Notepad ++) 
 4.	At the bottom of the file add **cheevos_username = “Username you wrote down”** and add a second line **cheevos_password = “Your Password”**

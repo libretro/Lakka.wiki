@@ -1,4 +1,4 @@
-This page is for developpers who want to customize their build and/or contribute
+This page is for developers who want to customize their build and/or contribute
 to Lakka.
 
 You will need Linux (we usually build on Debian, Arch or Crux) and the base 
@@ -40,7 +40,7 @@ You will find the result in Lakka/target:
 The .kernel and .system can be used to upgrade an existing Lakka system.  
 The .img.gz is the final result, it contains the image that can be flashed to an SD card or a USB pen drive.
 
-Please follow this turorial to know how to flash Lakka on a drive : <http://www.lakka.tv/get>
+Please follow this [tutorial](http://www.lakka.tv/get) to know how to flash Lakka on a drive.
 
 ## Upgrading your Lakka build
 

@@ -2,14 +2,14 @@ This is a list of hardware that we would need to improve Lakka:
 
 Important:
 
- * ~~Raspberry Pi 3~~
+ * <strike>Raspberry Pi 3</strike>
  * SolidRun Hummingboard (Mine is broken)
- * DualShock 4 from Sony
+ * <strike>DualShock 4 from Sony</strike>
  * An ATI graphic card
  * Wireless XBOX360 controller
- * XBOX One Controller
+ * <strike>XBOX One Controller</strike>
  * Steam Controller
- * 8bitdo zero
+ * <strike>8bitdo zero</strike>
 
 Less important:
 
@@ -18,7 +18,7 @@ Less important:
  * Official Wii U GameCube adapter
  * Any NUC or ARM board
 
-You can donate using ~~PayPal~~ We are looking for another way to receive donation since Paypal blocked some emulation related accounts. The money have been transfered to our private bank account, so it will not be lost.
+You can donate using <strike>PayPal</strike> We are looking for another way to receive donation since Paypal blocked some emulation related accounts. The money have been transfered to our private bank account, so it will not be lost.
 
 Postal Address (subject to change, let contact me before sending)
 

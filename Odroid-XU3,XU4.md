@@ -27,13 +27,10 @@ One of our users installed Lakka on his SD card, and wanted to keep its eMMC plu
 
 ## A less noisy fan (XU3-Lite/XU4)
 
-The fan is loud and constantly switches ON/OFF. You can improve it using this fan control script https://github.com/fluffymadness/odroid-xu3-fan-control (Not well tested, use it at your own risk).
+The fan is loud and constantly switches ON/OFF. You can improve it using this [this fan control script](https://github.com/fluffymadness/odroid-xu3-fan-control).(Not well tested, use it at your own risk).
 
 XU4 Fan-Mod
 
-To take it one step further, you can replace the stock fan with a 3rd party one.
-http://www.bitkistl.com/2015/09/noctua-nf-a4-flx-5v.html
-http://forum.odroid.com/viewtopic.php?f=65&t=15310
+To take it one step further, you can replace the stock fan with a [3rd party one](http://forum.odroid.com/viewtopic.php?f=65&t=15310).
 
-This mod combines the noctua and the stock-fan in a way that the original case can be used without any modifications.
-http://forum.odroid.com/viewtopic.php?f=97&t=18211
+This [mod](http://forum.odroid.com/viewtopic.php?f=97&t=18211) combines the noctua and the stock-fan in a way that the original case can be used without any modifications.

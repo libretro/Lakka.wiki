@@ -12,12 +12,12 @@ A file should be created in the **joypads/udev/** folder.
 
 There are many ways to send us that file.
 
- * By mail at <http://www.lakka.tv/contact>
+ * By [mail](http://www.lakka.tv/contact)
  * Using our [github issue tracker](https://github.com/libretro/Lakka/issues)
- * Pull Request on <https://github.com/libretro/retroarch-joypad-autoconfig>, the file goes in the udev folder.
+ * Pull Request on [RetroArch Joypad Autoconfig repository](https://github.com/libretro/retroarch-joypad-autoconfig), the file goes in the udev folder.
 
 We prefer pull requests, but if you don't know what it is, just use the issue tracker. And if you don't want to register on github just for that, use the mail.
 
 ## Useful tools
 
- * HTML5 Gamepad Tester <http://html5gamepad.com>
+ * [HTML5 Gamepad Tester](http://html5gamepad.com)
