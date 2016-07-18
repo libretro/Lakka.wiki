@@ -8,6 +8,8 @@ Lakka can use only one of these cards at a time. So if you get no sound, it mean
 
 In recent versions of Lakka, you can go to the **Audio Settings** and switch the **Audio Device** using the left and right keys. You may need to restart RetroArch for this change to take effect.
 
+![Setting the audio device]('images/audio_device.gif')
+
 ## Switching audio device manually
 
 ### Listing your audio cards
