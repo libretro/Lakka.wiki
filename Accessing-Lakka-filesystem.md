@@ -90,11 +90,16 @@ Accessing `ext4` partitions from windows is not supported natively but there are
 
 1. Use a 3rd party software/driver to access the partitions (This [web article](http://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/) has some more information on this topic).
 2. Use a complicated Linux Virtual Machine setup.
-3. Dual boot Linux alongside your Windows OS.
+3. Use Linux.
 
 The easiest option would be to use a 3rd party software/driver but they don't support all the features/requirements which `ext4` file system require. Its not recommended as they can corrupt the file systems.
 
-The safest option would be to use Linux itself... Although, it does not qualify its place in this section, its the most safe/secure way to access your lakka data partition. Many tutorials are available on the web on "[How to dual boot windows and linux](https://lmddgtfy.net/?q=How%20to%20dual%20boot%20windows%20and%20linux)"
+The safest option would be to use Linux itself... Although, it does not qualify its place in this section, its the most safe/secure way to access your lakka data partition. Here are 2 ways of using Linux:
+#### Live CD/USB
+Create a live CD or USB and access lakka from it. Many major Linux distributions support "Live USB", One of those is Fedora, [This page](https://fedoraproject.org/wiki/FedoraLiveCD#Download_and_Create_Live_image_or_Live_USB) contains more information regarding Live CD/USB.
+
+#### Dual Booting
+Many tutorials are available on the web on "[How to dual boot windows and linux](https://lmddgtfy.net/?q=How%20to%20dual%20boot%20windows%20and%20linux)"
 
 ### Direct drive access on an OS X host
 Mac OS X does not allow users to mount ext4 partitions natively. [Paragon's ExtFS driver](http://www.paragon-software.com/home/extfs-mac/) is paid software. [OSXFuse](http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/) is free software. We have not tested either of these yet.
