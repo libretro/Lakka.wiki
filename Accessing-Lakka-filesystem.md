@@ -123,6 +123,8 @@ Mac OS X does not allow users to mount ext4 partitions natively. [Paragon's ExtF
 
 ## Using an external USB drive
 
+Lakka offers the possibility to store your ROMs on an external USB drive. 
+
 Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu. Please note that installing Lakka itself to an external USB hard drive is also an option.
 
-If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
+**Note:** If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
