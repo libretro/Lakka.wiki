@@ -14,6 +14,7 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
               Individual Sega 32X ROM.zip
          etc.
          etc.
+
 ### BIOS storage and organization
 Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below.
 
