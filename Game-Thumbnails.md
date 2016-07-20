@@ -10,7 +10,7 @@ Below: An in-game snapshot displayed with a Sega - 32X playlist.
 Lakka provides packs of [thumbnails](http://thumbnailpacks.libretro.com) suitable for use with many emulated systems. These thumbnail packs are recommended for most users and can be installed in two ways:
 
 1. Download those packs to a host PC and then [copy the contents of the pack into your Lakka system's Thumbnails directory](Accessing-Lakka-filesystem). 
-2. [Connect the Lakka system to the internet](hNetwork-settings) and use the built-in thumbnails updater, available from the online update menu within the Lakka settings interface
+2. [Connect the Lakka system to the internet](Network-settings) and use the built-in thumbnails updater, available from the online update menu within the Lakka settings interface
 
 
 Once your Thumbnail files are in place, go to `Menu Settings`, and change the `Thumbnails` option to reflect the type of thumbnail you prefer to display.
