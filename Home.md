@@ -4,4 +4,4 @@ Lakka is a lightweight Linux distribution that transforms a small computer into 
 
 It is based on [OpenELEC](http://openelec.tv/) and [RetroArch](http://www.libretro.com/).
 
-If you do not find what you are looking for here or still have more questions, [please post in the Lakka forum](http://libretro.com/forums/forumdisplay.php?f=26).
+If you do not find what you are looking for here or still have more questions, [please post in the Lakka forum](http://libretro.com/forums/forumdisplay.php?f=26) or join us in [IRC](irc://irc.freenode.org/#lakkatv).
