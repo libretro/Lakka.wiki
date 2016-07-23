@@ -35,7 +35,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 |---|---|---|---|---|
 | 2048   | Unknown | Unknown | N/A |
 | 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: `51f2f43ae2f3508a14d9f56597e2d3ce`|
-| Atari - 2600 | None | Unknown | The Atarimania "Atari 2600 VCS ROM Collection" has been shown to work well with this emulator, although there is currently no automatic playlist support in Lakka. |
+| Atari - 2600 | None | No* | The Atarimania ROM Hunter Atari 2600 VCS ROM Collection (TorrentZipped) works well with this emulator, although there is currently no automatic playlist support. * [A pre-compiled playlist is available in the forums](http://libretro.com/forums/showthread.php?t=6329&p=42736).|
 | Atari - 7800 | No-Intro 2016-01-03| Yes | BIOS name: `7800 BIOS (U).rom` MD5:`0763f1ffb006ddbe32e52d497ee848ae` |
 | Atari - Jaguar |No-Intro 2016-01-03 | Yes | N/A |
 | Atari - Lynx | No-Intro 2016-01-03 | Yes | BIOS name: `lynxboot.img` MD5:`FCD403DB69F54290B51035D82F835E7B` |
