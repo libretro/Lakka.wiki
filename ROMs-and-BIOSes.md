@@ -74,7 +74,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Sony - PlayStation (Japan) | Redump | Yes | BIOS name: `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` |
 | Sony - PlayStation (US) | Redump | Yes | BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` |
 | Sony - PlayStation (Europe) | Redump | Yes | BIOS name: `scph5502.bin` MD5: `32736f17079d0b2b7024407c39bd3050` - rename from scph7003.bin |
-| Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `unknown` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP.|
+| Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `a93fc411c1ce7d001a2a812643c70085` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP.|
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | Yes | N/A |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| Yes | N/A | 
 
