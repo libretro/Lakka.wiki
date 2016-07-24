@@ -7,7 +7,7 @@ You need to copy the following files to the directory:
 
 | File          | MD5SUM                            |
 | ------------- | --------------------------------- |
-| dc_flash.bin  | 23df18aa53c8b30784cd9a84e061d008  |
+| dc_flash.bin  | 0a93f7940c455905bea6e392dfde92a4  |
 | dc_bios.bin   | e10c53c2f8b90bab96ead2d368858623  |
 
 # Playlist
