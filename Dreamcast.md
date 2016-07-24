@@ -1,3 +1,6 @@
+# Support
+Note that the **reicast** emulator may not be available on every system.
+
 # BIOS
 You need to copy the following files to the directory:
 **system/dc**
