@@ -67,7 +67,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Quake | Unknown | Unknown | N/A |
 | Phillips - Videopac+ | No-Intro 2016-01-03? | Yes | o2rom.bin? Same as Magnavox Oddessy2? |
 | Sega - 32X | No-Intro 2016-01-03 | Yes | N/A |
-| Sega - Dreamcast | Unknown | Unknown | N/A |
+| Sega - Dreamcast | Unknown | Unknown | ?dc_boot.bin and dc_flash.bin? |
 | Sega - Game Gear | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Master System - Mark III  | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | Yes | BIOS files are needed for ROMs which use the system's expansion CD-ROM drive<ul><li>MegaCD Japan BIOS name:`bios_CD_J.bin` MD5:`2efd74e3232ff260e371b99f84024f7f` <li>SegaCD US BIOS name:`bios_CD_U.bin` MD5:`278a9397d192149e84e820ac621a8edd` <li>MegaCD Europe BIOS name:`bios_CD_E.bin` MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
