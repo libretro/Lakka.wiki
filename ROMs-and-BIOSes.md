@@ -52,7 +52,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | MAME 2003 | [Progetto-SNAPS MAME 0.78](https://drive.google.com/file/d/0B2TMeZ6iEFvHTkc2TXZOOFhCRzQ/view?usp=sharing) | No* | * [A playlist generator and pre-compiled playlists are available in the forums](http://libretro.com/forums/showthread.php?t=5923).
 | Microsoft - MSX | No-Intro 2016-01-03 | Yes | N/A |
 | Microsoft - MSX 2 | No-Intro 2016-01-03 | Yes | N/A |
-| NEC - TurboGrafx 16 (PC-Engine) | No-Intro 2016-01-03 | Yes | Bios name:`syscard3.pce` MD5:`0754f903b52e3b3342202bdafb13efa5` |
+| NEC - TurboGrafx 16 (PC-Engine) | No-Intro 2016-01-03 for cartridge titles, Redump for CD-ROM titles | Yes | Bios name:`syscard3.pce` MD5:`0754f903b52e3b3342202bdafb13efa5` |
 | NEC - SuperGrafx |No-Intro 2016-01-03 | Yes | N/A |
 | NEC - PC-FX | Unknown | Unknown | BIOS name: `pcfx.bios` MD5: unknown |
 | Nintendo - Famicom Disk System |No-Intro 2016-01-03 | Yes | BIOS name: `disksys.rom` MD5: `ca30b50f880eb660a320674ed365ef7a` |
@@ -67,7 +67,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Quake | Unknown | Unknown | N/A |
 | Phillips - Videopac+ | No-Intro 2016-01-03? | Yes | o2rom.bin? Same as Magnavox Oddessy2? |
 | Sega - 32X | No-Intro 2016-01-03 | Yes | N/A |
-| Sega - Dreamcast | Unknown | Unknown | Create a subfolder within Lakka's `system` folder called `dc`. Copy two Dreamcast BIOS files to the new `dc` subfolder:<ul><li>BIOS Name: `dc_boot.bin` MD5: `e10c53c2f8b90bab96ead2d368858623` <li>BIOS name: `dc_flash.bin` MD5: `0a93f7940c455905bea6e392dfde92a4` </ul> |
+| Sega - Dreamcast | Redump | Unknown | Create a subfolder within Lakka's `system` folder called `dc`. Copy two Dreamcast BIOS files to the new `dc` subfolder:<ul><li>BIOS Name: `dc_boot.bin` MD5: `e10c53c2f8b90bab96ead2d368858623` <li>BIOS name: `dc_flash.bin` MD5: `0a93f7940c455905bea6e392dfde92a4` </ul> |
 | Sega - Game Gear | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Master System - Mark III  | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | Yes | One of three different BIOS files (depending on region) are needed for ROMs which use the system's expansion CD-ROM drive<ul><li>MegaCD Japan BIOS name:`bios_CD_J.bin` MD5:`2efd74e3232ff260e371b99f84024f7f` <li>SegaCD US BIOS name:`bios_CD_U.bin` MD5:`278a9397d192149e84e820ac621a8edd` <li>MegaCD Europe BIOS name:`bios_CD_E.bin` MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
