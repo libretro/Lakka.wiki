@@ -1,8 +1,10 @@
 # Introduction to ROMs and BIOSes
 In general, two types of files must be copied to the Lakka system in order for RetroArch emulate a game or other software: ROMs and BIOS images. Note that some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image.
 
+Lakka are default folders for storing ROMs and system BIOSes. To change these settings, visit the configuration menu:  
+
 ### ROM storage and organization
-Game ROMs must be placed in subfolders within the `roms` folder. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images.
+Game ROMs must be placed in subfolders within the `roms` folder unless a custom folder has been selected manually. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images.
 
 Many users sort their ROMs into subfolders named after the system which the ROMs belong to. This results in a subfolder system such as:
 
@@ -16,7 +18,7 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
          etc.
 
 ### BIOS storage and organization
-Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below.
+Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below. The location of the `system` folder may also be customized within the Directory configuration menu.
 
 # ROM scanning and playlist generation
 Lakka incorporates a ROM scanning system to produce the playlists in Lakka's horizontal menu. Each ROM stored in a folder being scanned by the playlist generator is checked against a database of ROMs that are known to be good copies. If you would like to generate playlists without the aid of the generator, or generate playlists for systems that do not have generator support yet, [the playlist file format has been documented](Playlists).
@@ -26,8 +28,7 @@ The most successful approach to adding ROMs to Lakka is to use ROM sets that hav
 Please note: ClrMamePro and ROMVault are powerful, but also complex and not friendly to new users. The RetroPie documentation has [a helpful guide for those getting started with ClrMamePro](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) that is focused on MAME ROMs but is applicable to other kinds of ROMs as well. The Lakka forums are also a good place to learn more about how to identify and prepare ROMs for Lakka.
 
 # BIOS images
-Some libretro cores require a system or "BIOS" image to work. [BIOS images must be placed in the `system` folder of your Lakka installation](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). The **BIOS and other notes** column [in the table below](ROMs-and-BIOSes#rom-and-bios-requirements-table) includes information about how to configure systems which require BIOS images for emulation. 
-Also, you must enter the path to BIOS files in Lakka: Settings -> Directory -> System dir -> /storage/system/.
+Some libretro cores require a system or "BIOS" image to work. [BIOS images must be placed in the `system` folder of your Lakka installation](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). The **BIOS and other notes** column [in the table below](ROMs-and-BIOSes#rom-and-bios-requirements-table) includes information about how to configure systems which require BIOS images for emulation.
 
 ## ROM and BIOS requirements table
 **Remember: Linux is a case sensitive system. Please name BIOS files exactly according to this table.** [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
@@ -76,7 +77,7 @@ Also, you must enter the path to BIOS files in Lakka: Settings -> Directory -> S
 | Sega - Saturn | Redump | No | BIOS name:`saturn_bios.bin` MD5:`unknown` According to Yabuse libretro docs, "any Saturn BIOS file should be good to go." A US BIOS with an MD5 of `f273555d7d91e8a5a6bfd9bcf066331c` may be a good choice.|
 | Sega - SG-1000 | None | Yes | N\A |
 | Sony - PlayStation | Redump | Yes | One of three different BIOS files may be required depending on the region of the ROM which is being played. <ul><li>Japan BIOS `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` <li>US BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` <li>Europe BIOS name:`bios_CD_E.bin` (rename from `scph7003.bin`) MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
-| Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `a93fc411c1ce7d001a2a812643c70085` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP. You also need lang and flash0 folders and the contents of the assets folder , from [libretro's PPSSPP]( https://github.com/libretro/libretro-ppsspp) core [more info](https://wiki.libretro.com/index.php?title=PPSSPP ).|
+| Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `a93fc411c1ce7d001a2a812643c70085` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP along with two new folders named `lang` and `flash0` as well as the contents of the assets folder from [libretro's PPSSPP]( https://github.com/libretro/libretro-ppsspp) core [more info](https://wiki.libretro.com/index.php?title=PPSSPP ).|
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | Yes | N/A |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| Yes | N/A | 
 
