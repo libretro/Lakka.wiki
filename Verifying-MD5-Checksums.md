@@ -23,8 +23,9 @@ Alternatively, [md5summer](http://md5summer.org), is another option.
 ### Linux
 md5sum should be available by default. If otherwise, install coreutils package.
 
-1. Open a Terminal
-2. Type `md5sum XXXX` where XXXX is the name of your BIOS.
+1. Open a Terminal.
+2. Go to directory where files are placed by typing: `cd /path/to/directory/`.
+3. Type `md5sum XXXX` where XXXX is the name of your BIOS.
 
 ### Mac
 1. Open a Terminal
