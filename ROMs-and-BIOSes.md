@@ -76,7 +76,7 @@ Also, you must enter the path to BIOS files in Lakka: Settings -> Directory -> S
 | Sega - Saturn | Redump | No | BIOS name:`saturn_bios.bin` MD5:`unknown` According to Yabuse libretro docs, "any Saturn BIOS file should be good to go." A US BIOS with an MD5 of `f273555d7d91e8a5a6bfd9bcf066331c` may be a good choice.|
 | Sega - SG-1000 | None | Yes | N\A |
 | Sony - PlayStation | Redump | Yes | One of three different BIOS files may be required depending on the region of the ROM which is being played. <ul><li>Japan BIOS `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` <li>US BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` <li>Europe BIOS name:`bios_CD_E.bin` (rename from `scph7003.bin`) MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
-| Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `a93fc411c1ce7d001a2a812643c70085` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP. You also need lang and flash0 folders and the contents of the assets folder , from [libretro's PPSSPP]( https://github.com/libretro/libretro-ppsspp) core a more [info](https://wiki.libretro.com/index.php?title=PPSSPP ).|
+| Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `a93fc411c1ce7d001a2a812643c70085` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP. You also need lang and flash0 folders and the contents of the assets folder , from [libretro's PPSSPP]( https://github.com/libretro/libretro-ppsspp) core [more info](https://wiki.libretro.com/index.php?title=PPSSPP ).|
 | SNK - Neo Geo Pocket | No-Intro 2016-01-013 | Yes | N/A |
 | SNK - Neo Geo Pocket Color | No-Intro 2016-01-013| Yes | N/A | 
 
