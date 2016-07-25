@@ -66,6 +66,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Nintendo - Virtual Boy  | No-Intro 2016-01-03 | Yes | N/A |
 | Quake | Unknown | Unknown | N/A |
 | Phillips - Videopac+ | No-Intro 2016-01-03? | Yes | o2rom.bin? Same as Magnavox Oddessy2? |
+| ScummVM | None | No | N\A |
 | Sega - 32X | No-Intro 2016-01-03 | Yes | N/A |
 | Sega - Dreamcast | Redump | Unknown | Create a subfolder within Lakka's `system` folder called `dc`. Copy two Dreamcast BIOS files to the new `dc` subfolder:<ul><li>BIOS Name: `dc_boot.bin` MD5: `e10c53c2f8b90bab96ead2d368858623` <li>BIOS name: `dc_flash.bin` MD5: `0a93f7940c455905bea6e392dfde92a4` </ul> |
 | Sega - Game Gear | No-Intro 2016-01-013 | Yes | N/A |
