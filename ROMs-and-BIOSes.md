@@ -26,7 +26,8 @@ The most successful approach to adding ROMs to Lakka is to use ROM sets that hav
 Please note: ClrMamePro and ROMVault are powerful, but also complex and not friendly to new users. The RetroPie documentation has [a helpful guide for those getting started with ClrMamePro](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) that is focused on MAME ROMs but is applicable to other kinds of ROMs as well. The Lakka forums are also a good place to learn more about how to identify and prepare ROMs for Lakka.
 
 # BIOS images
-Some libretro cores require a system or "BIOS" image to work. [BIOS images must be placed in the `system` folder of your Lakka installation](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). The **BIOS and other notes** column [in the table below](ROMs-and-BIOSes#rom-and-bios-requirements-table) includes information about how to configure systems which require BIOS images for emulation.
+Some libretro cores require a system or "BIOS" image to work. [BIOS images must be placed in the `system` folder of your Lakka installation](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). The **BIOS and other notes** column [in the table below](ROMs-and-BIOSes#rom-and-bios-requirements-table) includes information about how to configure systems which require BIOS images for emulation. 
+Also, you must enter the path to BIOS files in Lakka: Settings -> Directory -> System dir -> /storage/system/.
 
 ## ROM and BIOS requirements table
 **Remember: Linux is a case sensitive system. Please name BIOS files exactly according to this table.** [Read more about the filesystem and how to access it](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) in order to transfer BIOS or ROM files to Lakka.
