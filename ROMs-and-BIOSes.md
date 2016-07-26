@@ -4,7 +4,7 @@ In general, two types of files must be copied to the Lakka system in order for R
 Lakka are default folders for storing ROMs and system BIOSes. To change these settings, visit the configuration menu:  
 
 ### ROM storage and organization
-Game ROMs must be placed in subfolders within the `roms` folder unless a custom folder has been selected manually. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images **except for the Sega Saturn system.**
+Game ROMs must be placed in subfolders within the `roms` folder unless a custom folder has been selected manually. Generally, ROMs should be zipped, except for CD images which vary based on the database used to validate the particular system. Please see the ROMs and BIOSes table below for more information.
 
 Many users sort their ROMs into subfolders named after the system which the ROMs belong to. This results in a subfolder system such as:
 
