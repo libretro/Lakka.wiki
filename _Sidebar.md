@@ -12,6 +12,7 @@
   * [Verifying MD5 Checksums](Verifying-MD5-Checksums)
 * [Playlists](Playlists)
 * [The Live USB Mode](The-Live-USB-Mode)
+* [Creating log files for troubleshooting](Creating-log-files)
 
 ## Configuring Lakka
 
