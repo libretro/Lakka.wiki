@@ -4,7 +4,7 @@ In general, two types of files must be copied to the Lakka system in order for R
 Lakka are default folders for storing ROMs and system BIOSes. To change these settings, visit the configuration menu:  
 
 ### ROM storage and organization
-Game ROMs must be placed in subfolders within the `roms` folder unless a custom folder has been selected manually. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images.
+Game ROMs must be placed in subfolders within the `roms` folder unless a custom folder has been selected manually. Generally, ROMs should be zipped, except for CD images: Lakka's emulators prefer the format **BIN+CUE** for CD images **except for the Sega Saturn system.**
 
 Many users sort their ROMs into subfolders named after the system which the ROMs belong to. This results in a subfolder system such as:
 
@@ -74,7 +74,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Sega - Game Gear | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Master System - Mark III  | No-Intro 2016-01-013 | Yes | N/A |
 | Sega - Mega Drive - Genesis | No-Intro 2016-01-03 | Yes | One of three different BIOS files (depending on region) are needed for ROMs which use the system's expansion CD-ROM drive<ul><li>MegaCD Japan BIOS name:`bios_CD_J.bin` MD5:`2efd74e3232ff260e371b99f84024f7f` <li>SegaCD US BIOS name:`bios_CD_U.bin` MD5:`278a9397d192149e84e820ac621a8edd` <li>MegaCD Europe BIOS name:`bios_CD_E.bin` MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
-| Sega - Saturn | Redump | No | BIOS name:`saturn_bios.bin` MD5:`unknown` According to Yabuse libretro docs, "any Saturn BIOS file should be good to go." A US BIOS with an MD5 of `f273555d7d91e8a5a6bfd9bcf066331c` may be a good choice.|
+| Sega - Saturn | Unknown | No | BIOS name:`saturn_bios.bin` MD5:`unknown` According to Yabuse libretro docs, "any Saturn BIOS file should be good to go." A US BIOS with an MD5 of `f273555d7d91e8a5a6bfd9bcf066331c` may be a good choice.|
 | Sega - SG-1000 | None | Yes | N\A |
 | Sony - PlayStation | Redump | Yes | One of three different BIOS files may be required depending on the region of the ROM which is being played. <ul><li>Japan BIOS `scph5500.bin` MD5: `8dd7d5296a650fac7319bce665a6a53c` <li>US BIOS name: `scph5501.bin` MD5: `490f666e1afb15b7362b406ed1cea246` <li>Europe BIOS name:`bios_CD_E.bin` (rename from `scph7003.bin`) MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
 | Sony - PlayStation Portable | No-Intro | Yes | BIOS name: `ppge_atlas.zim` MD5: `a93fc411c1ce7d001a2a812643c70085` ppge_atlas.zim must be placed within the system folder inside a subfolder called PPSSPP along with two new folders named `lang` and `flash0` as well as the contents of the assets folder from [libretro's PPSSPP]( https://github.com/libretro/libretro-ppsspp) core [more info](https://wiki.libretro.com/index.php?title=PPSSPP ).|
