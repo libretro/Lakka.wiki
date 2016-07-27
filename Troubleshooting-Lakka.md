@@ -1,6 +1,13 @@
 When problems arise during the operation of Lakka, it can be helpful for the developers and other volunteers to have system log information in order to find a solution.
 
-This page is intended to help users access logs and copy them to the forums and the github issue tracker. The information already found in [Accessing the Lakka Command Line Interface](Accessing-Lakka-command-line-interface) can be very helpful during this process as well. The following procedures assume that the user has logged into Lakka via SSH.
+When requesting help with a Lakka issue, please include:
+
+1. A description of the problem
+2. The hardware that you are using
+3. A system log recorded when the problem occurs (if possible) along with any other logs that are relevant
+3. If the issue involves emulator or ROM performance, the name of [the DAT which your ROM has been validated against](ROMs-and-BIOSes#rom-and-bios-requirements-table).
+
+The information found in [Accessing the Lakka Command Line Interface](Accessing-Lakka-command-line-interface) can be very helpful during this process as well. The following procedures assume that the user has logged into Lakka via SSH.
 
 ## Lakka system logs
 
