@@ -12,6 +12,7 @@ The information found in [Accessing the Lakka Command Line Interface](Accessing-
 
 ## Lakka system logs
 Stop the `retroarch` service and then restart it with this command: `systemctl stop retroarch.service ; retroarch -v`.
+
 After the service restarts, the system log will begin appearing via stdout in the terminal window where it can be copy-pasted to another location.
 
 ## Audio device logs
