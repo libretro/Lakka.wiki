@@ -7,7 +7,9 @@ Lakka includes an internal database that can be used to scan ROMs from many kind
 Generally speaking, Lakka will detect and use the correct core for use with the ROMs that are used as part of a playlist. Under some circumstances, it may be useful to manually set Lakka to use a particular core for one of its playlists. This can be accomplished within the `Playlists` submenu in the Lakka settings.
 
 ## Playlist file format
-Each playlist is a plain text file (with Unix-style newlines) and the .lpl extension. Each entry in a playlist must be composed of 6 lines. For example:
+Each playlist is a plain text file (with Unix-style newlines) and the .lpl extension. Each entry in a playlist must be composed of 6 lines. **If you are creating a playlist file on a Windows PC, please take care to ensure that the playlist file is in Unix format**. Notepad, the text editor included with Windows, does not support Unix format. Notepad++ is one free Windows editor that can create Unix text files and convert existing files to Unix format.
+
+Example playlist entry:
 
     /storage/roms/n64/Legend of Zelda, The - Ocarina of Time (USA).n64
     Legend of Zelda, The - Ocarina of Time (USA)
