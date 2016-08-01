@@ -140,3 +140,7 @@ Also, you should add the MAC address of each of your remote controllers in **/st
     HIDD_OPTIONS="--connect xx:xx:xx:xx:xx:xx --connect xx:xx:xx:xx:xx:xx"
 
 This causes bluez to always try to connect to those controllers.
+
+# Using a Wii Remote via a Mayflash DolphinBar
+
+TODO
