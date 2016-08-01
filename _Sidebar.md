@@ -21,6 +21,7 @@
 * [Menu drivers](Menu-drivers)
 * [Input settings](Input-settings)
   * [Wireless Dualshock](Wireless-Dualshock)
+  * [Wii Remote](Wii-Remote)
 * [Audio settings](Audio-settings)
 * [Video settings](Video-settings)
 * [Network settings](Network-settings)
