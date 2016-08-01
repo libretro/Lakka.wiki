@@ -2,7 +2,7 @@ Lakka can be configured to load a new wallpaper for each system icon on the hori
 
 ![Dynamic Wallpapers in action](images/dyn-wallpapers.png)
 
-`Dynamic Wallpaper` must be enabled in the `Menu` settings.
+`Dynamic Wallpaper` must be enabled in the `Menu` settings. **Please note that the 'Ribbon' must be disabled in order for the wallpaper to appear.**
 
 ![Enabling Dynamic Wallpapers](images/dyn-wallpapers-enable.png)
 
