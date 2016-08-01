@@ -1,4 +1,6 @@
-**Note:** In recent versions of Lakka, bluetooth pairing has been simplified. Under most circumstances, the only steps required are:
+## THIS GUIDE IS STILL UNDER DEVELOPMENT ##
+
+**Note:** Under most circumstances, the only steps required are:
 
 1. Start bluetooth in the **`Lakka Services`** menu 
 2. Plug and unplug your controller
