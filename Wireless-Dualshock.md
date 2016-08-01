@@ -1,8 +1,10 @@
-**Note:** In recent versions of Lakka, DualShock pairing have been simplified. You can start bluetooth in the **Lakka Services** and after plugging/unplugging your controller, it should be paired automatically.
+**Note:** In recent versions of Lakka, DualShock pairing has been simplified. Under most circumstances, the only steps required are:
 
-If not, read the following guide.
+1. Start bluetooth in the **`Lakka Services`** menu 
+2. Plug and unplug your controller
+3. Lakka should now pair the controller automatically.
 
-All the following commands have to be executed on your Lakka Box using the [Command Line Interface](Accessing-Lakka-command-line-interface)
+If automatic pairing does not succeed, please follow the following guide. All the following commands have to be executed on your Lakka box using the [Command Line Interface](Accessing-Lakka-command-line-interface)
 
 ## Enabling bluetooth
 
