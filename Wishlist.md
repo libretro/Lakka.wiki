@@ -13,6 +13,7 @@ Important:
 
 Less important:
 
+ * Intel Compute Stick
  * Chinese clones of DualShock 3
  * SD cards and Micro SD cards of various sizes
  * Official Wii U GameCube adapter
