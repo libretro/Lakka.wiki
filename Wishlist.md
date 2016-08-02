@@ -34,6 +34,8 @@ Postal Address (subject to change, let contact me before sending)
 
 | Date         | Amount   | Donator        | Note                                                    |
 |--------------|----------|----------------|---------------------------------------------------------|
+| 29 july 2016 | 50€      | Francesco Maida  |   |
+| 30 june 2016 | $33USD   | Cobin Bluth  |   |
 | 28 may 2016  | $30USD   | pierluigi tomasicchio  |   |
 | 15 may 2016  | 10€      | World Archive Center  |   |
 | 13 may 2016  | $50USD   | Thi Tran  |   |
