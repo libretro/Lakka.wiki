@@ -78,15 +78,7 @@ A [list](https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/ude
 
 ### How do I debug RetroArch?
 
-Login using [SSH](Accessing-Lakka-command-line-interface#ssh), and stop retroarch.service:
-
-    $ systemctl stop retroarch
-
-Launch retroarch manually:
-
-    $ LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1
-
-And you will [get](Accessing-Lakka-filesystem#file-transfer-via-scp) the log in log.txt file.
+Please see the documentation for [Troubleshooting Lakka](Troubleshooting-Lakka).
 
 ### How do I overclock Raspberry Pi CPU?
 
