@@ -12,13 +12,13 @@ The information found in [Accessing the Lakka Command Line Interface](Accessing-
 
 ### Option A: Copying from the terminal window
 
-    1. Restart the `retroarch` service in 'verbose' mode with this command: `systemctl stop retroarch.service ; retroarch -v`.
-    2. Keep the terminal window open. After the service restarts, the system log will begin appearing via stdout in the window where it can be copy-pasted to another location.
+1. Restart the `retroarch` service in 'verbose' mode with this command: `systemctl stop retroarch.service ; retroarch -v`.
+2. Keep the terminal window open. After the service restarts, the system log will begin appearing in the window where it can be copy-pasted to another location.
 
 ### Option B: Creating a log file
 
-    1. Restart the `retroarch` service in 'verbose' mode with this command: `systemctl stop retroarch.service ; LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1`.
-    2. The file `log.txt` is now stored in the home directory. You can now copy the log file off of the Lakka system via an [SCP file transfer](Accessing-Lakka-filesystem#file-transfer-via-scp).
+1. Restart the `retroarch` service in 'verbose' mode with this command: `systemctl stop retroarch.service ; LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1`.
+2. The file `log.txt` is now stored in the home directory. You can now copy the log file off of the Lakka system via an [SCP file transfer](Accessing-Lakka-filesystem#file-transfer-via-scp).
 
 ## Audio device logs
 `aplay-L` enumerates audio devices which have been detected by Lakka.
