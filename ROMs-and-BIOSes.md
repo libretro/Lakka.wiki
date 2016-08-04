@@ -40,7 +40,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 |---|---|---|---|---|
 | 2048   | Unknown | Unknown | N/A |
 | 3DO - 3DO | Unknown | Unknown | BIOS name:`panafz10.bin` MD5: `51f2f43ae2f3508a14d9f56597e2d3ce`|
-| Atari - 2600 | None | No* | The Atarimania ROM Hunter Atari 2600 VCS ROM Collection (TorrentZipped) works well with this emulator, although there is currently no automatic playlist support. * [A pre-compiled playlist is available in the forums](http://libretro.com/forums/showthread.php?t=6329&p=42736).|
+| Atari - 2600 | [Atarimania \(ROM Hunter v11\)](https://github.com/libretro/libretro-database/files/400677/Atari.2600.-.Rom.Hunter.V11.TorrentZipped.Original.ROMs.zip) | No* | The Atarimania ROM Hunter Atari 2600 VCS ROM Collection is not currently supported by Lakka's playlist generator, but support will arrive in a forthcoming update. * [Meanwhile, a pre-compiled playlist is available in the forums](http://libretro.com/forums/showthread.php?t=6329&p=42736).|
 | Atari - 7800 | [No-Intro 2016-01-03](http://datomatic.no-intro.org/) | Yes | BIOS name: `7800 BIOS (U).rom` MD5:`0763f1ffb006ddbe32e52d497ee848ae` |
 | Atari - Jaguar |[No-Intro 2016-01-03](http://datomatic.no-intro.org/)  for cartridge titles, [Redump](http://redump.org/) for CD-ROM titles | Yes | N/A |
 | Atari - Lynx | [No-Intro 2016-01-03](http://datomatic.no-intro.org/)  | Yes | BIOS name: `lynxboot.img` MD5:`FCD403DB69F54290B51035D82F835E7B` |
