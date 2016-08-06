@@ -49,7 +49,7 @@ Some libretro cores require a system or "BIOS" image to work. [BIOS images must 
 | Cave Story | Unknown | Unknown | N/A |
 | Dinothawr  | Unknown | Unknown | N/A |
 | FFmpeg  | N/A | No | N/A |
-| Final Burn Alpha 0.2.97.38 Non-Merged | [FB Alpha 0.2.97.38 Non-Merged](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | Copy the `roms` folder from the FB Alpha ROM set to the Lakka `roms` folder. Rename this new FB Alpha folder `FB Alpha 0.2.97.38` |
+| Final Burn Alpha 0.2.97.38 | [FB Alpha 0.2.97.38 Non-Merged](https://drive.google.com/file/d/0B2TMeZ6iEFvHamozOVVZQkpUVHM/view?usp=sharing) | Yes | Copy the `roms` folder from the FB Alpha ROM set to the Lakka `roms` folder. Rename this new FB Alpha folder `FB Alpha 0.2.97.38` |
 | GCE - Vectrex | [No-Intro 2016-01-03](http://datomatic.no-intro.org/)  | Yes | N/A |
 | Id Software - Doom | Unknown | Unknown | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 |Lutro  | Unknown | Unknown | N/A |
