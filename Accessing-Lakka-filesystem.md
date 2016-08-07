@@ -49,7 +49,7 @@ Generally speaking, Lakka will be able to connect to any home or small business 
 | 5. Connect the Ethernet cable between the Lakka system and the Windows 10 host | [![Ethernet cable connectors](https://upload.wikimedia.org/wikipedia/commons/b/ba/Cat_5.jpg)](https://upload.wikimedia.org/wikipedia/commons/b/ba/Cat_5.jpg) |
 | 6. After a moment, you should be able to access the Lakka system via Samba by typing `\\lakka\` in the address bar in Windows Explorer | [![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)](http://i.imgur.com/kYaammP.png) |
 
-**Please note: we strongly recommend disabling internet connection sharing once you have finished interfacing with the Lakka system.**
+Note: we strongly recommend disabling internet connection sharing once you have finished interfacing with the Lakka system.
 
 #### Network Lakka to a Linux host 
 
@@ -127,4 +127,4 @@ Lakka offers the possibility to store your ROMs on an external USB drive.
 
 Your USB drive must be formatted as FAT, NTFS or ext2/3/4. Store some ROMs on it, and plug it in your Lakka Box. The partition will be mounted automatically in a new folder under `/storage/roms/`, and your ROMs will appear in the menu. Please note that installing Lakka itself to an external USB hard drive is also an option.
 
-**Note:** If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.
+Note: If you are using Lakka for PC in live USB mode, you should be able to access the hard drives of the host computer.

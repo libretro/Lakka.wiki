@@ -58,7 +58,7 @@ Result:
 
 ![Custom playlist](images/fba-playlist.png)
 
-**Note:** A More robust script can be found in [this forum post](http://libretro.com/forums/showthread.php?t=4549)
+Note: A More robust script can be found in [this forum post](http://libretro.com/forums/showthread.php?t=4549)
 
 ## Icons
 

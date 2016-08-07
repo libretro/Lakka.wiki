@@ -1,7 +1,8 @@
 ## THIS GUIDE IS STILL UNDER DEVELOPMENT ##
+
 This Wii Remote guide is based on the [Wireless DualShock guide](Wireless-Dualshock) which may also be useful until the Wii Remote guide is complete.
 
-**Note:** Under most circumstances, the only steps required are:
+Under most circumstances, the only steps required are:
 
 1. Start bluetooth in the **`Lakka Services`** menu 
 2. Plug and unplug your controller

@@ -16,4 +16,4 @@ Once your Thumbnail files are in place, go to `Menu Settings`, and change the `T
 
 Users who wish to create their own thumbnails for use with Lakka can do so by naming and locating the image files according to the RetroArch naming convention. Images must use the PNG format and must placed in the Thumbnails directory: `/storage/thumbnails`. Thumbnails should follow this naming convention: `/storage/thumbnails/Playlist_Name/Game_Name.png`
 
-**Note:** The Thumbnails directory is configurable. If you prefer to store the thumbnails in another location, you can change the `Thumbnails Dir` setting in the `Directory Settings`.
+Note: The Thumbnails directory is configurable. If you prefer to store the thumbnails in another location, you can change the `Thumbnails Dir` setting in the `Directory Settings`.
