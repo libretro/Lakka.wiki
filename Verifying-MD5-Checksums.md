@@ -15,8 +15,7 @@ The open-source **HashCheck Shell Extension** featured in these screenshots make
 ### Windows 7
 [MD5sums](http://www.pc-tools.net/win32/md5sums/) is a lightweight and portable tool that works hassle-free using the drag-&-drop method. Simply drag each file over md5sums.exe and the resulting sum will be displayed. BIOS files, usually light on size, will be displayed immediately, however, ROMs, typically large files, will produce a percentage bar indicating when to expect the output.
 
-| ![MD5sums.exe](http://i.imgur.com/3X4Scrp.gif) |
-|:---|
+![MD5sums.exe](http://i.imgur.com/3X4Scrp.gif)
 
 Alternatively, [md5summer](http://md5summer.org), is another option.
 
