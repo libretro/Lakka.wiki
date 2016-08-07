@@ -18,4 +18,4 @@ Set the player 1 mode to Multitap (can be named differently depending on the cur
 
 Go back to the game, you should now be able to play with more than 2 friends.
 
-**Note:** A bug affects multitap support for certain games in the snes9x-next and pocketsnes cores.
+Note: A bug affects multitap support for certain games in the snes9x-next and pocketsnes cores.

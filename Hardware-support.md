@@ -6,7 +6,7 @@ The first section is composed of a table showing the level of support for each s
 
 This table shows which systems can be emulated on each of our supported hardware.
 
-|                 |RPi  |RPi2 |RPi3 |a10 |a20 |imx6 |C1 |XU3 |PC* |
+|                 |RPi  |RPi2 |RPi3 |a10 |a20 |imx6 |C1 |XU3 |PC |
 |-----------------|-----|-----|-----|----|----|-----|---|----|---|
 |2048             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
 |3DO              |-    |-    |-    |-   |-   |-    |-  |-   |A  |
@@ -43,7 +43,7 @@ This table shows which systems can be emulated on each of our supported hardware
 |Virtual Boy      |-    |-    |-    |?   |?   |?    |?  |?   |A  |
 |WonderSwan Color |-    |?    |A    |?   |?   |?    |?  |?   |A  |
 
-* Please note that the hardware of a PC can vary significantly, this impacts performance accordingly.Also note that Nintendo 64 currently fails on 32 bit PC.
+Note: The hardware of a PC can vary significantly, this impacts performance accordingly. Also note that Nintendo 64 currently fails on 32 bit PC.
 
 Meaning of grades:
     
