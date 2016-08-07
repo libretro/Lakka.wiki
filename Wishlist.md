@@ -29,7 +29,7 @@ Postal Address (subject to change, let contact me before sending)
     84120 PERTUIS
     FRANCE
 
-**Warning:** Please check that all the custom fees are paid before sending a package. I had to refuse a package because the postman were asking me to pay a huge custom fee to receive a package. I can't afford that.
+Warning: Please check that all the custom fees are paid before sending a package. I had to refuse a package because the postman were asking me to pay a huge custom fee to receive a package. I can't afford that.
 
 ## Money received
 
