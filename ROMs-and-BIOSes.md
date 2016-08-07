@@ -21,12 +21,9 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
 Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below. The location of the `system` folder may also be customized within the Directory configuration menu.
 
 # ROM scanning and playlist generation
+The most successful approach for adding ROMs to Lakka is to use ROM sets that have been validated by software like ClrMamePro or ROMVault. These programs check your collection of ROMs against the same database of ROMs that are used by the playlist generator. **Information about which databases to use to validate ROMs can be found in the table below.**
+
 Lakka incorporates a ROM scanning system to produce the playlists in Lakka's horizontal menu. Each ROM stored in a folder being scanned by the playlist generator is checked against a database of ROMs that are known to be good copies. If you would like to generate playlists without the aid of the generator, or generate playlists for systems that do not have generator support yet, [the playlist file format has been documented](Playlists).
-
--------
-**Important Note**: The most successful approach for adding ROMs to Lakka is to use ROM sets that have been validated by software like ClrMamePro or ROMVault. These programs check your collection of ROMs against the same database of ROMs that are used by the playlist generator. **Information about which databases to use to validate ROMs can be found in the table below.**
-
--------
 
 Please note: ClrMamePro and ROMVault are powerful, but also complex and not friendly to new users. The RetroPie documentation has [a helpful guide for those getting started with ClrMamePro](https://github.com/RetroPie/RetroPie-Setup/wiki/Managing-ROMs) that is focused on MAME ROMs but is applicable to other kinds of ROMs as well. The Lakka forums are also a good place to learn more about how to identify and prepare ROMs for Lakka.
 
