@@ -1,8 +1,6 @@
 # Introduction to ROMs and BIOSes
 In general, two types of files must be copied to the Lakka system in order for RetroArch emulate a game or other software: ROMs and BIOS images. Note that some of the consoles and arcade systems that can be emulated by Lakka have built-in support and do not require a BIOS image.
 
-Lakka are default folders for storing ROMs and system BIOSes. To change these settings, visit the configuration menu:  
-
 ### ROM storage and organization
 Game ROMs must be placed in subfolders within the `roms` folder unless a custom folder has been selected manually. Generally, ROMs should be zipped, except for CD images which vary based on the database used to validate the particular system. Please see the ROMs and BIOSes table below for more information.
 
@@ -18,10 +16,10 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
          etc.
 
 ### BIOS storage and organization
-Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below. The location of the `system` folder may also be customized within the Directory configuration menu.
+Generally, system images (BIOS images) must be placed in the `system` folder although there are certain exceptions described in the table below. Users may also designate a custom `system` folder location via the Lakka settings system.
 
 # ROM scanning and playlist generation
-**The most successful approach for adding ROMs to Lakka is to use ROM sets that have been validated by software like ClrMamePro or ROMVault. These programs check your collection of ROMs against the same database of ROMs that are used by the playlist generator.** Information about which databases to use to validate ROMs can be found in the table below.
+**The most successful approach for adding ROMs to Lakka is to use ROM sets that have been validated by software like ClrMamePro or ROMVault. These programs check your ROMs against the same database of ROMs that are used by the playlist generator.** Information about which databases to use to validate ROMs can be found in the table below.
 
 Lakka incorporates a ROM scanning system to produce the playlists in Lakka's horizontal menu. Each ROM stored in a folder being scanned by the playlist generator is checked against a database of ROMs that are known to be good copies. If you would like to generate playlists without the aid of the generator, or generate playlists for systems that do not have generator support yet, [the playlist file format has been documented](Playlists).
 
