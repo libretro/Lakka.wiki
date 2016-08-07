@@ -1,6 +1,6 @@
 Lakka takes its inspiration from projects like [RetroPie](https://github.com/petrockblog/RetroPie-Setup) and [PiMAME](https://github.com/ssilverm/PiMAME) that demonstrate the potential of combining a dedicated Linux environment with game emulation frontend software running on a small, low-power development board. However, those projects only support Raspberry Pi hardware.
 
-Lakka's OpenELEC architecture and fast cross-compilation makes it possible to create optimized builds for a variety of hardware. Lakka supports many systems, including a variety of development boards, embedded/mobile systems, and tiny PCs. Examples include the Cubieboard, the Hummingboard, and Odroid along with builds for 32-bit and 64-bit PC systems. [Learn more in "Hardware Support"](Hardware-support).
+Lakka's OpenELEC architecture and fast cross-compilation makes it possible to create optimized builds for a variety of hardware. Lakka supports many systems, including development boards, embedded/mobile systems, and tiny PCs. Examples include the Cubieboard, the Hummingboard, and Odroid along with builds for 32-bit and 64-bit PC systems. [Learn more in "Hardware Support"](Hardware-support).
 
 #### Integration with RetroArch
 RetroPie uses [EmulationStation](https://github.com/Aloshi/EmulationStation) as frontend, while Lakka integrates directly with RetroArch. This choice does slow down Lakka core performance on the lowest-powered development boards, but also offers the following advantages:
