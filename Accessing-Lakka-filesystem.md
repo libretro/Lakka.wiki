@@ -1,4 +1,4 @@
-It is necessary to access the Lakka filesystem in order to accomplish tasks such as adding [ROMs or BIOSes](ROMs-and-BIOSes). Access to the filesystem also makes it possible to content like screenshots or savefiles from Lakka. **There are two overall approaches to gaining access to the Lakka filesystem:**
+It is necessary to access the Lakka filesystem in order to accomplish tasks such as adding [ROMs](ROMs) or [BIOSes](BIOSes). Access to the filesystem also makes it possible to content like screenshots or savefiles from Lakka. **There are two overall approaches to gaining access to the Lakka filesystem:**
 
  * Network access
  * Attaching the Lakka drive to a host system running Windows, Linux, or OS X
