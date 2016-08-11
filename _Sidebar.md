@@ -44,6 +44,7 @@
 
 ## Emulator tips
 
+ * [Arcade](Arcade)
  * [Nintendo 64](Nintendo-64)
  * [PlayStation](PlayStation)
  * [Dreamcast](Dreamcast)
