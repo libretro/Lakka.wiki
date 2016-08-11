@@ -1,7 +1,7 @@
 Playlists are the lists of games displayed under each joypad icon in the Lakka graphical interface. Playlists can be generated automatically by the ROM scanning process or be created by users and uploaded to the Lakka device. Playlists are located within the **playlists** folder [which is accessible via SAMBA](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/). 
 
 ## Automatic playlist generation
-Lakka includes an internal database that can be used to scan ROMs from many kinds of systems in order to automatically generate playlists. In order for the playlist scanner to recognize the ROMs from these systems, they must be formatted according to a standard which varies from system to system. [Read more about which ROM sets work well with Lakka's playlist generator on the ROMs and BIOSes page.](http://www.lakka.tv/doc/ROMs-and-BIOSes/)
+Lakka includes an internal database that can be used to scan ROMs from many kinds of systems in order to automatically generate playlists. In order for the playlist scanner to recognize the ROMs from these systems, they must be formatted according to a standard which varies from system to system.
 
 ## Manually setting the Core for a playlist
 Generally speaking, Lakka will detect and use the correct core for use with the ROMs that are used as part of a playlist. Under some circumstances, it may be useful to manually set Lakka to use a particular core for one of its playlists. This can be accomplished within the `Playlists` submenu in the Lakka settings.
