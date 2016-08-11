@@ -53,7 +53,6 @@
  * [Multitaps](Multitaps)
  * [Rewind](Rewind)
  * [Netplay](Netplay)
- * Recording and streaming (todo)
  * [Shaders](Shaders)
  * [Achievements](Achievements)
  * [Serving ROMs from a NAS](Serving-ROMs-from-a-NAS)
@@ -64,9 +63,6 @@
 * [Contributing your joypad config](Contributing-your-joypad-config)
 * [Compiling Lakka](Compiling-Lakka)
 * [Packaging a libretro core for Lakka](Packaging-a-libretro-core-for-Lakka)
-* Updating an existing package (todo)
-* Keeping Lakka up to date with upstream OpenELEC master (todo)
-* Porting Lakka to a new device (todo)
 * [Donating hardware](Wishlist)
 
 ## Support
