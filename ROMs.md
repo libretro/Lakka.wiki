@@ -15,6 +15,10 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
 
 You are free to organize your ROMs as you prefer.
 
+Lakka supports loading ROMs from an external USB drive.
+
+It also supports loading ROMs from remote storage using network filesystems like NFS.
+
 ## ROM scanning and playlist generation
 
 Lakka uses a ROM scanning system to generate the playlists in its horizontal menu. It is a convenient way to sort your ROMs on a per-system basis.
