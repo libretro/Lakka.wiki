@@ -14,11 +14,11 @@ Warning: Linux is a case sensitive system. Please name BIOS files exactly accord
 | Atari - 7800 | 7800 BIOS (U).rom | `0763f1ffb006ddbe32e52d497ee848ae` |
 | Atari - Lynx | lynxboot.img | `FCD403DB69F54290B51035D82F835E7B` |
 | Final Burn Alpha | | BIOS goes next to the ROMs |
-| Id Software - Doom | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
-| Magnavox - Odyssey2 | BIOS name: `o2rom.bin` MD5: `562d5ebf9e030a40d6fabfc2f33139fd`|
-| MAME 2003 | BIOS goes next to the ROMs |
-| NEC - TurboGrafx 16 (PC-Engine) | Bios name:`syscard3.pce` MD5:`0754f903b52e3b3342202bdafb13efa5` |
-| NEC - PC-FX | `pcfx.bios` MD5: unknown |
+| DOOM | prboom.wad | Store prboom.wad next to the Doom WADs |
+| Magnavox - Odyssey2 | o2rom.bin | `562d5ebf9e030a40d6fabfc2f33139fd`|
+| MAME 2003 | | BIOS goes next to the ROMs |
+| NEC - PC Engine - TurboGrafx 16 | syscard3.pce | `0754f903b52e3b3342202bdafb13efa5` |
+| NEC - PC-FX | pcfx.bios |  |
 | Nintendo - Famicom Disk System | BIOS name: `disksys.rom` MD5: `ca30b50f880eb660a320674ed365ef7a` |
 | Nintendo - Game Boy Advance | BIOS name:`gba_bios.bin` MD5:`a860e8c0b6d573d191e4ec7db1b1e4f6`|
 | Phillips - Videopac+ | o2rom.bin? Same as Magnavox Oddessy2? |
