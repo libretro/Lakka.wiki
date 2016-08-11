@@ -13,11 +13,12 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
          etc.
          etc.
 
+You are free to organize your ROMs as you prefer.
 
 ## ROM scanning and playlist generation
 
-Lakka incorporates a ROM scanning system to produce the playlists in Lakka's horizontal menu.
+Lakka uses a ROM scanning system to generate the playlists in its horizontal menu.
 
-Each ROM stored in a folder being scanned by RetroArch is checked against a database.
+Each ROM stored in a folder being scanned by RetroArch is checked against a [database](https://github.com/libretro/libretro-database/tree/master/dat).
 
 If you would like to generate playlists manually, or generate playlists for systems that do not have scanning support yet, [the playlist file format has been documented](Playlists).
