@@ -19,9 +19,10 @@ Warning: Linux is a case sensitive system. Please name BIOS files exactly accord
 | MAME 2003 | | BIOS goes next to the ROMs |
 | NEC - PC Engine - TurboGrafx 16 | syscard3.pce | `0754f903b52e3b3342202bdafb13efa5` |
 | NEC - PC-FX | pcfx.bios |  |
-| Nintendo - Famicom Disk System | BIOS name: `disksys.rom` MD5: `ca30b50f880eb660a320674ed365ef7a` |
-| Nintendo - Game Boy Advance | BIOS name:`gba_bios.bin` MD5:`a860e8c0b6d573d191e4ec7db1b1e4f6`|
-| Phillips - Videopac+ | o2rom.bin? Same as Magnavox Oddessy2? |
+| Nintendo - Famicom Disk System | disksys.rom | `ca30b50f880eb660a320674ed365ef7a` |
+| Nintendo - Game Boy Advance | gba_bios.bin | `a860e8c0b6d573d191e4ec7db1b1e4f6`|
+| Phillips - Videopac+ | o2rom.bin? | Same as Magnavox Oddessy2? |
+| Sega - Dreamcast | dc_boot.bin | `e10c53c2f8b90bab96ead2d368858623` Goes under `system/dc/` |
 | Sega - Dreamcast | Create a subfolder within Lakka's `system` folder called `dc`. Copy two Dreamcast BIOS files to the new `dc` subfolder:<ul><li>BIOS Name: `dc_boot.bin` MD5: `e10c53c2f8b90bab96ead2d368858623` <li>BIOS name: `dc_flash.bin` MD5: `0a93f7940c455905bea6e392dfde92a4` </ul> |
 | Sega - Mega Drive - Genesis | [No-Intro 2016-01-03](http://datomatic.no-intro.org/) | Yes | One of three different BIOS files (depending on region) are needed for ROMs which use the system's expansion CD-ROM drive<ul><li>MegaCD Japan BIOS name:`bios_CD_J.bin` MD5:`2efd74e3232ff260e371b99f84024f7f` <li>SegaCD US BIOS name:`bios_CD_U.bin` MD5:`278a9397d192149e84e820ac621a8edd` <li>MegaCD Europe BIOS name:`bios_CD_E.bin` MD5:`e66fa1dc5820d254611fdcdba0662372`</ul> |
 | Sega - Saturn | BIOS name:`saturn_bios.bin` MD5:`unknown` According to Yabuse libretro docs, "any Saturn BIOS file should be good to go." A US BIOS with an MD5 of `f273555d7d91e8a5a6bfd9bcf066331c` may be a good choice.|
