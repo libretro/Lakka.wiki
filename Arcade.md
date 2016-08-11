@@ -42,3 +42,4 @@ Arcade ROMs are special and follow these rules:
  * Never rename an arcade ROM, the file name is an identifier that helps the emulator to know how to emulate it.
  * Arcade ROMs have versions. Each arcade emulator comes with its own ROM set. A ROM that works under MAME2003 can be incompatible with MAME2014 or FBA.
  * Arcade ROMs can have parents/children relationships. It means that a child ROM will not launch if the parent ROM is not present.
+ * ROM sets can be of two types: *merged* or *splitted*
