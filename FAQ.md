@@ -37,7 +37,7 @@ Wireless XBOX 360 controllers are supported, but they require a proprietary dong
 
 ### None of my GBA/NES/PS1 games work. Why?
 
-You need to put the [BIOS](ROMs-and-BIOSes) in the system directory.
+You need to put the [BIOS](BIOSes) in the system directory.
 
 ### I have the 3 PS1 bios, but my PS1 games are still not launching (on PC). Why?
 
