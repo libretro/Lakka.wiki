@@ -10,7 +10,6 @@
 * [Accessing Lakka command line interface](Accessing-Lakka-command-line-interface)
 * [ROMs](ROMs)
 * [BIOSes](BIOSes)
-* [ROMs and BIOSes](ROMs-and-BIOSes)
   * [Verifying MD5 Checksums](Verifying-MD5-Checksums)
 * [Playlists](Playlists)
 * [The Live USB Mode](The-Live-USB-Mode)
