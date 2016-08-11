@@ -10,10 +10,10 @@ Warning: Linux is a case sensitive system. Please name BIOS files exactly accord
 
 | System | BIOS | MD5 |
 |---|---|---|
-| 3DO - 3DO | panafz10.bin | 51f2f43ae2f3508a14d9f56597e2d3ce |
+| 3DO - 3DO | panafz10.bin | `51f2f43ae2f3508a14d9f56597e2d3ce` |
 | Atari - 7800 | 7800 BIOS (U).rom | `0763f1ffb006ddbe32e52d497ee848ae` |
-| Atari - Lynx | BIOS name: `lynxboot.img` MD5:`FCD403DB69F54290B51035D82F835E7B` |
-| Final Burn Alpha | BIOS goes next to the ROMs |
+| Atari - Lynx | lynxboot.img | `FCD403DB69F54290B51035D82F835E7B` |
+| Final Burn Alpha | | BIOS goes next to the ROMs |
 | Id Software - Doom | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
 | Magnavox - Odyssey2 | BIOS name: `o2rom.bin` MD5: `562d5ebf9e030a40d6fabfc2f33139fd`|
 | MAME 2003 | BIOS goes next to the ROMs |
