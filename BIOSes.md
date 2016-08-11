@@ -6,6 +6,8 @@ BIOS must be placed in the [system folder](http://www.lakka.tv/doc/Accessing-Lak
 
 ## BIOS requirements table
 
+This table shows the required BIOS for each system. [More up-to-date information here](https://github.com/libretro/libretro-super/tree/master/dist/info)
+
 Warning: Linux is a case sensitive system. Please name BIOS files exactly according to this table.
 
 | System | BIOS | MD5 | Comment |
