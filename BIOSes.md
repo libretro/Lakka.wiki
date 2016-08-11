@@ -8,10 +8,10 @@ BIOS must be placed in the [system folder](http://www.lakka.tv/doc/Accessing-Lak
 
 Warning: Linux is a case sensitive system. Please name BIOS files exactly according to this table.
 
-| System | BIOS | Note |
+| System | BIOS | MD5 |
 |---|---|---|
-| 3DO - 3DO | panafz10.bin | MD5: `51f2f43ae2f3508a14d9f56597e2d3ce` |
-| Atari - 7800 | 7800 BIOS (U).rom | MD5: `0763f1ffb006ddbe32e52d497ee848ae` |
+| 3DO - 3DO | panafz10.bin | 51f2f43ae2f3508a14d9f56597e2d3ce |
+| Atari - 7800 | 7800 BIOS (U).rom | `0763f1ffb006ddbe32e52d497ee848ae` |
 | Atari - Lynx | BIOS name: `lynxboot.img` MD5:`FCD403DB69F54290B51035D82F835E7B` |
 | Final Burn Alpha | BIOS goes next to the ROMs |
 | Id Software - Doom | BIOS name: `prboom.wad` MD5: unknown Store prboom.wad next to the Doom WADs |
