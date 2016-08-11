@@ -17,7 +17,7 @@ You are free to organize your ROMs as you prefer.
 
 Lakka supports loading ROMs from an external USB drive.
 
-It also supports loading ROMs from remote storage using network filesystems like NFS.
+It also supports [loading ROMs from remote storage](Serving-ROMs-from-a-NAS) using network filesystems like NFS.
 
 ## ROM scanning and playlist generation
 
