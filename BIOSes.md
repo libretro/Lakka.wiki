@@ -1,8 +1,8 @@
-Some libretro cores require a system or "BIOS" image to work.
+Some libretro cores require a [BIOS](https://en.wikipedia.org/wiki/BIOS) to work.
 
 ## BIOS storage and organization
 
-BIOS must be placed in the [system folder](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) although there are certain exceptions described in the table below.
+BIOSes must be placed in the [system folder](http://www.lakka.tv/doc/Accessing-Lakka-filesystem/) although there are certain exceptions described in the table below.
 
 ## BIOS requirements table
 
