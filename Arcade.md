@@ -44,6 +44,6 @@ Arcade ROMs are special and follow these rules:
  * Arcade ROMs can have parents/children relationships. It means that a child ROM will not launch if the parent ROM is not present.
  * ROM sets can be of two types: *merged* or *splitted*. In a merged set, parent ROMs are merged into chidren ROMs, resulting in a waste of disk space and the ability to launch a child ROM without the presence of its parent.
 
-I Lakka, we recommand you to use FBA with an **FBA v0.2.97.38 splitted ROM set**.
+In Lakka, we recommand you to use FBA with an **FBA v0.2.97.38 splitted ROM set**.
 
 But if you really need to run more games, choose MAME2003 with a **MAME0.78 splitted ROM set**.
