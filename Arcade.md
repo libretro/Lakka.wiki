@@ -1,8 +1,12 @@
-Arcade games are a special case.
+Arcade games are a special case and arcade emulation is complex.
+
+## Arcade emulators
 
 Lakka ships two emulators able to launch arcade ROMs: MAME2003 and FBA.
 
-FBA is set as the default emulator for Arcade in Lakka. It is faster than MAME and emulates the following platforms:
+### FBA
+
+FBA is set as the default emulator for Arcade in Lakka. We ship the version 0.2.97.38. It is faster than MAME and emulates the following platforms:
 
 * Capcom CPS-1
 * Capcom CPS-2
@@ -24,3 +28,17 @@ FBA is set as the default emulator for Arcade in Lakka. It is faster than MAME a
 * Toaplan 2
 * Taito F2, X, Z and others
 * Miscellaneous drivers for lots of other hardware
+
+### MAME
+
+MAME supports more games than FBA. We ship the version from 2003 also called 0.78. It is an old version, but it was the easiest to package in Lakka and it is faster than newer versions of MAME.
+
+## Arcade ROMs
+
+Arcade ROMs are special and follow these rules:
+
+ * Arcade ROMs have to stay zipped, they contain many files.
+ * Arcade emulators are running the .zip games directly, they take care of uncompressing, while other emulators let RetroArch uncompress the ROM for them.
+ * Never rename an arcade ROM, the file name is an identifier that helps the emulator to know how to emulate it.
+ * Arcade ROMs have versions. Each arcade emulator comes with its own ROM set. A ROM that works under MAME2003 can be incompatible with MAME2014 or FBA.
+ * Arcade ROMs can have parents/children relationships. It means that a child ROM will not launch if the parent ROM is not present.
