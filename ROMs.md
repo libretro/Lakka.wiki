@@ -28,3 +28,26 @@ Each ROM stored in a folder being scanned by RetroArch is checked against a [dat
 This database is based on [No-Intro](http://www.no-intro.org/) and will recognize only the good dumps. See it as a sort of ROM validator.
 
 If you would like to generate playlists manually, or generate playlists for systems that do not have scanning support yet, [the playlist file format has been documented](Playlists).
+
+## Special ROMs
+
+Cartdige ROMs from the famous consoles are well known and follow the same rules:
+
+ * A ROM is composed of a single file
+ * It can be zipped or not (Prefer zipped for Lakka)
+
+But some systems are more complex.
+
+## CD images
+
+The preferred format for CD images is **BIN+CUE**. The .cue is a text file like this:
+
+    FILE "NameOfTheBin.bin" BINARY
+      TRACK 01 MODE2/2352
+        INDEX 01 00:00:00
+
+For PSP games, the preferred format is ISO.
+
+## Arcade games
+
+The specificity of Arcade games is explained [here](https://github.com/libretro/Lakka/wiki/Arcade#arcade-roms)
