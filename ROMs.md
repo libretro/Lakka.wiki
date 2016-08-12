@@ -31,7 +31,7 @@ If you would like to generate playlists manually, or generate playlists for syst
 
 ## Special ROMs
 
-Cartdige ROMs from the famous consoles are well known and follow the same rules:
+Cartdige ROMs from the famous consoles are well known and all follow the same rules:
 
  * A ROM is composed of a single file
  * It can be zipped or not (Prefer zipped for Lakka)
