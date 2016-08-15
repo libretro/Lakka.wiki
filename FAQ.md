@@ -122,3 +122,6 @@ Your hard drive must have an MBR partition table, and at least one partition (it
 ### When booting Lakka on my PC, I get stuck at the flower screen.
 
 Probably a graphics card [issue](https://github.com/libretro/Lakka/issues). Register on github and report the bug. Please provide some [debug information](Troubleshooting-Lakka).
+
+### Menu XMB is too slow
+You can change default setting for the ribbon via the Setting Tab > Menu > Menu Shader Pipeline to Ribbon (Simplified) or  Off which corresponds to the entry menu_shader_pipeline = "1" and menu_shader_pipeline = "O" for the configuration file. At last, you can switch to menu RGUI via Setting Tab > Driver > Menu Driver > rgui.
