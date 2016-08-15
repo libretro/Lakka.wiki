@@ -43,9 +43,9 @@ Arcade ROMs are special and follow these rules:
  * Arcade ROMs have versions. Each arcade emulator comes with its own ROM set. A ROM that works under MAME2003 can be incompatible with MAME2014 or FBA.
  * Arcade ROMs can have parents/clone relationships.
  * ROMs can be of 3 types:
-   * Non-merged: Games are standalone, each zip contain all the files needed to run the game, including the parent ROM.
-   * Splited: Games require the parent ROM to run.
-   * Merged: Clones are merged in the parent. You end up with more than one game in a single zip.
+   * **Non-merged:** Games are standalone, each zip contain all the files needed to run the game, including the parent ROM.
+   * **Split:** Games require the parent ROM to run.
+   * **Merged:** Clones are merged in the parent. You end up with more than one game in a single zip.
 
 In Lakka, we recommand you to use FBA with an **FBA v0.2.97.38 split ROM set**. RetroArch doesn't support merged sets anyway.
 
