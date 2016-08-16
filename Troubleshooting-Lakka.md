@@ -22,6 +22,9 @@ The information found in [Accessing the Lakka Command Line Interface](Accessing-
 1. Restart the `retroarch` service in 'verbose' mode with this command: `systemctl stop retroarch.service ; LIBGL_DEBUG=verbose retroarch --menu --verbose >> log.txt 2>&1`.
 2. The file `log.txt` is now stored in the home directory. You can now copy the log file off of the Lakka system via an [SCP file transfer](Accessing-Lakka-filesystem#file-transfer-via-scp).
 
+### Graphic card logs
+`lspci -nn | grep VGA` will give information about your graphic card.
+
 ### Audio device logs
 `aplay-L` enumerates audio devices which have been detected by Lakka.
 
