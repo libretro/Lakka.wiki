@@ -8,7 +8,8 @@ DOSBox can use per game [configuration file](http://www.dosbox.com/wiki/Dosbox.c
     d:
     game.exe
 
-After, you can create your [playlist](Playlists) like 
+After, you can create your [playlist](Playlists) like
+
     /storage/roms/dos/game/game.conf
     MS-Dos Game Name
     /tmp/cores/dosbox_libretro.so
