@@ -45,6 +45,7 @@
 ## Emulator tips
 
  * [Arcade](Arcade)
+ * [DOSBox](DOSBox)
  * [Nintendo 64](Nintendo-64)
  * [PlayStation](PlayStation)
  * [Dreamcast](Dreamcast)
