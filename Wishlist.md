@@ -8,7 +8,7 @@ Important:
  * An ATI graphic card
  * Wireless XBOX360 controller
  * <strike>XBOX One Controller</strike>
- * Steam Controller
+ * <strike>Steam Controller</strike>
  * <strike>8bitdo zero</strike>
 
 Less important:
