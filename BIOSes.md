@@ -29,6 +29,6 @@ Warning: Linux is a case sensitive system. Please name BIOS files exactly accord
 | Sega - Mega Drive - Genesis | bios_CD_E.bin | `e66fa1dc5820d254611fdcdba0662372` | Europe |
 | Sega - Saturn | saturn_bios.bin | `f273555d7d91e8a5a6bfd9bcf066331c` | |
 | Sony - PlayStation | scph5500.bin | `8dd7d5296a650fac7319bce665a6a53c` | Japan |
-| Sony - PlayStation | scph5501.bin | `490f666e1afb15b7362b406ed1cea246` | USA |
+| Sony - PlayStation | scph5501.bin | `490f666e1afb15b7362b406ed1cea246` | USA (Can be renamed from scph7003.bin) |
 | Sony - PlayStation | scph5502.bin | `32736f17079d0b2b7024407c39bd3050` | Europe |
 | Sony - PlayStation Portable | [ppge_atlas.zim](https://github.com/libretro/libretro-ppsspp/raw/master/assets/ppge_atlas.zim) | `a93fc411c1ce7d001a2a812643c70085` | Goes under `system/PPSSPP/` |
