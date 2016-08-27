@@ -47,6 +47,6 @@ Arcade ROMs are special and follow these rules:
    * **Split:** Games require the parent ROM to run.
    * **Merged:** Clones are merged in the parent. You end up with more than one game in a single zip.
 
-In Lakka, we recommand you to use FBA with an **FBA v0.2.97.38 split ROM set**. RetroArch doesn't support merged sets anyway.
+In Lakka, we recommend you to use FBA with an **FBA v0.2.97.38 split ROM set**. RetroArch doesn't support merged sets anyway.
 
 But if you really need to run more games, choose MAME2003 with a **MAME0.78 splitted ROM set**.
