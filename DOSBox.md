@@ -19,7 +19,7 @@ After, you can create your [playlist](Playlists) like
 
 It should be named `DOS.lpl` and located in `/storage/playlists`
 
-[[images/dosbox-playlist.png]]
+![DOSBox Playlist](images/dosbox-playlist.png)
 
 ## Controller support
 
@@ -27,5 +27,5 @@ Emulated mouse support is default to Right Stick, L2, R2.
 
 Use the Core Options to map key to RetroPad.
 
-[[images/dosbox-retropad.png]]
+![DOSBox RetroPad](images/dosbox-retropad.png)
 
