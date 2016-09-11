@@ -23,7 +23,7 @@ The information found in [Accessing the Lakka Command Line Interface](Accessing-
 2. The file `log.txt` is now stored in the home directory. You can now copy the log file off of the Lakka system via an [SCP file transfer](Accessing-Lakka-filesystem#file-transfer-via-scp).
 
 ### Graphic card logs
-`lspci -nnk | grep VGA` will give information about your graphic card.
+`lspci -nnk | grep -A 3 VGA` will give information about your graphic card.
 
 ### Audio device logs
 `aplay-L` enumerates audio devices which have been detected by Lakka.
