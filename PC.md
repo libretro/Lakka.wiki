@@ -1,7 +1,7 @@
 ## Foxconn Intel Nettop
 This may apply to other small pc's with multiple video outputs as well. This atom powered nettop has both a VGA and an HDMI port. However, it defaults to using the HDMI port. This must be changed if you want to use the VGA port.
 
-Log in via ssh or console and run this command to list the available video outputs:
+Log in via [ssh](Accessing-Lakka-command-line-interface#ssh) or [console](Accessing-Lakka-command-line-interface#direct-access) and run this command to list the available video outputs:
 
     for p in /sys/class/drm/*/status; do con=${p%/status}; echo -n "${con#*/card?-}: "; cat $p; done
 
