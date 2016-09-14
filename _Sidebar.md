@@ -46,9 +46,10 @@
 
  * [Arcade](Arcade)
  * [DOSBox](DOSBox)
+ * [Dreamcast](Dreamcast)
  * [Nintendo 64](Nintendo-64)
  * [PlayStation](PlayStation)
- * [Dreamcast](Dreamcast)
+ * [ScummVM](ScummVM)
 
 ## Advanced usage
 
