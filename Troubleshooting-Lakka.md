@@ -26,7 +26,7 @@ The information found in [Accessing the Lakka Command Line Interface](Accessing-
 `lspci -nnk | grep -A 3 VGA` will give information about your graphic card.
 
 ### Audio device logs
-`aplay-L` enumerates audio devices which have been detected by Lakka.
+`aplay -L` enumerates audio devices which have been detected by Lakka.
 
 ### Input device logs
 
