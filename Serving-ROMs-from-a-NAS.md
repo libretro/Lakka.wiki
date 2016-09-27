@@ -7,10 +7,10 @@ This process requires [access to the Lakka commandline](http://www.lakka.tv/doc/
 1. Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
 1. Add this content, replacing placeholders with your share and login information:
 
-         \#!/bin/sh  
-         (sleep 5;   
-         mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  
-         )&
+    #!/bin/sh  
+    (sleep 5;   
+    mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;  
+    )&
 
 1. Make the script executable: `chmod +x /storage/.config/autostart.sh`
 1. Execute the script `/storage/.config/autostart.sh` then wait 5 seconds
