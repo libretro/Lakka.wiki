@@ -27,9 +27,13 @@ Read the documentation about [inputs](Input-settings), then, if you still do not
 
 You have to push the central button once and it should start working.
 
-### Do you support wireless PS3 controller?
+### Do you support wireless PS3 controllers?
 
-Yes, if your DS3 is an official Sony controller. Just plug it once, and it should be paired.
+Yes, if your DS3 is an official Sony controller. Just plug it once, and it should be paired. [Wireless Dualshock](Wireless-Dualshock)
+
+### Do you support wireless PS4 controllers?
+
+Yes, it will work out of the box in wired mode. In wireless mode, you will have to pair it using command line. [Wireless Dualshock](Wireless-Dualshock)
 
 ### Do you support XBOX 360 wireless controllers?
 
