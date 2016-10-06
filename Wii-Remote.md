@@ -4,8 +4,11 @@ This Wii Remote guide is based on the [Wireless DualShock guide](Wireless-Dualsh
 
 ## Enabling bluetooth
 
+You can enable bluetooth in **Settings → Services**. If it doesn't work, you can use the command line interface:
+
 Enable and start bluetooth service
 
+    touch /storage/.cache/services/bluez.conf
     systemctl enable bluetooth
     systemctl start bluetooth
 
@@ -20,19 +23,6 @@ Check that the service is **active**
        Status: "Running"
        CGroup: /system.slice/bluetooth.service
                └─489 /usr/lib/bluetooth/bluetoothd
-
-If you get this message
-
-    ● bluetooth.service - Bluetooth service
-       Loaded: loaded (/usr/lib/systemd/system/bluetooth.service; enabled; vendor preset: enabled)
-       Active: inactive (dead)
-    Condition: start condition failed at Tue 2015-04-07 19:35:48 UTC; 1min 59s ago
-               ConditionPathExists=/storage/.cache/services/bluez.conf was not met
-
-it means you have to create the config file, and restart the service
-
-    touch /storage/.cache/services/bluez.conf
-    systemctl start bluetooth
 
 ## Pairing the controller
 
