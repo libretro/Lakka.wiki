@@ -87,11 +87,8 @@ You're done.
 ## Common issues
 
   * Make sure the battery on the controller is decently charged.
-
   * If the controller had been previously paired with another device, you might need to press the reset button (look in the controller manual).
-
   * If the controller is not reconnecting after a reboot/shutdown it usually means the pairing didn't stick. Try to manually pair the controller with the following command:
-
 
     pair <device_addr>
 
