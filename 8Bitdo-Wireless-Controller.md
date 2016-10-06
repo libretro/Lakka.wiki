@@ -1,18 +1,12 @@
 Note: The following guide was tested with a 8Bitdo NES30 Pro Controller.
 
-Under most circumstances, the only steps required are:
-
-1. Start bluetooth in the **`Lakka Services`** menu 
-2. Plug and unplug your controller
-3. Lakka should now pair the controller automatically.
-
-If automatic pairing does not succeed, please follow the following guide. All the following commands have to be executed on your Lakka box using the [Command Line Interface](Accessing-Lakka-command-line-interface)
+8Bitdo controllers won't pair automatically. You will have to use the command line interface to pair them the first time.
 
 ## Enabling bluetooth
 
-Start bluetooth in the **`Lakka Services`** gui menu.
+Enable bluetooth in the **Settings->Services**.
 
-Check that the service is **active**:
+If you want to check that the service is **active**:
 
     systemctl status bluetooth
 
@@ -50,27 +44,26 @@ If bluetooth is still inactive you have to create the config file, and restart t
 
 Launch ``bluetoothctl``
 
-    bluetoothctl
+    # bluetoothctl
 
 A bluetooth prompt will appear. Type the following: 
 
-    agent on
-    default-agent
-    power on
-    discoverable on
-    pairable on
-    scan on
+    > agent on
+    > default-agent
+    > power on
+    > discoverable on
+    > pairable on
+    > scan on
 
 Power on your 8Bitdo Controller in Mode 1. You will see output in your terminal similar to this:
 
-    [bluetooth]# scan on`
     Discovery started
     [CHG] Controller B8:27:EB:48:30:22 Discovering: yes
     [NEW] Device E4:17:D8:3E:6A:7D 8Bitdo NES30 Pro
 
 To authorize the 8Bitdo controller copy the device address (e.g. E4:17:D8:3E:6A:7D) and type the following:
 
-    connect <device_addr>
+    > connect <device_addr>
 
 You should see something like this: 
 
@@ -87,7 +80,7 @@ If the connection fails because the controller already powered-off just power it
 
 Now trust the device:
 
-    trust <device_addr>
+    > trust <device_addr>
 
 You're done.
 
@@ -99,7 +92,7 @@ You're done.
 
   * If the controller is not reconnecting after a reboot/shutdown it usually means the pairing didn't stick. Try to manually pair the controller with the following command:
 
-        pair <device_addr>
+    > pair <device_addr>
 
 ## Configuring the controller
 
