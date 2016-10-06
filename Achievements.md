@@ -8,10 +8,10 @@ First, you will need to head on over to [RetroAchievements.org](http://retroachi
 
 1. Power on Lakka with your ethernet cable connected to your device.
 2. Once fully booted, move over one column to the right to **Settings** and scroll down to “**Retro Achievements**.”
-3. Switch both settings from “**OFF**” to “**ON**”
-4. Go back to **Settings**,  and scroll down and enter “**User**”
-5. When in “**User**,” proceed to “**Accounts**” **->** "**Retro Achievements**”
-6. Enter your “**Username**” and “**Password**” using the UP and DOWN and OK keys. Hit START when you're done.
+3. Switch both settings from **OFF** to **ON**
+4. Go back to **Settings**,  and scroll down and enter **User**
+5. When in **User**, proceed to **Accounts → Retro Achievements**
+6. Enter your **Username** and **Password** using the UP and DOWN and OK keys. Hit START when you're done.
 
 ## Test the feature
 
