@@ -7,6 +7,8 @@ Many users sort their ROMs into subfolders named after the system which the ROMs
     roms/
          Atari - 2600/
               Game 1.zip
+              Game 2.zip
+              Game 3.zip
          Sega - 32X/
               Game 1.zip
               Game 2.zip
