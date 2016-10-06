@@ -26,9 +26,7 @@ The editable portions of the Lakka system can be found in the following folders.
 
 Samba is a service running on Lakka which allows other systems on the local network to add and remove files from Lakka via the CIFS/SMB protocol.  Only some folders are accessible via Samba.
 
-| Note | Screenshot |
-|:---|:---|
-| Windows, OS X, and many Unix/Linux distributions should be able to navigate directly to Lakka's Samba share by entering `\\lakka\` into their file browser. If you cannot reach the Lakka system by name, it may be possible to reach it by IP. [Once you have determined Lakka's IP](Finding-the-IP-of-your-Lakka-box), enter that address in the file browser as with the Lakka name earlier, such as `\\FULL.IP.ADDRESS.HERE\`. | [![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)](http://i.imgur.com/kYaammP.png) |
+Windows, OS X, and most Linux distributions should be able to navigate directly to Lakka's Samba share by entering `\\lakka\` into their file browser. If you cannot reach the Lakka system by name, it may be possible to reach it by IP. [Once you have determined Lakka's IP](Finding-the-IP-of-your-Lakka-box), enter that address in the file browser as with the Lakka name earlier, such as `\\FULL.IP.ADDRESS.HERE\`.
 
 ### File transfer via SCP
 
