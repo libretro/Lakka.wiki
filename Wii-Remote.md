@@ -1,14 +1,6 @@
-## THIS GUIDE IS STILL UNDER DEVELOPMENT ##
+Warning: THIS GUIDE IS STILL UNDER DEVELOPMENT
 
 This Wii Remote guide is based on the [Wireless DualShock guide](Wireless-Dualshock) which may also be useful until the Wii Remote guide is complete.
-
-Under most circumstances, the only steps required are:
-
-1. Start bluetooth in the **`Lakka Services`** menu 
-2. Plug and unplug your controller
-3. Lakka should now pair the controller automatically.
-
-If automatic pairing does not succeed, please follow the following guide. All the following commands have to be executed on your Lakka box using the [Command Line Interface](Accessing-Lakka-command-line-interface)
 
 ## Enabling bluetooth
 
@@ -56,6 +48,7 @@ A bluetooth prompt will appear. Type the following:
     discoverable on
     pairable on
     scan on
+
 ## Common issues
 
   * Make sure the battery on the controller is charged.
@@ -63,26 +56,3 @@ A bluetooth prompt will appear. Type the following:
 ## Configuring the controller
 
 If the autoconfiguration does not work, you can manually configure your Wii controller. 
-
-## Make changes survive a reboot
-
-If you had to type **power on** in bluetoothctl earlier, you will have to do this every time you reboot the system.
-
-A simple way to avoid this is to write a udev rule. Create a file:
-
-    nano .config/udev.rules.d/bluetooth.rules
-
-Then put
-
-    # Set bluetooth power up
-    ACTION=="add", KERNEL=="hci0", RUN+="/usr/bin/hciconfig hci0 up"
-
-Also, you should add the MAC address of each of your remote controllers in **/storage/.cache/services/bluez.conf**:
-
-    HIDD_OPTIONS="--connect xx:xx:xx:xx:xx:xx --connect xx:xx:xx:xx:xx:xx"
-
-This causes bluez to always try to connect to those controllers.
-
-# Using a Wii Remote via a Mayflash DolphinBar
-
-TODO
