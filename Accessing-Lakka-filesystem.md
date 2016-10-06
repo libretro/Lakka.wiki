@@ -20,49 +20,6 @@ The editable portions of the Lakka system can be found in the following folders.
  * **joypad** - joypad autoconfiguration profiles which are specific to your Lakka system
  * **thumbnails** - the place where game thumbnails are stored
 
-## Network access options
-
-There are three routes available to access Lakka over a network connection. In order of complexity:
-* Connecting the Lakka system to a router via network patch cable
-* Connecting the Lakka system directly via network patch cable to a PC running Windows, Linux, or OS X
-* Connecting the Lakka system to a router via a wifi in the Lakka system ([only recommended for those comfortable in the Linux commandline environment](http://www.lakka.tv/doc/Accessing-Lakka-command-line-interface/)).
-
-### Connecting the Lakka system to a router via a network patch cable
-Generally speaking, Lakka will be able to connect to any home or small business network through wired ethernet without any necessary configuration. Lakka will request an IP via DHCP and announces itself as "Lakka" via DNS on its host network. 
-
-| Note | Screenshot |
-|:---|:---|
-| If the Lakka system is connected to the local network via a wired Ethernet cable, Lakka can usually be accessed via Samba simply by typing `\\lakka\` in the address bar of Windows Explorer, OS X Finder, and many Linux file browsers. **If this is the case for your installation, proceed to [transferring files via a network connection](Accessing-Lakka-filesystem#transferring-files-via-a-network-connection)** | [![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)](http://i.imgur.com/kYaammP.png) |
-
-### Network the Lakka system directly to a host PC
-
-#### Network Lakka to a Windows 10 host with internet connectivity
-
-*Note: This guide assumes that the host machine has a wifi connection to a network with internet access. It also assumes that the host machine has a wired Ethernet port and that an Ethernet patch cable is available to connect the Windows host to the Lakka system.*
-
-| Action | Screenshot |
-|:---|:---|
-| 1. Connect to the wifi network, if not already connected. Then open `Network & Internet` in the Settings console. | [![Settings console](http://i.imgur.com/j9FCAd1.png)](http://i.imgur.com/j9FCAd1.png) | 
-| 2. Select `Change adapter options` | [![Change adapter settings](http://i.imgur.com/L5INQmS.png)](http://i.imgur.com/L5INQmS.png) |
-| 3. Right-click on the wireless adapter which was connected to an access point in the first step and select `Properties`. This step will likely require administrative access to proceed. | [![Selecting the active wireless adapter](http://i.imgur.com/8MrV6UO.png)](http://i.imgur.com/8MrV6UO.png) | 
-| 4. Select the properties tab labeled `Sharing` (note: this tab only appears if there is another network interface available, such as the Ethernet interface this process requires). Check 'Allow other computers to connect through this computer's Internet connection.` | [![Enabling internet sharing](http://i.imgur.com/mtnEXgH.png)](http://i.imgur.com/mtnEXgH.png) |
-| 5. Connect the Ethernet cable between the Lakka system and the Windows 10 host | [![Ethernet cable connectors](https://upload.wikimedia.org/wikipedia/commons/b/ba/Cat_5.jpg)](https://upload.wikimedia.org/wikipedia/commons/b/ba/Cat_5.jpg) |
-| 6. After a moment, you should be able to access the Lakka system via Samba by typing `\\lakka\` in the address bar in Windows Explorer | [![Entering the lakka address in Windows Explorer](http://i.imgur.com/kYaammP.png)](http://i.imgur.com/kYaammP.png) |
-
-Note: we strongly recommend disabling internet connection sharing once you have finished interfacing with the Lakka system.
-
-#### Network Lakka to a Linux host 
-
-Coming soon.
-
-#### Network Lakka to a OS X host
-
-Coming soon.
-
-#### Connecting the Lakka system to a router via a wireless interface in the Lakka system
-
-[Learn more about activating Lakka's wifi support.](http://www.lakka.tv/doc/Network-settings/) Please note that this method is the most complex and is only recommended for those comfortable in the Linux commandline environment.
-
 ## Transferring files via a network connection
 
 ### File transfer via Samba
