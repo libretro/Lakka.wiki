@@ -6,7 +6,7 @@ You can configure Lakka using the graphical interface. Please note that some set
 
 ## Using the command line interface
 
-You can also edit the configuration file by hand using the [command line interface](Accessing-Lakka-command-line-interface). To edit the configuration file, you need to stop the service first:
+You can also edit the configuration file manually using the [command line interface](Accessing-Lakka-command-line-interface). To edit the configuration file, you need to stop the service first:
 
     systemctl stop retroarch
 
