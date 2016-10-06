@@ -48,12 +48,12 @@ Launch ``bluetoothctl``
 
 A bluetooth prompt will appear. Type the following: 
 
-    > agent on
-    > default-agent
-    > power on
-    > discoverable on
-    > pairable on
-    > scan on
+    agent on
+    default-agent
+    power on
+    discoverable on
+    pairable on
+    scan on
 
 Power on your 8Bitdo Controller in Mode 1. You will see output in your terminal similar to this:
 
@@ -63,7 +63,7 @@ Power on your 8Bitdo Controller in Mode 1. You will see output in your terminal 
 
 To authorize the 8Bitdo controller copy the device address (e.g. E4:17:D8:3E:6A:7D) and type the following:
 
-    > connect <device_addr>
+    connect <device_addr>
 
 You should see something like this: 
 
@@ -80,7 +80,7 @@ If the connection fails because the controller already powered-off just power it
 
 Now trust the device:
 
-    > trust <device_addr>
+    trust <device_addr>
 
 You're done.
 
