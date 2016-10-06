@@ -65,12 +65,6 @@ Accessing `ext4` partitions from windows is not supported natively but there are
 The easiest option would be to use a 3rd party software/driver but they don't support all the features/requirements which `ext4` file system require. Its not recommended as they can corrupt the file systems.
 
 The safest option would be to use Linux itself... Although, it does not qualify its place in this section, its the most safe/secure way to access your lakka data partition. Here are 2 ways of using Linux:
-#### Live CD/USB
-Create a live CD or USB and access lakka from it. Many major Linux distributions support "Live USB", One of those is Fedora, [This page](https://fedoraproject.org/wiki/FedoraLiveCD#Download_and_Create_Live_image_or_Live_USB) contains more information regarding Live CD/USB.
-
-#### Dual Booting
-
-Many tutorials are available on the web on "[How to dual boot windows and linux](https://lmddgtfy.net/?q=How%20to%20dual%20boot%20windows%20and%20linux)"
 
 ### Direct drive access on an OS X host
 
