@@ -1,4 +1,4 @@
-There are many ways to edit Lakka configuration
+There are 3 ways to edit Lakka configuration:
 
 ## Using the graphical interface
 
