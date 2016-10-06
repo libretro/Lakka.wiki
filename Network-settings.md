@@ -1,8 +1,6 @@
 ## Wired
 
-Lakka uses DHCP, so if you attach your Lakka system to a wired switch or router it should automatically connect to the network and become available at the address "lakka."
-
-[Read more about directly networking a Lakka system to a host PC running Windows, OS X, or Linux](Accessing-Lakka-filesystem#network-access) without a router in the middle.
+Lakka uses DHCP, so if you attach your Lakka system to a wired switch or router it should automatically connect to the network and become available at the address "lakka".
 
 ## Wi-Fi
 
