@@ -169,3 +169,9 @@ The best joypads to use with Lakka are:
 - XBox 360 wired controller
 - XBox 360 wireless controller + Microsoft adapter
 - Dualshock 3 controller
+
+We also support:
+
+ - 8bitdo NES30Pro
+ - Dualshock 4 controller
+ - XBOX ONE controller
