@@ -1,6 +1,4 @@
-It’s exactly as it sounds! Play your favorite classic games and unlock achievements, just like on other gaming platforms like Steam or XBox. All your unlocks will be saved to your Retro Achievements account. Let’s get started!
-
-Let’s begin by thanking RetroAchievements.org for bringing this to life, and Lakka/Retroarch for including this.
+RetroAchievements is a third party service that provides achievements unlocking for classic games, just like any other gaming platforms like Steam or XBox. All your unlocks will be saved to your Retro Achievements account.
 
 ## Account creation
 
@@ -8,23 +6,13 @@ First, you will need to head on over to [RetroAchievements.org](http://retroachi
 
 ## Setup your credentials in Lakka
 
-1.	Power on Lakka with your ethernet cable connected to your device.
-2.	Once fully booted, move over one column to the right to **Settings** and scroll down to “**Retro Achievements**.”
-3.	Switch both settings from “**OFF**” to “**ON**”
-4.	Go back to **Settings**,  and scroll down and enter “**User**”
-5.	When in “**User**,” proceed to “**Accounts**” **->** "**Retro Achievements**”
-6.	Enter your “**Username**” and “**Password**” (If Lakka isn’t registering what you type please continue to the alternate way to enter your credentials)
+1. Power on Lakka with your ethernet cable connected to your device.
+2. Once fully booted, move over one column to the right to **Settings** and scroll down to “**Retro Achievements**.”
+3. Switch both settings from “**OFF**” to “**ON**”
+4. Go back to **Settings**,  and scroll down and enter “**User**”
+5. When in “**User**,” proceed to “**Accounts**” **->** "**Retro Achievements**”
+6. Enter your “**Username**” and “**Password**” using the UP and DOWN and OK keys. Hit START when you're done.
 
-## Alternate way - Editing **retroarch.cfg**
+## Test the feature
 
-1.	Access [Lakka shares](http://www.lakka.tv/get/windows/rpi/install/first-boot/games)
-2.	Navigate to **Config Folder -> retroarch-> retroarch.cfg**
-3.	Right-Click **retroarch.cfg**, and open the file with (Windows Users Notepad or Notepad ++) 
-4.	At the bottom of the file add **cheevos_username = “Username you wrote down”** and add a second line **cheevos_password = “Your Password”**
-5.	Save the document
-6.	In Lakka go to the main menu tab and “**Quit Retroarch**”
-7.	Once back to the main screen, go back to accounts like stated in the first tutorial. Check to see if your Username and Password are now filled in.
-8.	Go back into **Settings**, and make sure **Retro Achievements** are both set to **ON**.
-9.	Enjoy, and start unlocking Achievements.
-
-**TIP:** If, for some reason it isn't registering your name, try to reboot your device.
+Load a well known classic game. When you unlock an achievement, you will see a yellow message at the bottom of the screen.
