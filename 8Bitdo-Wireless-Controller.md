@@ -44,7 +44,7 @@ If bluetooth is still inactive you have to create the config file, and restart t
 
 Launch ``bluetoothctl``
 
-    # bluetoothctl
+    bluetoothctl
 
 A bluetooth prompt will appear. Type the following: 
 
