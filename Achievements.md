@@ -6,8 +6,8 @@ First, you will need to head on over to [RetroAchievements.org](http://retroachi
 
 ## Setup your credentials in Lakka
 
-1. Power on Lakka with your ethernet cable connected to your device.
-2. Once fully booted, move over one column to the right to **Settings** and scroll down to “**Retro Achievements**.”
+1. Make sure your Lakka box is connected to internet.
+2. Go to **Settings → Retro Achievements**.
 3. Switch both settings from **OFF** to **ON**
 4. Go back to **Settings**,  and scroll down and enter **User**
 5. When in **User**, proceed to **Accounts → Retro Achievements**
