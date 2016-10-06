@@ -4,7 +4,7 @@ Note: The following guide was tested with a 8Bitdo NES30 Pro Controller.
 
 ## Enabling bluetooth
 
-Enable bluetooth in the **Settings->Services**.
+Enable bluetooth in **Settings → Services**.
 
 If you want to check that the service is **active**:
 
