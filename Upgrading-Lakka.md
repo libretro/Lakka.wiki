@@ -12,7 +12,7 @@ Latest versions of Lakka supports upgrading to the next (or previous) versions d
 
 1. Go to **Online Updater**
 2. Go to **Update Lakka**
-3. Scroll to the OS image you want to download (be careful with the dates) and hit OK
+3. Scroll to the OS image you want to download **(be careful with the dates)** and hit OK
 4. Once the download is finished, reboot
 
 You should see some messages about the upgrade process. After some seconds, your system will reboot.
