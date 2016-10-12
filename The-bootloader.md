@@ -42,9 +42,9 @@ Remount the /flash mount r/w:
 
     mount -o remount,rw /flash
 
-Edit the file /flash/extlinux.conf with nano:
+Edit the file /flash/syslinux.cfg with nano:
 
-    nano /flash/extlinux.conf
+    nano /flash/syslinux.cfg
 
 ### On imx6
 
