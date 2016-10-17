@@ -88,7 +88,7 @@ Meaning of grades:
 
 ### Generic PC
 
-**CPU:** Various Intel  
+**CPU:** i386, x86_64  
 **GPU:** Intel/Nvidia/Radeon
 
 PCs can work very well. In fact, performance depends on its hardware.
