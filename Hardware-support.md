@@ -71,7 +71,18 @@ Meaning of grades:
 
 **Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Well documented with a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to dual boot. Officially supported by OpenELEC.
 
-**Cons:** Still weak, can't run mupen64plus at full speed. Some CPS3 arcade games are slow. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth. The RPi Foundation is not friendly, they do not reply to our mails about including Lakka on NOOBS.
+**Cons:** Still weak, can't run N64 and PSP games at full speed. Some CPS3 arcade games are slow. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth.
+
+**Conclusion:** A good choice for beginners who want a cheap hardware and a lot of documentation. But it's still better to use a RPi3.
+
+### Raspberry Pi 3
+
+**CPU:** BCM2837  
+**GPU:** VideoCore VI
+
+**Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Well documented with a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to dual boot. Officially supported by OpenELEC/LibreELEC. Intagrated Wi-Fi and bluetooth.
+
+**Cons:** Can't run stuff like PSP games at full speed.
 
 **Conclusion:** A good choice for beginners who want a cheap hardware and a lot of documentation.
 
