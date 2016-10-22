@@ -34,7 +34,7 @@ This table shows which systems can be emulated on each of our supported hardware
 |PCEngine CD      |B    |A    |A    |?   |A   |A    |A  |A   |A  |
 |PC-FX            |-    |-    |-    |-   |-   |-    |-  |-   |A  |
 |PlayStation      |-    |B    |A    |?   |A   |A    |A  |A   |A  |
-|PSP              |-    |C    |B    |-   |-   |C    |C  |B   |A  |
+|PSP              |-    |C    |B    |-   |-   |C    |B  |B   |A  |
 |Quake            |?    |?    |?    |?   |?   |?    |?  |?   |?  |
 |Sega 32X         |?    |A    |A    |?   |?   |A    |A  |A   |A  |
 |Sega CD          |?    |?    |?    |?   |?   |?    |?  |A   |?  |
@@ -145,9 +145,9 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1 but Lakka ru
 
 **Pros:** Powerfull CPU able to run some PSP games. Cheap like $35. The C1+ Model uses the big HDMI port, and can be powered by microUSB. Supports eMMC and microSD. The Hardkernel team is friendly, they sent us 2 free samples, and they love emulation. 4 USB ports.
 
-**Cons:** Does not try to detect the resolution of TVs. Vsync or tilling bug causes flickering on the right top of the screen.
+**Cons:** Doesn't try to detect the resolution of TVs. No integrated Wi-Fi and Bluetooth.
 
-**Conclusion:** Had these display issues been fixed, it would be way better than the RPi2.
+**Conclusion:** More powerful than a RPi3 for the same price. Too bad it is lacking integrated Wi-Fi and Bluetooth.
 
 ### Odroid-XU3
 
@@ -156,9 +156,9 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1 but Lakka ru
 
 **Pros:** $74 for an octa core is cheap. Very powerful CPU able to run most PSP games. No vsync issue, no tearing. The board supports eMMC. 4 USB ports. Friendly team, they provided two C1, one XU3 and one XU4 for free.
 
-**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses micro HDMI. Only 2 USB ports on the XU4.
+**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses micro HDMI. Only 2 USB ports on the XU4. No integrated Wi-Fi and Bluetooth.
 
-**Conclusion:** A good and cheap alternative to PC.
+**Conclusion:** A good and cheap alternative to PC. Too bad it is lacking integrated Wi-Fi and Bluetooth.
 
 ### WeTek_Play
 
