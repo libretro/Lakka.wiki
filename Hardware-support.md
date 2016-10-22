@@ -56,7 +56,7 @@ Meaning of grades:
 ### Raspberry Pi
 
 **CPU:** BCM2835  
-**GPU:** VideoCore VI
+**GPU:** VideoCore IV
 
 **Pros:** Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video API. Well documented and a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. Easy to dual boot.
 
@@ -67,7 +67,7 @@ Meaning of grades:
 ### Raspberry Pi 2
 
 **CPU:** BCM2836  
-**GPU:** VideoCore VI
+**GPU:** VideoCore IV
 
 **Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Well documented with a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to dual boot. Officially supported by OpenELEC.
 
@@ -78,7 +78,7 @@ Meaning of grades:
 ### Raspberry Pi 3
 
 **CPU:** BCM2837  
-**GPU:** VideoCore VI
+**GPU:** VideoCore IV
 
 **Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Well documented with a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to dual boot. Officially supported by OpenELEC/LibreELEC. Intagrated Wi-Fi and bluetooth.
 
