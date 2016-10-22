@@ -149,7 +149,7 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1 but Lakka ru
 
 **Conclusion:** More powerful than a RPi3 for the same price. Too bad it is lacking integrated Wi-Fi and Bluetooth.
 
-### Odroid-XU3
+### Odroid-XU3 and Odroid-XU4
 
 **CPU:** Exynos
 **GPU:** Mali-T628
