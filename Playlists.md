@@ -62,27 +62,26 @@ Result:
 
 You can also use this script which will test if the ROM has already added to the playlist, to not add it twice:
 
-```
-#!/bin/bash
-
-#
-# Libretro playlist builder
-#
-# Usage:
-# scan.sh "Files path" "Core" "Core name" "Playlist filename" ["Playlists path"]
-#
-# Example:
-#./scan.sh "/storage/roms/arcade/*.zip" "/tmp/cores/fba_libretro.so" "Arcade (FB Alpha - SVN)" "FB Alpha - Arcade Games.lpl" "/storage/playlists/"
-#
-
-SAVEIFS=$IFS
-IFS=$(echo -en "\n\b")
-CA=0
-CS=0
-
-echo " Scaning \"$1\" for \"$3\" ROMs and adding to \"$5$4\"... "
-
-for fullpath in $1; do
+    #!/bin/bash
+    
+    #
+    # Libretro playlist builder
+    #
+    # Usage:
+    # scan.sh "Files path" "Core" "Core name" "Playlist filename" ["Playlists path"]
+    #
+    # Example:
+    #./scan.sh "/storage/roms/arcade/*.zip" "/tmp/cores/fba_libretro.so" "Arcade (FB Alpha - SVN)" "FB Alpha - Arcade Games.lpl" "/storage/playlists/"
+    #
+    
+    SAVEIFS=$IFS
+    IFS=$(echo -en "\n\b")
+    CA=0
+    CS=0
+    
+    echo " Scaning \"$1\" for \"$3\" ROMs and adding to \"$5$4\"... "
+    
+    for fullpath in $1; do
 	touch "$4"
 	filename=$(basename "$fullpath") 
 
@@ -99,12 +98,11 @@ for fullpath in $1; do
 		CS=$(($CS+1))
 		echo "$CS - Skipping $filename"
 	fi
-done
-
-echo " Added $CA and skipped $CS \"$3\" ROMs out of $(($CA+$CS)) scanned files to \"$4\" "
-
-IFS=$SAVEIFS
-```
+    done
+    
+    echo " Added $CA and skipped $CS \"$3\" ROMs out of $(($CA+$CS)) scanned files to \"$4\" "
+    
+    IFS=$SAVEIFS
 
 ## Icons
 
