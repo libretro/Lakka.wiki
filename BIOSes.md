@@ -18,7 +18,7 @@ Warning: Linux is a case sensitive system. Please name BIOS files exactly accord
 | Magnavox - Odyssey2 | o2rom.bin | `562d5ebf9e030a40d6fabfc2f33139fd` ||
 | MAME 2003 | | | BIOS goes next to the ROMs |
 | NEC - PC Engine - TurboGrafx 16 | syscard3.pce | `0754f903b52e3b3342202bdafb13efa5` | |
-| NEC - PC-FX | pcfx.bios | | |
+| NEC - PC-FX | pcfx.rom | `08e36edbea28a017f79f8d4f7ff9b6d7` | |
 | Nintendo - Famicom Disk System | disksys.rom | `ca30b50f880eb660a320674ed365ef7a` | |
 | Nintendo - Game Boy Advance | gba_bios.bin | `a860e8c0b6d573d191e4ec7db1b1e4f6`| |
 | Phillips - Videopac+ | o2rom.bin? | | Same as Magnavox Oddessy2? |
