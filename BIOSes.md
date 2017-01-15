@@ -4,7 +4,7 @@ BIOSes must be placed in the [system folder](http://www.lakka.tv/doc/Accessing-L
 
 ## BIOS requirements table
 
-This table shows the required BIOS for each system. [More up-to-date information here](https://github.com/libretro/libretro-super/tree/master/dist/info)
+This table shows the required BIOS for each system. You'll find up-to-date information [here](https://github.com/libretro/libretro-super/tree/master/dist/info) and [here](https://github.com/libretro/libretro-database/blob/master/dat/BIOS%20-%20Merged.dat)
 
 Warning: Linux is a case sensitive system. Please name BIOS files exactly according to this table.
 
