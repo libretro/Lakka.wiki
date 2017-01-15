@@ -34,7 +34,7 @@ This table shows which systems can be emulated on each of our supported hardware
 |PCEngine CD      |B    |A    |A    |?   |A   |A    |A  |A   |A  |
 |PC-FX            |-    |-    |-    |-   |-   |-    |-  |-   |A  |
 |PlayStation      |-    |B    |A    |?   |A   |A    |A  |A   |A  |
-|PSP              |-    |C    |B    |-   |-   |C    |C  |B   |A  |
+|PSP              |-    |C    |B    |-   |-   |C    |B  |B   |A  |
 |Quake            |?    |?    |?    |?   |?   |?    |?  |?   |?  |
 |Sega 32X         |?    |A    |A    |?   |?   |A    |A  |A   |A  |
 |Sega CD          |?    |?    |?    |?   |?   |?    |?  |A   |?  |
@@ -56,7 +56,7 @@ Meaning of grades:
 ### Raspberry Pi
 
 **CPU:** BCM2835  
-**GPU:** VideoCore VI
+**GPU:** VideoCore IV
 
 **Pros:** Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video API. Well documented and a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. Easy to dual boot.
 
@@ -67,17 +67,28 @@ Meaning of grades:
 ### Raspberry Pi 2
 
 **CPU:** BCM2836  
-**GPU:** VideoCore VI
+**GPU:** VideoCore IV
 
 **Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Well documented with a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to dual boot. Officially supported by OpenELEC.
 
-**Cons:** Still weak, can't run mupen64plus at full speed. Some CPS3 arcade games are slow. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth. The RPi Foundation is not friendly, they do not reply to our mails about including Lakka on NOOBS.
+**Cons:** Still weak, can't run N64 and PSP games at full speed. Some CPS3 arcade games are slow. No SATA. No eMMC. No NAND. No WiFI. No Bluetooth.
+
+**Conclusion:** A good choice for beginners who want a cheap hardware and a lot of documentation. But it's still better to use a RPi3.
+
+### Raspberry Pi 3
+
+**CPU:** BCM2837  
+**GPU:** VideoCore IV
+
+**Pros:** Powerful enough to run most SNES games with snes9x_next at full speed. Silent with no fan. Cheap like $35. Very good compatibility with TVs. Open source video api. Well documented with a large community of users. Uses the normal HDMI cable. Powered with micro USB. Uses SD or microSD cards. 4 USB ports. Easy to dual boot. Officially supported by OpenELEC/LibreELEC. Intagrated Wi-Fi and bluetooth.
+
+**Cons:** Can't run stuff like PSP games at full speed.
 
 **Conclusion:** A good choice for beginners who want a cheap hardware and a lot of documentation.
 
 ### Generic PC
 
-**CPU:** Various Intel  
+**CPU:** i386, x86_64  
 **GPU:** Intel/Nvidia/Radeon
 
 PCs can work very well. In fact, performance depends on its hardware.
@@ -134,20 +145,20 @@ Very good ARM boards. Their price is higher than RPi2 and Odroid-C1 but Lakka ru
 
 **Pros:** Powerfull CPU able to run some PSP games. Cheap like $35. The C1+ Model uses the big HDMI port, and can be powered by microUSB. Supports eMMC and microSD. The Hardkernel team is friendly, they sent us 2 free samples, and they love emulation. 4 USB ports.
 
-**Cons:** Does not try to detect the resolution of TVs. Vsync or tilling bug causes flickering on the right top of the screen.
+**Cons:** Doesn't try to detect the resolution of TVs. No integrated Wi-Fi and Bluetooth.
 
-**Conclusion:** Had these display issues been fixed, it would be way better than the RPi2.
+**Conclusion:** More powerful than a RPi3 for the same price. Too bad it is lacking integrated Wi-Fi and Bluetooth.
 
-### Odroid-XU3
+### Odroid-XU3 and Odroid-XU4
 
 **CPU:** Exynos
 **GPU:** Mali-T628
 
 **Pros:** $74 for an octa core is cheap. Very powerful CPU able to run most PSP games. No vsync issue, no tearing. The board supports eMMC. 4 USB ports. Friendly team, they provided two C1, one XU3 and one XU4 for free.
 
-**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses micro HDMI. Only 2 USB ports on the XU4.
+**Cons:** The fan is noisy on the XU3. Uses his own barel power supply. Uses micro HDMI. Only 2 USB ports on the XU4. No integrated Wi-Fi and Bluetooth.
 
-**Conclusion:** A good and cheap alternative to PC.
+**Conclusion:** A good and cheap alternative to PC. Too bad it is lacking integrated Wi-Fi and Bluetooth.
 
 ### WeTek_Play
 

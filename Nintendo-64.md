@@ -1,4 +1,9 @@
-The default Nintendo 64 core on all Lakka images is [Mupen64plus](https://wiki.libretro.com/index.php?title=Mupen64Plus)
+We are using two cores to emulate N64:
+
+ * [Mupen64plus](https://wiki.libretro.com/index.php?title=Mupen64Plus)
+ * Glupen64
+
+Glupen64 is faster, and Mupen64plus is more accurate. Depending on the platform, we set one or the other as default.
 
 ## GFX plugins
 
@@ -13,4 +18,4 @@ Switching the gfx plugin requires a content restart.
 
 ## HD
 
-You can increase the internal and external resolution of the games. This also requires a content restart.
+You can increase the internal and external resolution of the games in the core options. This also requires a content restart.

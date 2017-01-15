@@ -17,7 +17,7 @@ A small PC with an Intel graphics card will emulate most systems at full speed. 
 
 ### How do you navigate with a keyboard?
 
-Use the directional arrows, and X and W keys.
+Use the directional arrows, and Enter and Backspace keys.
 
 ### My controller is not working. How come?
 

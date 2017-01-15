@@ -9,9 +9,7 @@ Lakka includes an internal database that can be used to scan ROMs from many kind
 Generally speaking, Lakka will detect and use the correct core for use with the ROMs that are used as part of a playlist. Under some circumstances, it may be useful to manually set Lakka to use a particular core for one of its playlists. This can be accomplished within the `Playlists` submenu in the Lakka settings.
 
 ## Playlist file format
-Each playlist is a plain text file (with Unix-style newlines) and the .lpl extension. Each entry in a playlist must be composed of 6 lines. 
-
-Warning: If you are creating a playlist file on a Windows PC, please take care to ensure that the playlist file is in Unix format. Notepad, the text editor included with Windows, does not support Unix format. Notepad++ is one free Windows editor that can create Unix text files and convert existing files to Unix format.
+Each playlist is a plain text file, and each entry in a playlist must be composed of 6 lines.
 
 Example playlist entry:
 
@@ -62,7 +60,49 @@ Result:
 
 ![Custom playlist](images/fba-playlist.png)
 
-Note: A More robust script can be found in [this forum post](http://libretro.com/forums/showthread.php?t=4549)
+You can also use this script which will test if the ROM has already added to the playlist, to not add it twice:
+
+    #!/bin/bash
+    
+    #
+    # Libretro playlist builder
+    #
+    # Usage:
+    # scan.sh "Files path" "Core" "Core name" "Playlist filename" ["Playlists path"]
+    #
+    # Example:
+    #./scan.sh "/storage/roms/arcade/*.zip" "/tmp/cores/fba_libretro.so" "Arcade (FB Alpha - SVN)" "FB Alpha - Arcade Games.lpl" "/storage/playlists/"
+    #
+    
+    SAVEIFS=$IFS
+    IFS=$(echo -en "\n\b")
+    CA=0
+    CS=0
+    
+    echo " Scaning \"$1\" for \"$3\" ROMs and adding to \"$5$4\"... "
+    
+    for fullpath in $1; do
+	touch "$4"
+	filename=$(basename "$fullpath") 
+
+	if [ `grep -c "$fullpath" "$4"` -lt 1 ]; then
+		CA=$(($CA+1))
+		echo "$CA - Adding $filename"
+		echo $fullpath >> "$5$4"
+		echo "${filename%.*}" >> "$5$4"
+		echo $2 >> "$5$4"
+		echo $3 >> "$5$4"
+		echo "DETECT" >> "$5$4"
+		echo $4 >> "$5$4"
+	else
+		CS=$(($CS+1))
+		echo "$CS - Skipping $filename"
+	fi
+    done
+    
+    echo " Added $CA and skipped $CS \"$3\" ROMs out of $(($CA+$CS)) scanned files to \"$4\" "
+    
+    IFS=$SAVEIFS
 
 ## Icons
 

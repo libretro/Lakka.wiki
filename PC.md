@@ -16,9 +16,9 @@ Remount the /flash mount r/w:
 
     mount -o remount,rw /flash
 
-Edit the file /flash/extlinux.conf with nano:
+Edit the file /flash/syslinux.cfg with nano:
 
-    nano /flash/extlinux.conf
+    nano /flash/syslinux.cfg
 
 Find the line that starts with "APPEND" and add "video=LVDS-1:d" to the end. Replace LVDS-1 with whichever video output you want to disable. It should look something like this:
 

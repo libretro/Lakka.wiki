@@ -19,7 +19,7 @@ Less important:
  * Official Wii U GameCube adapter
  * Any NUC or ARM board
 
-You can donate using <strike>PayPal</strike> We are looking for another way to receive donation since Paypal blocked some emulation related accounts. The money have been transfered to our private bank account, so it will not be lost.
+You can donate a small amount on a monthly basis using [Patreon](http://patreon.com/libretro)
 
 Postal Address (subject to change, let contact me before sending)
 
