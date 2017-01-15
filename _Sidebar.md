@@ -72,6 +72,6 @@
 
 * [FAQ](FAQ)
 * [Bug tracker](https://github.com/lakkatv/Lakka/issues)
-* [Forums](http://libretro.com/forums/forumdisplay.php?f=26)
+* [Forums](https://forums.libretro.com/c/libretro/lakka-tv-general)
 * [IRC](irc://irc.freenode.org/#lakkatv)
 * [Contact form](http://www.lakka.tv/contact)
