@@ -6,32 +6,33 @@ Create the mount point folder:
 
     mkdir /storage/roms/nas
 
-Create a script called **autostart.sh**
+Create the mount unit:
 
-    nano /storage/.config/autostart.sh
+    nano /storage/.config/system.d/storage-nas.mount 
 
 Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
 
 Add this content, replacing placeholders with your share and login information:
 
-    #!/bin/sh
-    (sleep 5;
-    mount -t cifs -o username=myusername,password=mypassword,rw //<IP Address>/<NameofShare> /storage/roms/nas;
-    )&
+    [Unit]
+    Description=cifs mount script
+    Requires=network-online.service
+    After=network-online.service
+    Before=retroarch.service
 
-Make the script executable:
+    [Mount]
+    What=//192.168.0.31/roms
+    Where=/storage/nas
+    Options=username=myusername,password=mypassword,rw
+    Type=cifs
+    
+    [Install]
+    WantedBy=multi-user.target
 
-    chmod +x /storage/.config/autostart.sh
+Enable and start the service:
 
-Execute the script
-
-    /storage/.config/autostart.sh
-
-then wait 5 seconds
-
-Check that the mount was successful:
-
-    mount | grep cifs
+    systemctl enable storage-nas.mount
+    systemctl start storage-nas.mount
 
 If the mount was successful, the volume will be mounted automatically from now on at boot.
 
@@ -41,31 +42,32 @@ Create the mount point folder:
 
     mkdir /storage/roms/nas
 
-Create a script called **autostart.sh**:
+Create the mount unit:
 
-    nano /storage/.config/autostart.sh
+    nano /storage/.config/system.d/storage-nas.mount 
 
 Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
 
 Add this content, replacing placeholders with your share and login information:
 
-    #!/bin/sh  
-    (sleep 5;   
-    mount -t nfs <IP Address>:/roms /storage/roms/nas -o nolock; 
-    )&
+    [Unit]
+    Description=nfs mount script
+    Requires=network-online.service
+    After=network-online.service
+    Before=retroarch.service
 
-Make the script executable:
+    [Mount]
+    What=//192.168.0.31/roms
+    Where=/storage/nas
+    Options=username=myusername,password=mypassword,rw
+    Type=nfs
+    
+    [Install]
+    WantedBy=multi-user.target
 
-    chmod +x /storage/.config/autostart.sh
+Enable and start the service:
 
-Execute the script
-
-    /storage/.config/autostart.sh
-
-then wait 5 seconds
-
-Check that the mount was successful:
-
-    mount | grep nfs
+    systemctl enable storage-nas.mount
+    systemctl start storage-nas.mount
 
 If the mount was successful, the volume will be mounted automatically from now on at boot.
