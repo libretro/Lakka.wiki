@@ -12,7 +12,7 @@ Create the mount unit:
 
 Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
 
-Add this content, replacing placeholders with your share and login information:
+Add this content, replacing placeholders with your IP, username and password information:
 
     [Unit]
     Description=cifs mount script
@@ -38,36 +38,6 @@ If the mount was successful, the volume will be mounted automatically from now o
 
 ## Mounting an NFS share
 
-Create the mount point folder:
+NFS works exactly the same, except you have to use:
 
-    mkdir /storage/roms/nas
-
-Create the mount unit:
-
-    nano /storage/.config/system.d/storage-nas.mount 
-
-Save and exit: `CTRL+O` then `Enter` to save, then `CTRL+X` to exit
-
-Add this content, replacing placeholders with your share and login information:
-
-    [Unit]
-    Description=nfs mount script
-    Requires=network-online.service
-    After=network-online.service
-    Before=retroarch.service
-
-    [Mount]
-    What=//192.168.0.31/roms
-    Where=/storage/nas
-    Options=username=myusername,password=mypassword,rw
     Type=nfs
-    
-    [Install]
-    WantedBy=multi-user.target
-
-Enable and start the service:
-
-    systemctl enable storage-nas.mount
-    systemctl start storage-nas.mount
-
-If the mount was successful, the volume will be mounted automatically from now on at boot.
