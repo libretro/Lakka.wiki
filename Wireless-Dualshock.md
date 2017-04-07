@@ -58,7 +58,8 @@ The Dualshock 4 is a bit different from the Dualshock 3 in that you should press
     [CHG] Device 90:FB:A6:D6:D0:45 LegacyPairing: yes
     [CHG] Device 90:FB:A6:D6:D0:45 RSSI is nil
 
-Now follow the steps under Authorize the Dualshock controller.
+Now follow the steps under [Authorize the Dualshock Controller](#authorize-the-dualshock-controller). 
+(If the controller led stops blinking (meaning you took too long), just press the "Share" and "PS Home" buttons again.)
 
 ### Dualshock 3
 
