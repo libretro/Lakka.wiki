@@ -6,42 +6,42 @@ The first section is composed of a table showing the level of support for each s
 
 This table shows which systems can be emulated on each of our supported hardware.
 
-|                 |RPi  |RPi2 |RPi3 |a10 |a20 |imx6 |C1 |XU3 |PC |
-|-----------------|-----|-----|-----|----|----|-----|---|----|---|
-|2048             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|3DO              |-    |-    |-    |-   |-   |-    |-  |-   |A  |
-|Atari 2600       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Atari 7800       |-    |-    |A    |-   |-   |-    |-  |-   |A  |
-|Atari Jaguar     |?    |?    |?    |?   |?   |?    |?  |?   |A  |
-|Atari Lynx       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Cave Story       |B    |A    |A    |?   |A   |A    |A  |A   |A  |
-|Dinothawr        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Doom             |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|FB Alpha         |C    |B    |A    |?   |B   |A    |A  |A   |A  |
-|FFmpeg           |D    |?    |?    |?   |?   |C    |C  |B   |B  |
-|Game Boy         |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Game Boy Advance |B    |A    |A    |?   |B   |A    |A  |A   |A  |
-|Game Boy Color   |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Game Gear        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Lutro            |?    |?    |A    |?   |?   |?    |?  |A   |A  |
-|Master System    |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Mega Drive       |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|NES              |B    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Neo Geo Pocket   |-    |A    |A    |?   |A   |A    |A  |A   |A  |
-|Nintendo 64      |-    |C    |B    |?   |C   |C    |B  |A   |A  |
-|Nintendo DS      |-    |-    |-    |-   |-   |-    |-  |-   |A  |
-|PCEngine         |A    |A    |A    |?   |A   |A    |A  |A   |A  |
-|PCEngine CD      |B    |A    |A    |?   |A   |A    |A  |A   |A  |
-|PC-FX            |-    |-    |-    |-   |-   |-    |-  |-   |A  |
-|PlayStation      |-    |B    |A    |?   |A   |A    |A  |A   |A  |
-|PSP              |-    |C    |B    |-   |-   |C    |B  |B   |A  |
-|Quake            |?    |?    |?    |?   |?   |?    |?  |?   |?  |
-|Sega 32X         |?    |A    |A    |?   |?   |A    |A  |A   |A  |
-|Sega CD          |?    |?    |?    |?   |?   |?    |?  |A   |?  |
-|SuperNES         |C    |B    |B    |B   |B   |A    |A  |A   |A  |
-|Vectrex          |A    |A    |A    |A   |A   |A    |A  |A   |A  |
-|Virtual Boy      |-    |-    |-    |?   |?   |?    |?  |?   |A  |
-|WonderSwan Color |-    |?    |A    |?   |?   |?    |?  |?   |A  |
+|                 |RPi Zero |RPi  |RPi2 |RPi3 |a10 |a20 |imx6 |C1 |XU3 |PC |
+|-----------------|---------|-----|-----|-----|----|----|-----|---|----|---|
+|2048             |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|3DO              |-        |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|Atari 2600       |?        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Atari 7800       |?        |-    |-    |A    |-   |-   |-    |-  |-   |A  |
+|Atari Jaguar     |?        |?    |?    |?    |?   |?   |?    |?  |?   |A  |
+|Atari Lynx       |?        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Cave Story       |?        |B    |A    |A    |?   |A   |A    |A  |A   |A  |
+|Dinothawr        |?        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Doom             |?        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|FB Alpha         |-        |C    |B    |A    |?   |B   |A    |A  |A   |A  |
+|FFmpeg           |-        |D    |?    |?    |?   |?   |C    |C  |B   |B  |
+|Game Boy         |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Game Boy Advance |C        |B    |A    |A    |?   |B   |A    |A  |A   |A  |
+|Game Boy Color   |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Game Gear        |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Lutro            |-        |?    |?    |A    |?   |?   |?    |?  |A   |A  |
+|Master System    |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Mega Drive       |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|NES              |A        |B    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Neo Geo Pocket   |-        |-    |A    |A    |?   |A   |A    |A  |A   |A  |
+|Nintendo 64      |-        |-    |C    |B    |?   |C   |C    |B  |A   |A  |
+|Nintendo DS      |-        |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|PCEngine         |A        |A    |A    |A    |?   |A   |A    |A  |A   |A  |
+|PCEngine CD      |B        |B    |A    |A    |?   |A   |A    |A  |A   |A  |
+|PC-FX            |-        |-    |-    |-    |-   |-   |-    |-  |-   |A  |
+|PlayStation      |-        |-    |B    |A    |?   |A   |A    |A  |A   |A  |
+|PSP              |-        |-    |C    |B    |-   |-   |C    |B  |B   |A  |
+|Quake            |?        |?    |?    |?    |?   |?   |?    |?  |?   |?  |
+|Sega 32X         |?        |?    |A    |A    |?   |?   |A    |A  |A   |A  |
+|Sega CD          |?        |?    |?    |?    |?   |?   |?    |?  |A   |?  |
+|SuperNES         |C        |C    |B    |B    |B   |B   |A    |A  |A   |A  |
+|Vectrex          |A        |A    |A    |A    |A   |A   |A    |A  |A   |A  |
+|Virtual Boy      |-        |-    |-    |-    |?   |?   |?    |?  |?   |A  |
+|WonderSwan Color |-        |-    |?    |A    |?   |?   |?    |?  |?   |A  |
 
 Note: The hardware of a PC can vary significantly, this impacts performance accordingly. Also note that Nintendo 64 currently fails on 32 bit PC.
 
