@@ -86,7 +86,9 @@ Please see the documentation for [Troubleshooting Lakka](Troubleshooting-Lakka).
 
 ### How do I overclock Raspberry Pi CPU?
 
-Plug your SD card into your computer, in the System partition (FAT32) you will find a config.txt file where you can uncomment some lines to enable overclocking. **Please note**: While overclocking _may_ give you better performance, it is done at your own risk and Lakka is not responsible for any damage you do to your RPi. 
+Plug your SD card into your computer, in the System partition (FAT32) you will find a config.txt file where you can uncomment some lines to enable overclocking. 
+
+**Please note**: While overclocking _may_ give you better performance, it is done at your own risk and Lakka is not responsible for any damage you do to your RPi/boards. 
 
 ### I use Raspberry Pi on a TV connected by HDMI, and get no audio.
 
