@@ -5,7 +5,7 @@ The word Lakka means cloudberry in Finnish. The logo of the project is not a flo
 
 ### Can I sell Lakka boxes?
 
-No. Lakka is shipped with emulators protected by a Non Commerical license. Also, the name and the logo are a registered trademark.
+No. Lakka is shipped with emulators protected by a Non Commercial license. Also, the name and the logo are a registered trademark.
 
 ### Do you support installation through CD or DVD?
 
