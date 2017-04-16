@@ -3,6 +3,10 @@
 When we started the project, it was working only on RPi and we were looking for a berry name.
 The word Lakka means cloudberry in Finnish. The logo of the project is not a flower but a Lakka berry.
 
+### Can I sell Lakka boxes?
+
+No. Lakka is shipped with emulators protected by a Non Commerical license. Also, the name and the logo are a registered trademark.
+
 ### Do you support installation through CD or DVD?
 
 Not yet. For now we only provide USB images. However, some users managed to set up Lakka on PC without USB boot support using [Plop](https://www.plop.at/en/bootmanagers.html).
